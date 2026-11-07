@@ -1,0 +1,40 @@
+scene: ch01-the-mountain-comes-looking
+title: "The Mountain Comes Looking"
+episode_slot: end of 2x08 "The Chase", straight into the night after
+pov: Sokka, close third, past
+pov_zettel: zettelkasten/char-005-sokka.md
+present: [char-001-lao, char-002-toph, char-004-katara, char-006-aang]  # plus Zuko, Iroh (canon, brief), Appa, Momo
+setting_zettels: [concept-001-silica-bending, concept-003-the-silicon-body, world-002-canon-bending-and-world, world-001-episode-window]
+target_words: 2500-3500
+
+summary: |
+  The end of The Chase. Azula has blasted Iroh with lightning and fled, Zuko has
+  screamed at them to leave, and nobody has slept in days. As the Gaang scrambles
+  for Appa, a rich man in good robes walks into the ghost town alone, unhurried.
+  He tracked them by the Avatar: nothing else on earth walks like an airbender.
+  He wants to know where his daughter is. Toph, who recognized his voice, has
+  climbed into Appa's saddle, the one place his feet can't find her. He finds her
+  anyway. Sokka's threat sense says "harmless merchant"; something older says run.
+
+beats:
+  1. Canon close of The Chase, fast: Azula gone, Iroh down, Zuko kneeling, Katara's offer, "Leave!" Sokka running on no sleep, keeping count of everyone. Toph already made up with the others (canon).
+  2. The ground goes quiet. Not a rumble: a stillness, like the whole town holding its breath. Toph freezes, then (Toph, who hates flying) scrambles up into Appa's saddle without a word.
+  3. A man walks out of the dust: fine Earth Kingdom robes, the flying boar on his sleeve, no guards, no hurry. Courteous. He bows to Aang, correctly. "You must be the Avatar." He tracked them by Aang's feet: nothing else walks that lightly; he's been following the bison's landings for days.
+  4. "Where is my daughter?" Everyone very carefully not looking at Appa. Sokka tries to lie (a terrible cover story; he's the plan guy).
+  5. Lao, mildly: the bison is about one twelve-year-old girl heavier than he was a moment ago. Toph, from the saddle: "...Hi, Dad." Lao: running without saying a word was *most frustrating*.
+  6. Cold beat: Lao glances once toward Zuko and Iroh. He says, mildly, that he felt the princess's tank two valleys over, and it was good of her to leave before he arrived. Zuko, wrecked, doesn't even register him; Sokka does.
+  7. Sokka's read: the robes, the manners, the soft hands, "harmless rich man", and under it the feeling of standing at the foot of a cliff that hasn't decided to fall. He can't say why. His warrior instinct and his common sense disagree for the first time in his life.
+  8. Toph braced for a fight about going home. Lao doesn't drag her. He says they all look like they haven't slept in days (true; he can feel how they're standing), and that they should. He'll be keeping watch. "Nothing will come within ten miles of you tonight that I do not allow." He says it like an innkeeper.
+  9. They fly. Appa won't take him (or Lao declines: "I'm heavier than I look"). Sokka looks down from the saddle and sees him keeping pace below, the ground carrying him like a wave. Toph, blind up here, asks Sokka in a small voice what he's doing. Sokka tells her. She says "Huh" and nothing else.
+  10. Close: that night everyone sleeps for the first time in days. Sokka is the last awake, looking at the still figure sitting on the rock at the edge of camp, and realizes he feels safe, and that this is the most frightening thing that has happened all week.
+
+to_fill:
+  - Exact canon blocking of The Chase's last minutes (keep it short; the reader knows it).
+  - Sokka's terrible cover story (one line).
+  - How Lao addresses the others (courtly "young master," "young lady"? He gets names right immediately, which is itself unnerving).
+  - Lao's dialogue: full sentences, formal, warm, completely sincere; one or two dry jokes. No modern idioms.
+
+do_not:
+  - No reveal of age, bending rules, Kyoshi, or the backstory: that's ch02. He can be seen to do almost nothing.
+  - No visible bending flash. Everything is felt: stillness, weight, the ground carrying him.
+  - Don't resolve Toph's feelings. She's wary, prickly, and quietly thrown.
