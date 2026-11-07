@@ -1,0 +1,43 @@
+scene: ch02-he-saw-her
+title: "He Saw Her the Whole Time"
+episode_slot: after the sleep following 2x08, before 2x09 "Bitter Work" proper
+pov: Katara, close third, past
+pov_zettel: zettelkasten/char-004-katara.md
+present: [char-001-lao, char-002-toph, char-005-sokka, char-006-aang]  # plus Appa, Momo
+setting_zettels: [concept-001-silica-bending, concept-002-the-loadout, concept-003-the-silicon-body, concept-004-the-singing-stones, world-002-canon-bending-and-world]
+target_words: 3000-4000
+
+summary: |
+  The next evening, rested, at a fire. Toph braces for the fight about going home
+  and it never comes. Instead her father tells her the truth: he's an earthbender,
+  a very old one. He built the estate near the badgermoles hoping she'd find them.
+  He felt every Earth Rumble match through the ground. The "fragile" act was a cover
+  story. Her mother knew. He's been hiding from her sense for years and is
+  delighted by how often she nearly caught him. Katara watches a parent who saw
+  his child the whole time, and thinks about her own.
+
+beats:
+  1. Waking: camp is not the camp they made. Overnight there's a stone cottage (bench, hearth flue, a bath) and Lao apologizing that it's "rough." Katara's first read: generous, odd, a little much. Toph: suspicious. Sokka: suspicious and also in the bath.
+  2. Evening fire. Toph starts the fight herself: she's not going home, he can't make her. Lao agrees. He can't, and he won't. That knocks her flat more than shouting would.
+  3. Toph: "You're an earthbender." (She worked it out on the flight; she's furious she didn't before.) Lao: yes. Rather an old one.
+  4. The reveal, in his voice, as dialogue with Toph pushing back at every line:
+     - the estate built near the badgermoles, on purpose, hoping she'd find them
+     - he didn't train her himself in case someone recognized his style in her
+     - he felt every Earth Rumble match through the ground: her first takedown, the night she learned it from the badgermoles. He names specific moments she never told anyone.
+     - "fragile" was a cover story. The guards, the hiding, all of it.
+     - he and her mother were having too much fun watching her work it out; they meant to tell her when she turned thirteen. She ran first. *Most* frustrating.
+  5. Poppy knew. Toph: "Mom KNOWS?" Lao relays (or a letter says, Katara reading it aloud for Toph): "Oh, of course I know, Toph dear."
+  6. Toph: why couldn't I feel you? Lao, deliriously proud: he's been hiding from her sense for years, knows exactly how she does it, and has had to adjust every time she nearly caught him: "more refinement over your childhood than in the eighty years before it, my little badgermole." Toph pretends this is not the best thing anyone's ever said to her.
+  7. Katara's interior, throughout, in short bursts not speeches: this is a parent who *saw* his child. Her mother. Her father, who left for the war. She's glad for Toph and it aches, and she keeps both to herself. Sokka catches her look once.
+  8. Aang, delighted, asks if Lao will teach him earthbending. Lao, gently: no. That's Toph's. He says it like he can feel it in the air. Toph is silent; Katara sees her shoulders go up.
+  9. Close: Katara sees Toph lean, very slightly, against her father's side by the fire, and him not move a muscle so as not to scare it off. His arm is cold; Toph doesn't pull away. Katara looks at the fire instead.
+
+to_fill:
+  - The letter: if used, flagged as Claude's invention (Poppy writes "have one of your friends read this, not your father, he does voices"). Conductor will ask nugito.
+  - Specific Earth Rumble moments Lao names (keep them small and true-feeling; canon details from char-002).
+  - How old he admits to: keep it vague here ("rather an old one"). The 600 and the war question come later (scene 9).
+
+do_not:
+  - No war question, no asbestos, no Kyoshi, no Air Nomads: later scenes.
+  - No singing stones yet (scene 7), though a hum from the ground at night is a fine tease.
+  - Katara never makes a speech about her mother. It stays in her head, in short.
