@@ -112,6 +112,16 @@ Toph sat there. Her hands were fists on her knees. Katara understood that this w
 
 "No," Lao agreed. "I imagine it is not." The fire popped, and on Katara's left, Sokka very slowly lowered his bowl.
 
+"I should mention," Lao went on, "that I have hired Master Yu and a man named Xin Fu to bring you home."
+
+Toph's head came up. "You *what*?"
+
+"I am not calling them off." He said it the way he'd said everything else, calm and pleasant. "They are a good challenge. They will not actually hurt you. And it gives the rest of the Beifong family something to point to."
+
+"You hired bounty hunters," Sokka said faintly. "For your *daughter*."
+
+"I hired *Yu*," Lao said, as if that settled the question of danger. Toph made a noise that might have been a laugh, if she'd let it out.
+
 ---
 
 "You're an earthbender," Toph said.
