@@ -80,7 +80,7 @@ Lao stayed on his rock and watched the valley, or seemed to. Around noon, Sokka 
 
 Sokka came back and sat down hard next to Katara. "He doesn't sleep," he muttered. "He doesn't eat. He won't even take a *plum*. Who doesn't take a plum?"
 
-"They're really sour," Katara said.
+"They're really sour," Katara pointed out.
 
 "That's not the *point*, Katara."
 
@@ -132,7 +132,7 @@ Of course he was. Katara had watched him walk up to the saddle on stone steps th
 
 "One second I'm sitting on Appa," Toph said, "and the next you're up there *hugging* me. In the *air*. Snoozles had to tell me how you kept up. And I sat up there the whole flight, and I thought about every single time you ever walked into a room, and I couldn't—" Her voice cracked and she shoved right through it. "Twelve years. I can feel a man lying from across a *courtyard*. And I never felt you. Not once. Not even then."
 
-"Yes," Lao said. "I am an earthbender." He considered. "Rather an old one."
+"Yes," Lao admitted. "I am an earthbender." He considered. "Rather an old one."
 
 "How old is *rather*?"
 
@@ -154,13 +154,13 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "Then why didn't you just *teach* me?" Toph demanded. "If you're some kind of—whatever you are. You hired *Master Yu*. He taught me how to *breathe*!"
 
-"He did teach you to breathe," Lao said. "Quite badly. I told him to."
+"He did teach you to breathe," Lao conceded. "Quite badly. I told him to."
 
 "You *told* him to?"
 
 "Every earthbender has a style, Toph, and mine is a very old one. Some people would know it. If they saw it in you, they would come asking where you learned it, and the answer would put you in danger." His voice warmed. "And now nobody fights like you. Nobody *could*. You learned from the first earthbenders there were, in the dark, and made it your own. I could not have taught you that. I could only have gotten in the way."
 
-"That's a nice speech," Toph said. "You don't know how I fight. You never *saw* me fight. Not until you showed up at the Earth Rumble with Master Yu and found out."
+"That's a nice speech," Toph shot back. "You don't know how I fight. You never *saw* me fight. Not until you showed up at the Earth Rumble with Master Yu and found out."
 
 "Ah," said Lao, and for the first time he looked a little guilty. "About that."
 
@@ -268,7 +268,7 @@ Sokka leaned over to Katara. "That's the *recenter* thing," he whispered, like t
 
 ---
 
-"Wait," Toph said. "Wait, wait, wait. Go back." Her face had gone through about three colors. "Mom *knows*?"
+"Wait," Toph cut in. "Wait, wait, wait. Go back." Her face had gone through about three colors. "Mom *knows*?"
 
 "Of course she does."
 
@@ -320,7 +320,7 @@ Toph wrapped the jade back up in its silk. Then she put it inside her shirt, fla
 
 "She *knew*," Toph said, to nobody. "She sat there at dinner and asked me if I'd *practiced my forms*."
 
-"She enjoyed that very much," said Lao.
+"She enjoyed that very much," Lao said mildly.
 
 ---
 
@@ -356,7 +356,7 @@ Toph frowned. "That's not an answer."
 
 "—and I had to change everything. *Everything!* I had been doing it one way for decades, and I had to start again from the beginning." He laughed. "Last spring you stamped twice behind me in the garden, very quietly, as if you were testing something."
 
-"I *knew* it," Toph said. "I knew there was something."
+"I *knew* it," Toph muttered. "I knew there was something."
 
 "I very nearly had to sit down." He laughed again, delighted, big and warm in the dark. "Toph. I have made more refinement over your childhood than in the eighty years before it, my little badgermole."
 
@@ -382,7 +382,7 @@ Toph made the kettle noise again. Katara bit the inside of her cheek. But Katara
 
 Aang had been bouncing in his seat for some time. Katara had seen it coming. He'd been good, very good, and kept his mouth shut through all of it. But he was twelve and he was Aang, and there was an earthbender at their campfire who could build a house in a night.
 
-"So, um," Aang said. "Mister Beifong. Sir. Lao. I was wondering. I need to learn earthbending. I'm the Avatar, and it's kind of urgent, and you're obviously really, *really* good, and I just thought, maybe, while you're here, you could—"
+"So, um," Aang began. "Mister Beifong. Sir. Lao. I was wondering. I need to learn earthbending. I'm the Avatar, and it's kind of urgent, and you're obviously really, *really* good, and I just thought, maybe, while you're here, you could—"
 
 "No," said Lao.
 
