@@ -36,7 +36,7 @@ It was the feeling out on the ice right before a tiger seal came up, when even t
 
 Toph froze mid-step. Sokka knew her well enough by now to know she never froze. She stomped, she shoved, she stood with her feet planted like she'd grown out of the rock. Her head tilted, the way it did when she was listening to something none of them could hear, and her face went slack.
 
-"Toph?" Aang said. "What is it? Is it Azula?"
+"Toph?" Aang asked. "What is it? Is it Azula?"
 
 From somewhere back in the dust, a man's voice said, politely, "Excuse me."
 
@@ -68,7 +68,7 @@ It was a real bow. At dinner he'd done the host thing, the honored-guest speech,
 
 "Avatar Aang," Lao said. "Thank you for waiting. I would not have caught you otherwise."
 
-"Uh," Aang said. "We weren't really waiting. We were kind of in a fight."
+"Uh," Aang admitted. "We weren't really waiting. We were kind of in a fight."
 
 "So I gathered." Lao straightened. He seemed to find that funny, in a quiet way, like they'd told him they'd been caught in a little rain. "You are not easy to follow, you know. You walk very lightly. Nothing else on this earth walks quite like that."
 
@@ -76,7 +76,7 @@ It was a real bow. At dinner he'd done the host thing, the honored-guest speech,
 
 "It was a compliment. Mostly." Lao looked pleased about it, the way a man was pleased about a good puzzle. "And when you are not walking, your bison is landing somewhere. A bison landing is not a light thing at all. I have been following the landings for days. You change direction a great deal."
 
-"We were being *chased*," Katara said.
+"We were being *chased*," Katara pointed out.
 
 "Yes, I know. It made you much harder to find." He turned to her, and inclined his head. "Good evening, Miss Katara. Master Sokka."
 
@@ -98,7 +98,7 @@ Katara closed her eyes.
 
 Lao considered this with every sign of taking it seriously. He tilted his head, the same way Toph did, which Sokka did not enjoy noticing.
 
-"Then he must have eaten it in the last minute or so," Lao said. "Because he is about one twelve-year-old girl heavier than he was a moment ago."
+"Then he must have eaten it in the last minute or so," Lao said mildly. "Because he is about one twelve-year-old girl heavier than he was a moment ago."
 
 There was a long silence. Sokka let it go on, in case it turned into a plan. It didn't.
 
@@ -118,7 +118,7 @@ Toph went stiff as a frozen fish. Up there she couldn't feel a thing, Sokka real
 
 Lao said into her hair, "Running without saying a word was *most frustrating*."
 
-Next to Sokka, Katara said, very quietly, "He's an *earthbender*?" She was staring at the column. "And a good one, from the look of it."
+Next to Sokka, Katara whispered, "He's an *earthbender*?" She was staring at the column. "And a good one, from the look of it."
 
 Sokka's mouth was hanging open. He closed it. It didn't help.
 
@@ -132,7 +132,7 @@ That was it. That was all he said about it. Sokka had been braced for yelling, t
 
 Then he looked at Sokka, and something at the corner of his mouth moved. "It was a good effort, Master Sokka. Thank you for it. I am glad she has friends who will lie for her." A pause, very slight. "We can work on the lying."
 
-"I—" Sokka said. "Thanks?"
+"I—" Sokka said faintly. "Thanks?"
 
 "You are welcome."
 
@@ -200,7 +200,7 @@ But it stuck with him, the standing thing. Sokka supposed a dad might be able to
 
 "You should sleep," Lao said. "All of you. Fly on a little way, away from this place, and find somewhere to lie down. I will follow."
 
-"Azula's still out there," Sokka said. "She always finds us. Every time we stop, she—"
+"Azula's still out there," Sokka protested. "She always finds us. Every time we stop, she—"
 
 "I will be keeping watch," Lao said. "Nothing will come within ten miles of you tonight that I do not allow."
 
@@ -212,7 +212,7 @@ He didn't say anything about Toph coming home. Sokka waited for it. Toph, up in 
 
 ---
 
-"You can ride with us," Aang said, because Aang would offer a ride to a platypus-bear if it looked tired. "Appa can carry lots of people. Right, buddy?"
+"You can ride with us," Aang offered, because Aang would offer a ride to a platypus-bear if it looked tired. "Appa can carry lots of people. Right, buddy?"
 
 Appa made a low, uncertain noise. He shifted his weight from leg to leg, all six of them, and looked at Lao with one big eye, and didn't kneel down.
 
