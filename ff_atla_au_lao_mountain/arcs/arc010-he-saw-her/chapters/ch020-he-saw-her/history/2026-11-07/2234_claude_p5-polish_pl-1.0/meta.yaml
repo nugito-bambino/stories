@@ -1,0 +1,6 @@
+who: claude
+what: p5-polish
+migrated_from: v-20261107-223433-pass-5-polish
+pipeline_version: 1.0
+when: 2026-11-07 22:34 UTC
+note: migrated 2026-11-07; name inferred from the old label only

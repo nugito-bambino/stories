@@ -1,0 +1,6 @@
+who: claude
+what: p1-bones
+migrated_from: v-20261107-222327-pass-1-bones
+pipeline_version: 1.0
+when: 2026-11-07 22:23 UTC
+note: migrated 2026-11-07; name inferred from the old label only

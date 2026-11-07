@@ -1,0 +1,6 @@
+who: claude
+what: p2-scene
+migrated_from: v-20261107-222648-pass-2-scene
+pipeline_version: 1.0
+when: 2026-11-07 22:26 UTC
+note: migrated 2026-11-07; name inferred from the old label only

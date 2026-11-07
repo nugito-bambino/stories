@@ -86,7 +86,7 @@ Sokka came back and sat down hard next to Katara. "He doesn't sleep," he muttere
 
 Toph didn't go near him all day. She didn't say a word to him, either. Katara counted. When Sokka told her on the flight how her father was keeping up, riding the ground like a wave, she'd only said "Huh." Katara had been close enough to hear it. It was the *huh* of somebody adding up a long column and not liking the total.
 
-Once in the night, Katara had half woken and felt something in the ground. Not a sound, exactly. A hum, very low, coming up through the bench and into her back, steady as a heartbeat. Then it was gone, and she'd been asleep again before she could wonder about it.
+Once in the night, Katara had half woken and felt a hum in the ground. It was too low to hear, really. It came up through the bench and into her back, steady as a heartbeat. Then it was gone, and she'd been asleep again before she could wonder about it.
 
 By evening, Sokka had built a fire outside, mostly so he could say he'd built something. Katara made dinner from their own supplies, plus the plums, and handed out bowls. Aang ate everything, and Momo ate Aang's plum pits. Sokka had seconds. Toph ate half of hers and put the bowl down on the rock beside her. Katara noted it and decided not to mention it, just this once. Lao thanked her very graciously and said he had eaten. Sokka gave Katara a look that said *told you*.
 
