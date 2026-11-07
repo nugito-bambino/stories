@@ -120,9 +120,11 @@ Toph didn't answer any of it. Sokka glanced back. She was sitting at the very fr
 
 Lao's gaze moved past them, down the street, to where Zuko was kneeling over his uncle.
 
-It was only a glance. Sokka saw it because he was watching Lao's face, trying to work out what kind of man this was. It went flat for a moment, the warmth just switching off. Then it came back.
+It was only a glance. Sokka saw it because he was watching Lao's face, trying to work out what kind of man this was. The warmth went out of it all at once, like a lamp blown out. What was left underneath didn't look like a rich man at all.
 
-"I felt the princess's tank two valleys over," Lao said, mildly, the way you'd mention the weather. "It was good of her to leave before I arrived."
+Under Sokka's boots, the street gave one small, deep shudder, every stone in it settling at once. Appa flinched. Then Lao blinked, and the warmth came back, a little slower than it had gone.
+
+"I felt the princess's tank two valleys over," Lao said. He said it quietly and very evenly, like a man reading out a debt. "And I felt her trying to burn my daughter." He let that sit. "It was good of her to leave before I arrived."
 
 Then, for the first time, he sounded a little put out. "I would have been here sooner. I had to stop and recenter for a while, two valleys back, at the worst possible moment." He sighed through his nose. "I am beginning to suspect the Avatar's affairs arrange themselves that way."
 
@@ -134,9 +136,9 @@ Sokka heard it, though. He heard it fine.
 
 *Felt.* Two valleys over, a tank, the way Sokka might feel a tiger seal tug on a fishing line. And *good of her to leave*. He hadn't said it like a figure of speech. He'd said it like he meant it, word for word.
 
-Sokka ran back through the fight. Azula throwing fire down the street. Azula throwing lightning. Toph had been right there in the middle of it, the whole time, a few feet from the blasts. And this man had been coming, and he'd have arrived, and he'd have found a firebender throwing lightning around his daughter. Then he would have had to decide what to do about her.
+Sokka ran back through the fight. Azula throwing fire down the street. Azula throwing lightning. Toph had been right there in the middle of it, the whole time, a few feet from the blasts. And this man had felt all of it. He'd been stuck two valleys back, doing whatever *recenter* was, feeling every second of it through the ground while somebody tried to kill his daughter.
 
-Sokka didn't know what he'd have decided. He looked at that calm face and had the very cold feeling that Lao didn't know either, not for certain, and that he hadn't needed to know yet. Azula hadn't gotten away from them today. She'd gotten away from a question, and she didn't even know it had been asked.
+Sokka looked at that calm face and had a very cold feeling. Not every way that could have gone had left Azula walking away. Maybe none of them had. Azula hadn't gotten away from *them* today. She'd gotten away from *him*, and she would never know how close it had been.
 
 He looked at Lao again, properly this time, and did the math. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe older, but standing straight. Manners like a palace.
 
