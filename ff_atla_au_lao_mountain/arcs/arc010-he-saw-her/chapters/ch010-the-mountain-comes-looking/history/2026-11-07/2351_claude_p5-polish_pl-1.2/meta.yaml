@@ -1,0 +1,12 @@
+who: claude
+what: p5-polish
+why: "polish of nugito's markup: typos, otter-penguin, pronoun clarity (Iroh→Lao, him→Zuko)"
+when: 2026-11-07 23:51 UTC
+files: [edits.md]
+pipeline_version: 1.2
+skills_git: eeccf96
+parent: 2026-11-07/2348_nugito_heavy-markup-polish
+lint_tics: 3
+words: 4560
+watchlist_hits: 2
+check: 'polish OK, 4585→4584'

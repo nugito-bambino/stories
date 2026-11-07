@@ -14,3 +14,7 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-07 22:59 · claude · p6-continuity-fixes-and-inserts · pl-1.0 · (renamed by conductor: contents known) · migrated from `v-20261107-225907-pre-tags` · `2026-11-07/2259_claude_p6-continuity-fixes-and-inserts_pl-1.0`
 - 2026-11-07 23:06 · claude · tags-texture · pl-1.1 · (renamed by conductor: contents known) · migrated from `v-20261107-230630-pre-watchlist` · `2026-11-07/2306_claude_tags-texture_pl-1.1`
 - 2026-11-07 23:16 · claude · watchlist-fix · pl-1.1 · 4393w · LLM-meta watchlist fixes; 'the way X always was' · `2026-11-07/2316_claude_watchlist-fix_pl-1.1`
+- 2026-11-07 23:27 · nugito · light-polish · 4412w · nugito's in-progress markup (Mistress Katara etc.), before Claude's line-83 fix · `2026-11-07/2327_nugito_light-polish`
+- 2026-11-07 23:48 · nugito · heavy-markup-polish · 4561w · nugito's full ch01 markup: explicit reasoning, grounded similes, Lao formality, Iroh notices · `2026-11-07/2348_nugito_heavy-markup-polish`
+- 2026-11-07 23:51 · claude · p5-polish · pl-1.2 · 4560w · polish of nugito's markup: typos, otter-penguin, pronoun clarity (Iroh→Lao, him→Zuko) · `2026-11-07/2351_claude_p5-polish_pl-1.2`
+- 2026-11-07 23:51 · claude · sync · 4560w · ch01 synced to draft.md on nugito's 'polish and sync' · `2026-11-07/2351_claude_sync`

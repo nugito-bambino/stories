@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "ch01 synced to draft.md on nugito's 'polish and sync'"
+when: 2026-11-07 23:51 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: eeccf96
+parent: 2026-11-07/2351_claude_p5-polish_pl-1.2
+lint_tics: 3
+words: 4560
+watchlist_hits: 2

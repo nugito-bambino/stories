@@ -1,0 +1,11 @@
+who: nugito
+what: light-polish
+why: "nugito's in-progress markup (Mistress Katara etc.), before Claude's line-83 fix"
+when: 2026-11-07 23:27 UTC
+files: [edits.md, edits-pre-nugito.md]
+pipeline_version: n/a
+skills_git: 9b2926e
+parent: 2026-11-07/2316_claude_watchlist-fix_pl-1.1
+lint_tics: 3
+words: 4412
+watchlist_hits: 4

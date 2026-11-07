@@ -12,9 +12,9 @@ It had happened too fast to stop. Iroh went down. Everyone threw everything they
 
 Sokka took a count, because inventory was what he did when he was too tired to think. Katara, on his left, water still out of her skin. Aang, staff in hand, breathing hard. Toph, a few steps behind them on the packed dirt, arms crossed. Appa, at the end of the street. Momo, somewhere. Momo was always somewhere. Five, six. Everyone. Good.
 
-He hadn't slept in, what, two days? Three? He'd lost track around the second time Azula's tank came rolling up the road while they were trying to make camp. Every time they landed, she found them. Every time they lay down, she found them. At one point he'd fallen asleep sitting up and dreamed about seal jerky so real he could smell it. He'd woken up chewing his own collar. Toph had named him Snoozles for that. It was not his favorite name.
+He hadn't slept in, what, two days? Three? He'd lost track around the second time Azula's tank came rolling up the road while they were trying to make camp. Every time they landed, she found them. Every time they lay down, she found them. At one point he'd fallen asleep sitting up and dreamed about seal jerky so real he could taste it. He'd woken up chewing his own collar. Toph had named him Snoozles for that. It was not his favorite name.
 
-Toph had also worked out it was Appa's shedding fur leaving a trail. She'd said something nasty about it, and walked off, and then she'd come back. She'd apologized, sort of. Katara had apologized too. That part was done, and Sokka was glad, because he didn't have the energy to sort out one more fight.
+Toph had also worked out it was Appa's shedding fur leaving a trail. She'd said something nasty about it, and walked off, and then she'd come back. She'd apologized, sort of. Katara had apologized too. That part was done, and Sokka was glad for it, because he didn't have the energy to sort out one more fight.
 
 Katara stepped toward Zuko. "Zuko," she said. "I can help."
 
@@ -48,7 +48,7 @@ Toph, who hated flying. Who complained the whole way every time they took off, w
 
 ---
 
-A man walked out of the dust. He came up the middle of the street alone.
+A man walked out of the dust. He came up the middle of the street alone. Sokka recognized him after a moment.
 
 Sokka looked past him for the guards, the soldiers, the tank, anything, and there was nothing back there but empty houses. The man wasn't in any hurry. He walked like he was crossing his own garden after dinner.
 
@@ -56,7 +56,7 @@ He wore fine Earth Kingdom robes, green and gold, layered silk with a high colla
 
 Sokka knew him. He'd eaten this man's food.
 
-Lao Beifong. Toph's father. A few days ago, maybe a week, Sokka had sat at his table in Gaoling. He'd eaten some of the best roast turtle-duck of his life there, and a dumpling thing with meat in it that he still thought about. He'd had thirds of the dumplings. Katara had kicked him under the table at seconds. He'd had thirds anyway, because a warrior didn't let good food go to waste in a war.
+Lao Beifong. Toph's father. A few days ago, maybe a week, Sokka had sat at his table in Gaoling. He'd eaten some of the best roast turtle-duck of his life there, and a dumpling thing with meat in it that he still thought about. He'd had thirds of the dumplings. Katara had kicked him under the table at seconds. He'd had thirds anyway, because a warrior didn't let good food go to waste in a war. Neither Lao nor his wife had seemed to mind.
 
 And this man had talked about his daughter like she was a teacup, at the head of that table and again outside the arena. *Fragile.* *Blind.* *Helpless.* Sokka remembered thinking the guy had no idea who he was talking about.
 
@@ -70,19 +70,19 @@ It was a real bow. At dinner he'd done the host thing, the honored-guest speech,
 
 "Uh," Aang admitted. "We weren't really waiting. We were kind of in a fight."
 
-"So I gathered." Lao straightened. He seemed to find that funny, in a quiet way, like they'd told him they'd been caught in a little rain. "You are not easy to follow, you know. You walk very lightly. Nothing else on this earth walks quite like that."
+"So I gathered." Lao straightened. He seemed to find that funny, in a quiet way, like they'd told him they'd been caught in a little rain. "You are not easy to follow, you know. You walk very lightly. Nothing else on this earth today walks quite like that."
 
 "Oh! Thank you!" Aang said, brightening.
 
-"It was a compliment. Mostly." Lao looked pleased about it, the way a man was pleased about a good puzzle. "And when you are not walking, your bison is landing somewhere. A bison landing is not a light thing at all. I have been following the landings for days. You change direction a great deal."
+"Yes, it was a compliment. Mostly." Lao looked pleased about it, the way a man was pleased about a good puzzle. "And when you are not walking, your bison is landing somewhere. A bison landing is not a light thing at all. I have been following the landings for days. You change direction a great deal."
 
 "We were being *chased*," Katara pointed out.
 
-"Yes, I know. It made you much harder to find." He turned to her, and inclined his head. "Good evening, Miss Katara. Master Sokka."
+"Yes, I'm aware. It made you much harder to find." He turned to her, and inclined his head. "Good evening, Mistress Katara. Master Sokka."
 
-*Master* Sokka. Nobody had ever called Sokka master anything. He decided he liked it. Then he decided that liking it was probably the point, and then he decided he was too tired to work out which.
+*Master* Sokka. Nobody had ever called Sokka master anything. He liked it, and he didn't trust how much he liked it. He'd be suspicious about it later, after a nap.
 
-The names were the other thing. Lao had been introduced to all of them at that dinner, once, between the soup and the turtle-duck. Sokka had met a lot of rich people since he'd left the South Pole. Rich people did not remember the names of the Avatar's friends. They remembered the Avatar, and sometimes the bison. This man had remembered both of them, and which one was the sister, a week later, in the middle of a ghost town, without having to think about it.
+And he'd remembered their names. Lao had been introduced to all of them at that dinner, once, between the soup and the turtle-duck. Sokka had met a lot of rich people since he'd left the South Pole. Rich people did not remember the names of the Avatar's friends. They remembered the Avatar, and sometimes the bison. This man had remembered both of them, and which one was the sister, a week later, in the middle of a ghost town, without having to think about it.
 
 That was fine. Probably he was just good with names. Some people were. Sokka had heard about them.
 
@@ -124,17 +124,17 @@ Sokka's mouth was hanging open. He closed it. It didn't help.
 
 He'd seen plenty of earthbending by now. The Earth Rumble guys grunted and stomped. Bumi cackled, but he still threw his whole crazy old body into it. Toph fought the ground like it owed her money. Every one of them looked like they were *doing* something.
 
-Lao hadn't looked like that at all. He'd looked like a man walking up to hug his kid, and the rock had just come along. Like Appa coming when Aang whistled.
+Lao hadn't looked like that at all. He'd looked like a man walking up to hug his kid, and the rock had just come along for the trip. Like Appa coming when Aang whistled, as effortless in the air as an otter-penguin in the water.
 
 Then the stone sank, smooth as a bucket let down a well, and set Lao back on the street. The steps folded into the ground behind him like they'd never been there.
 
 That was it. That was all he said about it. Sokka had been braced for yelling, the way his own father would've yelled, or for that cold voice from their last night in Gaoling, talking about guards and walls. Instead Lao sounded like a man whose daughter had borrowed his good brush and left it to dry out.
 
-Then he looked at Sokka, and something at the corner of his mouth moved. "It was a good effort, Master Sokka. Thank you for it. I am glad she has friends who will lie for her." A pause, very slight. "We can work on the lying."
+Then he looked at Sokka, and something at the corner of his mouth moved. "It was a good effort, Master Sokka. Thank you for it. I am glad she has friends who will lie for her." A pause, very slight. "We can work on lying more effectively."
 
 "I—" Sokka said faintly. "Thanks?"
 
-"You are welcome."
+"You are most welcome."
 
 Toph didn't answer any of it. Sokka glanced back. She was sitting at the very front of the saddle with her knees up and her arms wrapped around them. Her face was turned a little off to the side, toward where her father's voice came from. She looked like she was still waiting for the yelling.
 
@@ -144,7 +144,7 @@ Lao's gaze moved past them, down the street, to where Zuko was kneeling over his
 
 It was only a glance. Sokka saw it because he was watching Lao's face, trying to work out what kind of man this was. The warmth went out of it all at once, like a lamp blown out. What was left underneath didn't look like a rich man at all.
 
-Under Sokka's boots, the street gave one small, deep shudder, every stone in it settling at once. Appa flinched. Then Lao blinked, and the warmth came back, a little slower than it had gone.
+Under Sokka's boots, the street gave one small, deep shudder, every stone in it settling at once. Appa flinched. Iroh's head *snapped* to Lao. Then Lao blinked, and the warmth came back, a little slower than it had gone.
 
 "I felt the princess's tank two valleys over," Lao said. He said it quietly and very evenly, like a man reading out a debt. "And I felt her trying to burn my daughter." He let that sit. "It was good of her to leave before I arrived."
 
@@ -152,25 +152,25 @@ Then, for the first time, he sounded a little put out. "I would have been here s
 
 Sokka had no idea what *recenter* meant. It sounded like something rich people did at hot springs when they had too many feelings. He filed it under weird rich-man talk, next to the bow and the stairs, and kept watching.
 
-Zuko didn't look up. He didn't even seem to know anyone new was there. He was bent over Iroh, saying something too quiet to hear, and the rest of the world had gone away for him.
+Zuko didn't look up. He didn't even seem to know anyone new was there. He was bent over Iroh, who was staring at them with a look more intense than any he'd had with Azula, saying something too quiet to hear. The rest of the world had gone away for Zuko.
 
 Sokka heard it, though. He heard it fine.
 
-*Felt.* Two valleys over, a tank, the way Sokka might feel a tiger seal tug on a fishing line. And *good of her to leave*. He hadn't said it like a figure of speech. He'd said it like he meant it, word for word.
+*Felt.* Two valleys over, a tank, the way Sokka might feel a tiger seal tug on a fishing line. And *good of her to leave*. He hadn't said it like a turn of phrase. He'd meant it, word for word.
 
 Sokka ran back through the fight. Azula throwing fire down the street. Azula throwing lightning. Toph had been right there in the middle of it, the whole time, a few feet from the blasts. And this man had felt all of it. He'd been stuck two valleys back, doing whatever *recenter* was, feeling every second of it through the ground while somebody tried to kill his daughter.
 
-Sokka looked at that calm face and had a very cold feeling. Not every way that could have gone had left Azula walking away. Maybe none of them had. Azula hadn't gotten away from *them* today. She'd gotten away from *him*, and she would never know how close it had been.
+Sokka looked at that calm face and had a very cold feeling. Not every way that could have gone had left Azula walking away, he suspected. Maybe none of them had, if the fight had gone on just a little bit longer. Azula hadn't gotten away from *them* today. She'd gotten away from *him*, and she would never know how close it had been.
 
-He looked at Lao again, properly this time, and did the math anyway. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe older, but standing straight. Manners like a palace.
+He looked at Lao again, properly this time, and did the math of a warrior his father had trained him to do before he left. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe older, but standing straight. Manners like he imagined he'd find in a palace.
 
-He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes still said harmless rich man, the kind you could outrun, out-talk, or just leave behind at a dinner table. If this guy started a fight, Sokka's warrior brain said, you hit him once and he'd fall over and cry for his servants.
+He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes still said harmless rich man, the kind you could outrun, out-talk, or just leave behind at a dinner table. If this guy started a fight, Sokka's warrior brain almost dismissed him. For a moment it suggested that you could hit him once and he'd fall over and cry for his servants.
 
-And under all that, something else in him had gone very quiet and very polite.
+And under all that, in the parts of him that lived his instincts and helped him survive these months at the Avatar's side, something in him had gone very quiet and very polite.
 
-It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet. That didn't mean anything.
+It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet. That didn't mean it wouldn't.
 
-That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he had said *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
+That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he had screamed *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
 
 He took his hand off his boomerang. Very slowly. It seemed polite.
 
@@ -216,7 +216,7 @@ He didn't say anything about Toph coming home. Sokka waited for it. Toph, up in 
 
 Appa made a low, uncertain noise. He shifted his weight from leg to leg, all six of them, and looked at Lao with one big eye, and didn't kneel down.
 
-"Thank you, Avatar," Lao said. "But I am heavier than I look. And he has carried enough today." He reached out and laid one hand on Appa's nose, very gently. Appa stopped shifting under it, then huffed. "I will keep up."
+"Thank you, Avatar," Lao said. "But I am heavier than I look. And he has carried enough today. He has been stalwart and unyielding, to my knowledge. He deserves his rest as well." He reached out and laid one hand on Appa's nose, very gently. Appa stopped shifting under it, then huffed. "I will keep up."
 
 Sokka looked at the silk slippers. He looked at Appa, who could outfly anything Sokka had ever seen with a full saddle and a flying lemur on his head. He had no idea how a guy in slippers was going to keep up with that. Stairs were one thing. But he was too tired to argue, and Lao didn't seem like a man who joked about his feet.
 
@@ -230,7 +230,7 @@ Sokka looked down over the side. He told himself it was so he'd know where the g
 
 Lao was there. He was right under them, keeping pace, and he wasn't running. He was standing. His hands were still folded in front of him. The ground was carrying him, a long smooth swell of it rolling across the plain the way a wave rolls under a canoe. He rode on the front of it like it was nothing.
 
-There was hardly any dust. When the land dipped, the swell dipped with it. When there was a ridge, it went over. He didn't look up once.
+There was hardly any dust. When the land dipped, the swell dipped with it. When there was a ridge, it went over. Not even the grass he passed over was broken in his passing. He didn't look up once.
 
 Sokka watched for a long time. He kept waiting for the swell to stumble, the way a canoe does when you misjudge a wave, and it never did.
 
@@ -250,20 +250,22 @@ Toph climbed down last. She stood on the ground for a moment with her feet plant
 
 Lao was already there. He was sitting on the big flat rock, cross-legged, with his hands in his lap, like he'd been there all afternoon.
 
-Sokka hadn't seen him arrive. He'd looked over the side right before they landed, and the plain had been empty. Then he worked it out. Appa had to circle, and pick a spot, and come down. The ground didn't. He'd just gotten there first.
+Sokka hadn't seen him arrive. He'd looked over the side right before they landed, and the plain had been empty. Then he worked it out. Appa had to circle, and pick a spot, and come down. The ground hadn't. It'd carried him straight on. Sokka suspected he'd known where they would choose to land before Appa had sighted it. He ignored the discomfort of that thought. What it meant, though, was he'd gotten there first.
 
 Toph didn't go over to him. She didn't say anything to him either. She stomped once, hard, like she was about to raise her stone tent. Then she seemed to think better of it and just lay down on the bare ground where she was, with her back to him. She was asleep in about four breaths.
 
-Sokka sat down. He told himself he'd take the first watch. That was the plan. Somebody had to. Step one, stay awake. Step two, keep an eye on the scary rich guy. Step three, if the scary rich guy did anything, there was no step three, because Sokka had been trying to make a step three since the ghost town and hadn't come up with one. What was he going to do, throw a boomerang at him? It would come back. Sokka was less sure about himself.
+Sokka sat down. He told himself he'd take the first watch. That was the plan. Somebody had to. Step one, stay awake. Step two, keep an eye on the scary rich guy. Step three, if the scary rich guy did anything, there was no step three, because Sokka had been trying to make a step three since the ghost town and hadn't come up with one. What was he going to do, throw a boomerang at him? It would come back. Sokka was less sure he would, once a fight broke out.
 
 He looked at the rock. Lao hadn't moved. The light was going, the stars were coming out, and the moon was coming up over the ridge. He sat there in his good robes with his eyes half closed and his hands in his lap. He was more still than anything Sokka had ever seen. Sokka had sat on ice holes for hours waiting for a fish, and even he fidgeted. This man sat like the rock he was sitting on.
 
 There was no noise anywhere. No tank. No wind, really. Just the stream, and his sister breathing, and Appa's slow huge breaths, and Momo making little sleep noises. Nothing would come within ten miles that Lao didn't allow.
 
-Sokka lay back. The ground under him was warm from the day. He thought about Azula out there somewhere in the dark, and found he wasn't scared of her. He thought about the tank, and wasn't scared of that either. For the first time in three days, nothing in him was listening for engines.
+Sokka lay back. The ground under him was warm from the day. He thought about Azula out there somewhere in the dark, and found he wasn't scared of her. He thought about the tank, and wasn't scared of that either. For the first time in three days, nothing in him was listening for the rumble of engines.
 
 He felt safe.
 
 He lay there with his eyes open, looking at the still shape on the rock against the stars, and it slowly sank in what that meant.
 
-Azula had thrown lightning at her own uncle that afternoon. She'd chased them for three days without a break. And the most frightening thing that had happened all week was that Sokka felt completely, totally safe, and he knew exactly who he had to thank for it.
+Azula had thrown lightning at her own uncle that afternoon. She'd chased them for three days without a break. And the most frightening thing that had happened all week was that Sokka felt completely, totally safe.
+
+He knew exactly who he had to thank for it.
