@@ -1,0 +1,11 @@
+who: claude
+what: watchlist-fix
+why: "LLM-meta watchlist fixes; 'the way X always was'"
+when: 2026-11-07 23:16 UTC
+files: [edits.md]
+pipeline_version: 1.1
+skills_git: 6e1a7c5
+parent: 2026-11-07/2306_claude_tags-texture_pl-1.1
+lint_tics: 3
+words: 4393
+watchlist_hits: 1

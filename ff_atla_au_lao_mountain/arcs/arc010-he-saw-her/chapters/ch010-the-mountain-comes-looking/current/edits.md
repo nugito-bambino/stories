@@ -8,9 +8,9 @@ Azula had them. Sokka kept coming back to that afterward. For about three heartb
 
 "Well, look at this," she'd said. "Enemies and traitors, all working together." She'd raised her hands. She'd said she knew when she was beaten. Then she'd turned and thrown lightning at her uncle.
 
-It had happened too fast to stop. Iroh went down. Everyone threw everything they had at the spot where Azula had been standing. When the dust and smoke cleared, she was gone, the way she always was. Now Zuko knelt in the street beside his uncle, and the old man wasn't getting up.
+It had happened too fast to stop. Iroh went down. Everyone threw everything they had at the spot where Azula had been standing. When the dust and smoke cleared, she was gone, once again. Now Zuko knelt in the street beside his uncle, and the old man wasn't getting up.
 
-Sokka took a count, because counting was what he did when he was too tired to think. Katara, on his left, water still out of her skin. Aang, staff in hand, breathing hard. Toph, a few steps behind them on the packed dirt, arms crossed. Appa, at the end of the street. Momo, somewhere. Momo was always somewhere. Five, six. Everyone. Good.
+Sokka took a count, because inventory was what he did when he was too tired to think. Katara, on his left, water still out of her skin. Aang, staff in hand, breathing hard. Toph, a few steps behind them on the packed dirt, arms crossed. Appa, at the end of the street. Momo, somewhere. Momo was always somewhere. Five, six. Everyone. Good.
 
 He hadn't slept in, what, two days? Three? He'd lost track around the second time Azula's tank came rolling up the road while they were trying to make camp. Every time they landed, she found them. Every time they lay down, she found them. At one point he'd fallen asleep sitting up and dreamed about seal jerky so real he could smell it. He'd woken up chewing his own collar. Toph had named him Snoozles for that. It was not his favorite name.
 
@@ -136,7 +136,7 @@ Then he looked at Sokka, and something at the corner of his mouth moved. "It was
 
 "You are welcome."
 
-Toph didn't answer any of it. Sokka glanced back. She was sitting at the very front of the saddle with her knees up and her arms wrapped around them. Her face was turned a little off to the side the way it always was, toward where her father's voice came from. She looked like she was still waiting for the yelling.
+Toph didn't answer any of it. Sokka glanced back. She was sitting at the very front of the saddle with her knees up and her arms wrapped around them. Her face was turned a little off to the side, toward where her father's voice came from. She looked like she was still waiting for the yelling.
 
 ---
 

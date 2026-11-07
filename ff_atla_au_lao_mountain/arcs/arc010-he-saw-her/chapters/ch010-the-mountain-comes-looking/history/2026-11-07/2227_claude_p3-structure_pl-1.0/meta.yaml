@@ -1,0 +1,6 @@
+who: claude
+what: p3-structure
+migrated_from: v-20261107-222708-pass-3-structure
+pipeline_version: 1.0
+when: 2026-11-07 22:27 UTC
+note: migrated 2026-11-07; name inferred from the old label only
