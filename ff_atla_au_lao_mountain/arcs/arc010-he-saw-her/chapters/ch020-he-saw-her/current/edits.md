@@ -58,13 +58,13 @@ At his own dinner table in Gaoling, a week and a lifetime ago, she'd decided he 
 
 She found Toph around the far side of the cottage, sitting with her back to the wall and her bare feet flat on the rock.
 
-"It's all one piece," Toph said, before Katara could say anything. "The whole thing. No seams. No joins. He didn't stack it, he just *pulled it up*." She dug her heels in. "Nobody does that. Nobody does that while other people are *asleep on top of it*."
+"It's all one piece," Toph said, before Katara could say anything. "The whole thing. No seams. No joins. He didn't stack it, he just *pulled* it up." She dug her heels in. "Nobody does that. Nobody does that while other people are *asleep* on top of it."
 
 "Are you okay?"
 
 "I'm great. I'm sitting on a house." She turned her face a little away. "Go away, Katara. I'm thinking."
 
-Katara went away. She had a whole day's worth of chores in her head, the way she always did on a camp morning. She went looking for them. Water to fetch. Fire to build. Bedrolls to air.
+Katara went away. She had a whole day's worth of chores in her head, as she always did on a camp morning. She went looking for them. Water to fetch. Fire to build. Bedrolls to air.
 
 There was nothing to fetch, because the water came up out of the floor. The fire was already going. Somebody had shaken out the bedrolls and folded them on the bench, corners squared, like a servant had been through. Katara stood in the middle of the cottage with her hands on her hips and felt, absurdly, a little cheated. Those were *her* chores.
 
@@ -92,7 +92,7 @@ By evening, Sokka had built a fire outside, mostly so he could say he'd built so
 
 He sat on the far side of the fire from Toph, on a low stone seat he'd made while nobody was looking. It looked a lot less comfortable than the log Sokka had dragged up. He didn't seem to mind.
 
-The sun went down. The valley went blue, then black. Katara watched Toph across the fire and saw her jaw working, the way it did before she said something that would start a fight. She thought, *here it comes*.
+The sun went down. The valley went blue, then black. Katara watched Toph across the fire and saw her jaw working, as it did before she said something that would start a fight. She thought, *here it comes*.
 
 "I'm not going home," Toph said.
 
@@ -104,13 +104,13 @@ It came out loud. Aang stopped chewing. Katara braced herself. She waited for La
 
 Toph opened her mouth, then shut it. Lao went on before she could find anything to put in it.
 
-"I cannot make you," he said. "And I won't. I came to see that you were safe, and to say some things I should have said a long time ago. You are not coming home tonight, Toph. You are coming home when you decide to, and not before."
+"I cannot make you," he said. "And I will not. I came to see that you were safe, and to say some things I should have said a long time ago. You are not coming home tonight, Toph. You are coming home when you decide to, and not before."
 
 Toph sat there. Her hands were fists on her knees. Katara understood that this was worse, for Toph, than any shouting would have been. Toph had come out swinging, and there was nothing there to hit.
 
 "That's not fair," Toph said finally, which was such a Katara thing to say that Katara nearly laughed.
 
-"No," Lao agreed. "I imagine it isn't." The fire popped, and on Katara's left, Sokka very slowly lowered his bowl.
+"No," Lao agreed. "I imagine it is not." The fire popped, and on Katara's left, Sokka very slowly lowered his bowl.
 
 ---
 
@@ -134,7 +134,7 @@ Toph didn't say yes. She didn't get up and leave, either. Katara decided that co
 
 "The badgermoles," Toph said slowly.
 
-"Nobody builds an estate next to badgermoles. The steward thought I'd lost my mind. They knock down walls in the spring. They ruined the east garden twice." He smiled a little. "Your mother and I built it there on purpose. I hoped you would find them."
+"Nobody builds an estate next to badgermoles. The steward thought I had lost my mind. They knock down walls in the spring. They ruined the east garden twice." He smiled a little. "Your mother and I built it there on purpose. I hoped you would find them."
 
 "You *hoped*—" Toph sat forward. "I ran away! I was *six*! I snuck out in the middle of the night and walked into a cave with the biggest animals in the world, and I didn't come back until morning, and you *hoped*?"
 
@@ -142,7 +142,7 @@ Toph didn't say yes. She didn't get up and leave, either. Katara decided that co
 
 That stopped her. Katara looked at him, this soft-spoken man in his good robes, and tried to picture it. A father alone in the dark with his hand flat on the floor, feeling his little girl walk into a badgermole's den, and choosing not to go after her. She didn't know whether to admire it or be horrified. Honestly, a bit of both.
 
-"Then why didn't you just *teach* me?" Toph demanded. "If you're some kind of— whatever you are. You hired *Master Yu*. He taught me how to *breathe*!"
+"Then why didn't you just *teach* me?" Toph demanded. "If you're some kind of—whatever you are. You hired *Master Yu*. He taught me how to *breathe*!"
 
 "He did teach you to breathe," Lao said. "Quite badly. I told him to."
 
@@ -168,13 +168,13 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "I wasn't *scared*."
 
-"You threw him out of the ring in two moves. And afterwards you stood in the middle of it for a full breath, because you didn't know if you were allowed to cheer. Then you did."
+"You threw him out of the ring in two moves. And afterwards you stood in the middle of it for a full breath, because you did not know if you were allowed to cheer. Then you did."
 
-Toph had gone very still, the way she did when she was listening hard to the ground. Katara had never heard anyone talk about another person like that. He told it like Bato telling stories about Dad, as if every little piece was precious.
+Toph had gone very still, as she did when she was listening hard to the ground. Katara had never heard anyone talk about another person like that. He told it like Bato telling stories about Dad, as if every little piece was precious.
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
-"I was having dinner with the governor's people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I felt every match you ever fought there. Every one. The night you took the belt off the last champion, I laughed so hard into the soup that your mother had to tell the governor I'd swallowed wrong."
+"I was having dinner with the governor's people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I felt every match you ever fought there. Every one. The night you took the belt off the last champion, I laughed so hard into the soup that your mother had to tell the governor I had swallowed wrong."
 
 Sokka made a small noise. Katara elbowed him without looking, and he shut his mouth.
 
@@ -214,11 +214,11 @@ Katara thought about the dinner in Gaoling. The way he'd told Toph to blow on he
 
 "*What?*"
 
-"Watching you work it out. Every month you got away with something new. You'd come in to dinner with dirt on your feet and that face you make, the one where you're trying not to look pleased with yourself—"
+"Watching you work it out. Every month you got away with something new. You would come in to dinner with dirt on your feet and that face you make, the one where you are trying not to look pleased with yourself—"
 
 "I *washed* my feet."
 
-"You washed one," said Lao. "And we'd look at each other over the table and *not say anything*. It was the best part of our week."
+"You washed one," said Lao. "And we would look at each other over the table and *not* say anything. It was the best part of our week."
 
 Toph made a noise like a kettle coming to the boil.
 
@@ -300,7 +300,7 @@ Lao looked up from the fire.
 
 "It's a normal speed!"
 
-"I can feel Twinkle Toes fidgeting, and Appa breathing, and Momo scratching. I could feel every servant in that house. I knew when the cook was lying about the pastries. And you—" She jabbed a finger, roughly at him. "You were just *a man*. You walked like a man. You were heavy like a man. You never bent anything, not once, not anywhere I could feel it. Twelve years. *How?*"
+"I can feel Twinkle Toes fidgeting, and Appa breathing, and Momo scratching. I could feel every servant in that house. I knew when the cook was lying about the pastries. And you—" She jabbed a finger, roughly at him. "You were just a *man*. You walked like a man. You were heavy like a man. You never bent anything, not once, not anywhere I could feel it. Twelve years. *How?*"
 
 And Lao lit up. Katara had thought, all evening, that she'd seen him proud. She'd been wrong about that, too. He leaned forward on his stone seat with his whole face shining, like Aang when someone asked about the air temples, like Sokka with a new plan.
 
@@ -308,7 +308,7 @@ And Lao lit up. Katara had thought, all evening, that she'd seen him proud. She'
 
 Toph frowned. "That's not an answer."
 
-"I know exactly how you see, Toph. Better than anyone alive, I think. You listen. You sit still and let the world come to you, and you hear more of it than anyone I have ever met. So I learned to be quiet for you. My weight, my footsteps, my heart. All of it made small and ordinary, every hour you were in the house." He was beaming now. "And you kept *catching up*."
+"I know exactly how you see, Toph. Better than anyone alive, I think. You listen. You sit still and let the world come to you, and you hear more of it than anyone I have ever met. So I learned to be quiet for you. My weight, my footsteps, my heart. All of it made small and ordinary, every hour you were in the house." He was beaming now. "And you kept *catching* up."
 
 "I did?"
 
@@ -354,7 +354,7 @@ Aang had been bouncing in his seat for some time. Katara had seen it coming. He'
 
 He said it so gently that Aang didn't even look hurt, only surprised.
 
-"I am sorry, Avatar Aang. I cannot do that." He tilted his head a little, the way Toph did when she was listening to something none of them could hear. "That is Toph's. Isn't it? I can feel it. Like weather coming in. You are meant to learn it from her, and she's meant to be the one who teaches you."
+"I am sorry, Avatar Aang. I cannot do that." He tilted his head a little, the way Toph did when she was listening to something none of them could hear. "That is Toph's. Is it not? I can feel it. Like weather coming in. You are meant to learn it from her, and she is meant to be the one who teaches you."
 
 "Oh," said Aang. He looked at Toph, then back at Lao. "Okay. That's... okay. That makes sense, actually."
 
