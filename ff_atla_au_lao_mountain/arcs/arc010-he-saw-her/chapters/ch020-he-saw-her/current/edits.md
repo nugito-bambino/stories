@@ -52,7 +52,7 @@ He stood when he saw her, and bowed. It was a proper bow, the kind the servants 
 
 "You are very kind. It will do for a few days."
 
-He meant it, too. That was the thing. He wasn't fishing for praise. He honestly thought he owed them an apology for the *flue*.
+He meant it, too. He wasn't fishing for praise. He honestly thought he owed them an apology for the *flue*.
 
 At his own dinner table in Gaoling, a week and a lifetime ago, she'd decided he was cold. Polite and cold and so careful of his daughter that he'd turned her into a prisoner. That man had not built anyone a bath. This one had, overnight, without being asked, and was sorry about the cushions. It was generous, and odd, and a little much. Katara couldn't decide which of those was the important one.
 
@@ -84,7 +84,7 @@ Sokka came back and sat down hard next to Katara. "He doesn't sleep," he muttere
 
 "That's not the *point*, Katara."
 
-Toph didn't go near him all day. She didn't say a word to him, either. Katara counted. When Sokka told her on the flight how her father was keeping up, riding the ground like a wave, she'd only said "Huh." Katara had been close enough to hear it. It wasn't the *huh* of somebody who'd learned something new. It was the *huh* of somebody adding up a long column and not liking the total.
+Toph didn't go near him all day. She didn't say a word to him, either. Katara counted. When Sokka told her on the flight how her father was keeping up, riding the ground like a wave, she'd only said "Huh." Katara had been close enough to hear it. It was the *huh* of somebody adding up a long column and not liking the total.
 
 Once in the night, Katara had half woken and felt something in the ground. Not a sound, exactly. A hum, very low, coming up through the bench and into her back, steady as a heartbeat. Then it was gone, and she'd been asleep again before she could wonder about it.
 
@@ -126,7 +126,7 @@ Toph's head came up. "You *what*?"
 
 "You're an earthbender," Toph said.
 
-It wasn't a question. It was an accusation, and her whole face was furious, red to the ears. Katara had seen her that angry exactly once before, and it had been at Katara.
+She said it like an accusation, and her whole face was screwed up with fury. Katara had seen her that angry exactly once before, and it had been at Katara.
 
 Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet. No stance, no breath, no strain. She knew what bending cost, and that had cost him nothing. They had all known since then. But nobody had *said* it, and Katara realized now that nobody had wanted to say it first. It wasn't theirs to say.
 
