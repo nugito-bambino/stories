@@ -122,6 +122,10 @@ Next to Sokka, Katara said, very quietly, "He's an *earthbender*?" She was stari
 
 Sokka's mouth was hanging open. He closed it. It didn't help.
 
+He'd seen plenty of earthbending by now. The Earth Rumble guys grunted and stomped. Bumi cackled, but he still threw his whole crazy old body into it. Toph fought the ground like it owed her money. Every one of them looked like they were *doing* something.
+
+Lao hadn't looked like that at all. He'd looked like a man walking up to hug his kid, and the rock had just come along. Like Appa coming when Aang whistled.
+
 Then the stone sank, smooth as a bucket let down a well, and set Lao back on the street. The steps folded into the ground behind him like they'd never been there.
 
 That was it. That was all he said about it. Sokka had been braced for yelling, the way his own father would've yelled, or for that cold dinner-table voice talking about guards and walls. Instead Lao sounded like a man whose daughter had borrowed his good brush and left it to dry out.
@@ -166,7 +170,7 @@ And under all that, something else in him had gone very quiet and very polite.
 
 It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet. That didn't mean anything.
 
-That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. It wasn't the stairs, exactly. Lots of people could earthbend. Every bit of common sense he had said *rich guy*, and every bit of warrior he had said *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
+That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. It wasn't the stairs, exactly. Lots of people could earthbend. It was that he hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he had said *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
 
 He took his hand off his boomerang. Very slowly. It seemed polite.
 
