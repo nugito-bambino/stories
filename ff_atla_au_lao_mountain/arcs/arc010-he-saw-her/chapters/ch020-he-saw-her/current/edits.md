@@ -10,7 +10,7 @@ The second was the ceiling. They had gone to sleep in the open, in a little vall
 
 She tried to remember putting up a tent. She hadn't. Nobody had. Nobody had done anything last night but fall over.
 
-She sat up. The room was small and round and very clean. A bench ran along the curve of the wall, all of one piece with the floor, and she was lying on it. It was right where she'd fallen asleep, she realized. Somebody hadn't moved her. They'd lifted the ground she was lying on a foot into the air and built a wall around it.
+She sat up. The room was small and round and very clean. A bench ran along the curve of the wall, all of one piece with the floor, and she was lying on it. It was right where she'd fallen asleep, she realized. Somebody hadn't moved her. They'd lifted the ground she was lying on a foot into the air and built a wall around it. There wasn't a chisel mark anywhere.
 
 Across from her was a hearth, with a stone flue going up through the roof, and the coals in it were still glowing. Aang was asleep on the bench with Momo on his chest. Toph's patch of bench was empty.
 
@@ -84,7 +84,7 @@ Sokka came back and sat down hard next to Katara. "He doesn't sleep," he muttere
 
 "That's not the *point*, Katara."
 
-Toph didn't go near him all day. She didn't say a word to him, either. Katara counted. Last night her father had walked up to Appa's saddle on steps of rising stone and hugged her in front of everyone. Even then, she'd only said "Huh." Katara had been close enough to hear it. It wasn't the *huh* of somebody who'd learned something new. It was the *huh* of somebody adding up a long column and not liking the total.
+Toph didn't go near him all day. She didn't say a word to him, either. Katara counted. Last night her father had walked up to Appa's saddle on steps of rising stone and hugged her in front of everyone. When Sokka told her about the steps on the flight, she'd only said "Huh." Katara had been close enough to hear it. It wasn't the *huh* of somebody who'd learned something new. It was the *huh* of somebody adding up a long column and not liking the total.
 
 Once in the night, Katara had half woken and felt something in the ground. Not a sound, exactly. A hum, very low, coming up through the bench and into her back, steady as a heartbeat. Then it was gone, and she'd been asleep again before she could wonder about it.
 
@@ -118,9 +118,9 @@ Toph sat there. Her hands were fists on her knees. Katara understood that this w
 
 It wasn't a question. It was an accusation, and her whole face was furious, red to the ears. Katara had seen her that angry exactly once before, and it had been at Katara.
 
-Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet, as easily as climbing stairs at home. They had all known since then. But nobody had *said* it, and Katara realized now that nobody had wanted to say it first. It wasn't theirs to say.
+Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet. No stance, no breath, no strain. She knew what bending cost, and that had cost him nothing. They had all known since then. But nobody had *said* it, and Katara realized now that nobody had wanted to say it first. It wasn't theirs to say.
 
-"I felt you on those steps," Toph said. "Easy as walking. And I sat up on Appa the whole flight, and I thought about every single time you ever walked into a room, and I couldn't—" Her voice cracked and she shoved right through it. "Twelve years. I can feel a man lying from across a *courtyard*. And I never felt you. Not once."
+"One second I'm sitting on Appa," Toph said, "and the next you're up there *hugging* me. In the *air*. Snoozles had to tell me about the steps. And I sat up there the whole flight, and I thought about every single time you ever walked into a room, and I couldn't—" Her voice cracked and she shoved right through it. "Twelve years. I can feel a man lying from across a *courtyard*. And I never felt you. Not once. Not even then."
 
 "Yes," Lao said. "I am an earthbender." He considered. "Rather an old one."
 
