@@ -4,7 +4,7 @@
 
 ---
 
-Azula had them. That was the thing Sokka kept coming back to afterward. For about three heartbeats, the five of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
+Azula had them. That was the thing Sokka kept coming back to afterward. For about three heartbeats, the six of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
 
 "Well, look at this," she'd said. "Enemies and traitors, all working together." She'd raised her hands. She'd said she knew when she was beaten. Then she'd turned and thrown lightning at her uncle.
 
@@ -32,7 +32,7 @@ That was when the ground went quiet.
 
 He didn't feel it so much as notice it was missing. There'd been a sort of low noise under everything all day, the tank, the fighting, the wind knocking around in the empty houses. He hadn't known it was there until it stopped. The wind didn't stop. The sign still creaked on its nail. But underneath, something had gone still, like the whole town was holding its breath.
 
-It was the feeling out on the ice right before a seal came up, when even the water under the hole seemed to wait. Sokka's skin knew it before the rest of him did.
+It was the feeling out on the ice right before a tiger seal came up, when even the water under the hole seemed to wait. Sokka's skin knew it before the rest of him did.
 
 Toph froze mid-step. Sokka knew her well enough by now to know she never froze. She stomped, she shoved, she stood with her feet planted like she'd grown out of the rock. Her head tilted, the way it did when she was listening to something none of them could hear, and her face went slack.
 
@@ -88,7 +88,7 @@ That was fine. Probably he was just good with names. Some people were. Sokka had
 
 "Where is my daughter?" Lao asked.
 
-Nobody looked at Appa. Nobody looked at Appa *so hard*. Katara looked at Lao. Aang looked at Lao. Sokka looked at a spot about a foot to the left of Lao, where a broken barrel was, and gave the barrel his full attention. Momo, who had turned up on Appa's head at some point, looked at everyone.
+Nobody looked at Appa. Nobody looked at Appa *so* hard. Katara looked at Lao. Aang looked at Lao. Sokka looked at a spot about a foot to the left of Lao, where a broken barrel was, and gave the barrel his full attention. Momo, who had turned up on Appa's head at some point, looked at everyone.
 
 *Fine.* Sokka was the plan guy. Plans were his whole thing. He'd talked a whole Earth Kingdom village into believing his sister was an earthbender, and gotten her arrested on purpose. He could lie to one rich guy in nice robes.
 
@@ -218,7 +218,7 @@ Appa made a low, uncertain noise. He shifted his weight from leg to leg, all six
 
 "Thank you, Avatar," Lao said. "But I am heavier than I look. And he has carried enough today." He reached out and laid one hand on Appa's nose, very gently. Appa stopped shifting under it, then huffed. "I will keep up."
 
-Sokka looked at the silk slippers. He looked at Appa, who could outfly anything Sokka had ever seen with a full saddle and a lemur on his head. He had no idea how a guy in slippers was going to keep up with that. Stairs were one thing. But he was too tired to argue, and Lao didn't seem like a man who joked about his feet.
+Sokka looked at the silk slippers. He looked at Appa, who could outfly anything Sokka had ever seen with a full saddle and a flying lemur on his head. He had no idea how a guy in slippers was going to keep up with that. Stairs were one thing. But he was too tired to argue, and Lao didn't seem like a man who joked about his feet.
 
 They climbed up. Katara took the reins, because Sokka didn't trust himself not to fall asleep with them in his hand. Aang sat on Appa's head. Sokka ended up in the back of the saddle, next to Toph, who still hadn't moved.
 
