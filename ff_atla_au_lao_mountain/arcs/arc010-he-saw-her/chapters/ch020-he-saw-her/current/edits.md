@@ -184,7 +184,31 @@ Toph had gone very still, as she did when she was listening hard to the ground. 
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
-"I was having dinner with the governor's people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I felt every match you ever fought there. Every one. The night you took the belt off the last champion, I laughed so hard into the soup that your mother had to tell the governor I had swallowed wrong."
+"I was having dinner with the governor's people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I felt every second of it."
+
+"See? You weren't *there*."
+
+"Not for that one." He paused. "Afterwards, your mother informed me that she would not be sitting through another dinner."
+
+Toph's face did something complicated. "What does that mean?"
+
+"It means we went," Lao said. "Every match after the first. We bought some truly terrible hats. And I did something about our feet, so you would not know us."
+
+For a moment Toph didn't move at all. Katara watched it land on her, one piece at a time.
+
+"Third row," Toph said slowly. "By the post. The couple." Her voice climbed. "The lady who yelled *break his nose, sweetie*!"
+
+"Your mother is very enthusiastic."
+
+"They walked *weird*! He kind of shuffled, and she did this little hop, and they were *nothing* like you! I thought they were just some sad old earthbenders who really liked the Rumble!" Toph's hands came up and grabbed her own hair. "They were there before anybody knew who I *was*. They never missed one. Not *one*."
+
+"No," Lao said. "We never did. When you took the belt off the last champion, your mother stood up on the bench."
+
+Katara had seen Toph angry, and smug, and once, briefly, scared. She had never seen her blush. It started at her collar and went all the way up to her hairline, a red so total it looked like it hurt.
+
+"That is *so embarrassing*," Toph said. "You're both *so embarrassing*. Do you know how many times I almost threw a rock at that hat? I can't *believe* you. I can't believe—" She was grinning. She couldn't stop. She'd ducked her head to hide it, which did nothing, because the grin went all the way back to her ears.
+
+*They were there*, Katara thought. *The whole time. Cheering.*
 
 Sokka made a small noise. Katara elbowed him without looking, and he shut his mouth.
 
