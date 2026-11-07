@@ -4,7 +4,7 @@
 
 ---
 
-Azula had them. That was the thing Sokka kept coming back to afterward. For about three heartbeats, the six of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
+Azula had them. Sokka kept coming back to that afterward. For about three heartbeats, the six of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
 
 "Well, look at this," she'd said. "Enemies and traitors, all working together." She'd raised her hands. She'd said she knew when she was beaten. Then she'd turned and thrown lightning at her uncle.
 
@@ -170,7 +170,7 @@ And under all that, something else in him had gone very quiet and very polite.
 
 It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet. That didn't mean anything.
 
-That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. It wasn't the stairs, exactly. Lots of people could earthbend. It was that he hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he had said *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
+That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he had said *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
 
 He took his hand off his boomerang. Very slowly. It seemed polite.
 
@@ -206,7 +206,7 @@ But it stuck with him, the standing thing. Sokka supposed a dad might be able to
 
 He said it like an innkeeper. Like a man telling you the beds were clean and breakfast was at sunrise. There was no threat in it, no boasting, nothing that would make you look twice. He just said it.
 
-Ten miles. Sokka read maps. He knew how much ground ten miles was, all the way around. He tried to picture one man holding all of it, and his brain politely declined. He believed him completely anyway, and that was worse.
+Ten miles. Sokka read maps. He knew how much ground ten miles was, all the way around. He tried to picture one man holding all of it, and his brain politely declined. He believed him completely anyway. Sokka had never believed an innkeeper in his life.
 
 He didn't say anything about Toph coming home. Sokka waited for it. Toph, up in the saddle, waited for it. It didn't come.
 
