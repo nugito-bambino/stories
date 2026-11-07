@@ -58,7 +58,7 @@ Sokka knew him. He'd eaten this man's food.
 
 Lao Beifong. Toph's father. A few days ago, maybe a week, Sokka had sat at his table in Gaoling. He'd eaten some of the best roast turtle-duck of his life there, and a dumpling thing with meat in it that he still thought about. He'd had thirds of the dumplings. Katara had kicked him under the table at seconds. He'd had thirds anyway, because a warrior didn't let good food go to waste in a war.
 
-And this man had sat at the head of that table and talked about his daughter like she was a teacup. *Fragile.* *Blind.* *Helpless.* Sokka remembered thinking the guy had no idea who he was talking about.
+And this man had talked about his daughter like she was a teacup, at the head of that table and again outside the arena. *Fragile.* *Blind.* *Helpless.* Sokka remembered thinking the guy had no idea who he was talking about.
 
 So this was fine. This was a rich guy. Rich guys were annoying, but they weren't dangerous on their own. They had guards for that, and this one had apparently forgotten his.
 
@@ -128,7 +128,7 @@ Lao hadn't looked like that at all. He'd looked like a man walking up to hug his
 
 Then the stone sank, smooth as a bucket let down a well, and set Lao back on the street. The steps folded into the ground behind him like they'd never been there.
 
-That was it. That was all he said about it. Sokka had been braced for yelling, the way his own father would've yelled, or for that cold dinner-table voice talking about guards and walls. Instead Lao sounded like a man whose daughter had borrowed his good brush and left it to dry out.
+That was it. That was all he said about it. Sokka had been braced for yelling, the way his own father would've yelled, or for that cold voice from their last night in Gaoling, talking about guards and walls. Instead Lao sounded like a man whose daughter had borrowed his good brush and left it to dry out.
 
 Then he looked at Sokka, and something at the corner of his mouth moved. "It was a good effort, Master Sokka. Thank you for it. I am glad she has friends who will lie for her." A pause, very slight. "We can work on the lying."
 
@@ -220,7 +220,7 @@ Appa made a low, uncertain noise. He shifted his weight from leg to leg, all six
 
 Sokka looked at the silk slippers. He looked at Appa, who could outfly anything Sokka had ever seen with a full saddle and a flying lemur on his head. He had no idea how a guy in slippers was going to keep up with that. Stairs were one thing. But he was too tired to argue, and Lao didn't seem like a man who joked about his feet.
 
-They climbed up. Katara took the reins, because Sokka didn't trust himself not to fall asleep with them in his hand. Aang sat on Appa's head. Sokka ended up in the back of the saddle, next to Toph, who still hadn't moved.
+They climbed up. Katara took the reins, because Sokka didn't trust himself not to fall asleep with them in his hand. Aang sat on Appa's head. Sokka ended up at the front of the saddle, next to Toph, who still hadn't moved.
 
 "Yip yip."
 
