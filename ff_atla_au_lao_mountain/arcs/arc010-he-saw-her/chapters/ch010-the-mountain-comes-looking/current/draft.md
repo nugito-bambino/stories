@@ -154,6 +154,12 @@ Sokka had no idea what *recenter* meant. It sounded like something rich people d
 
 Zuko didn't look up. He didn't even seem to know anyone new was there. He was bent over Iroh, who was staring at them with a look more intense than any he'd had with Azula, saying something too quiet to hear. The rest of the world had gone away for Zuko.
 
+Sokka had done the warrior's math on Iroh a long time ago, the first time he'd seen him trailing after Zuko. The round belly, the tea, the laugh like a kettle on the boil. None of it had fooled him for long. Nobody got that old following a banished prince around a war unless he was very, very good at it. And Sokka had watched him fight today, for about a minute, which had been plenty.
+
+Zuko was dangerous the way a wildfire was dangerous. He was skilled, and fast, and angry enough to keep coming. But nobody had sat him down and taught him to read a man before the fight started, the way Dad had taught Sokka. Iroh had been reading men since before Dad was born. If anyone in that street could tell what Lao was, it was him.
+
+Whatever Iroh had read just now, lying there with the lightning still in him, it had been enough. He hadn't looked away from Lao since.
+
 Sokka heard it, though. He heard it fine.
 
 *Felt.* Two valleys over, a tank, the way Sokka might feel a tiger seal tug on a fishing line. And *good of her to leave*. He hadn't said it like a turn of phrase. He'd meant it, word for word.
@@ -162,7 +168,7 @@ Sokka ran back through the fight. Azula throwing fire down the street. Azula thr
 
 Sokka looked at that calm face and had a very cold feeling. Not every way that could have gone had left Azula walking away, he suspected. Maybe none of them had, if the fight had gone on just a little bit longer. Azula hadn't gotten away from *them* today. She'd gotten away from *him*, and she would never know how close it had been.
 
-He looked at Lao again, properly this time, and did the math of a warrior his father had trained him to do before he left. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe older, but standing straight. Manners like he imagined he'd find in a palace.
+He looked at Lao again, properly this time, and did the math of a warrior his father had trained him to do before he left. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, but standing straight. Manners like he imagined he'd find in a palace.
 
 He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes still said harmless rich man, the kind you could outrun, out-talk, or just leave behind at a dinner table. If this guy started a fight, Sokka's warrior brain almost dismissed him. For a moment it suggested that you could hit him once and he'd fall over and cry for his servants.
 

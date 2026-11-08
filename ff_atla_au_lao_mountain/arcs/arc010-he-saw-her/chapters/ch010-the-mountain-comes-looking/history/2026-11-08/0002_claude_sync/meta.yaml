@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: 'ch01 re-synced after the Iroh/Zuko beat'
+when: 2026-11-08 00:02 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: ced2e3f
+parent: 2026-11-07/2359_claude_conductor-insert
+lint_tics: 3
+words: 4725
+watchlist_hits: 2

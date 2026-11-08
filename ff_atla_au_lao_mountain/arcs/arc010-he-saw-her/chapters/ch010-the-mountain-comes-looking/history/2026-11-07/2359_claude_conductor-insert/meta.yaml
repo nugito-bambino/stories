@@ -1,0 +1,11 @@
+who: claude
+what: conductor-insert
+why: "nugito: Sokka's warrior math on Iroh vs Zuko; cut 'maybe older'"
+when: 2026-11-07 23:59 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 1f588a7
+parent: 2026-11-07/2351_claude_sync
+lint_tics: 3
+words: 4725
+watchlist_hits: 2
