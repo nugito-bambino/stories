@@ -1,0 +1,11 @@
+who: claude
+what: continuity-fix
+why: 'Lao looks ~30 (canon look), younger than Hakoda'
+when: 2026-11-07 23:55 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 1f588a7
+parent: 2026-11-07/2352_claude_lessons-pass_pl-1.2
+lint_tics: 5
+words: 5971
+watchlist_hits: 0

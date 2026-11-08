@@ -1,0 +1,12 @@
+who: claude
+what: lessons-pass
+why: "fresh pass applying nugito's ch01 lessons; conductor trimmed two igloo touches (over-tie)"
+when: 2026-11-07 23:52 UTC
+files: [edits.md]
+pipeline_version: 1.2
+skills_git: eeccf96
+parent: 2026-11-07/2349_claude_continuity-fix
+lint_tics: 5
+words: 5967
+watchlist_hits: 0
+check: 'content OK, +4.6%, watchlist 2→0'

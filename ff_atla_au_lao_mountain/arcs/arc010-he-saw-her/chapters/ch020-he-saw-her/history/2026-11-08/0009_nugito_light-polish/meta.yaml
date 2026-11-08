@@ -1,0 +1,11 @@
+who: nugito
+what: light-polish
+why: "nugito's in-progress ch02 markup, before Claude's Katara-not-counting fix"
+when: 2026-11-08 00:09 UTC
+files: [edits.md, edits-pre-nugito.md]
+pipeline_version: n/a
+skills_git: bd129db
+parent: 2026-11-07/2355_claude_continuity-fix
+lint_tics: 5
+words: 6003
+watchlist_hits: 0

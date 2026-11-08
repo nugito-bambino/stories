@@ -1,0 +1,11 @@
+who: claude
+what: continuity-fix
+why: 'Mistress Katara (match ch01), hum sentence watchlist fix'
+when: 2026-11-07 23:49 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: eeccf96
+parent: 2026-11-07/2316_claude_watchlist-fix_pl-1.1
+lint_tics: 5
+words: 5725
+watchlist_hits: 2

@@ -13,3 +13,11 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-07 22:59 · claude · p6-continuity-fixes-and-inserts · pl-1.0 · (renamed by conductor: contents known) · migrated from `v-20261107-225907-pre-tags` · `2026-11-07/2259_claude_p6-continuity-fixes-and-inserts_pl-1.0`
 - 2026-11-07 23:06 · claude · tags-texture · pl-1.1 · (renamed by conductor: contents known) · migrated from `v-20261107-230630-pre-watchlist` · `2026-11-07/2306_claude_tags-texture_pl-1.1`
 - 2026-11-07 23:16 · claude · watchlist-fix · pl-1.1 · 5725w · LLM-meta watchlist fixes; 'the way X always was' · `2026-11-07/2316_claude_watchlist-fix_pl-1.1`
+- 2026-11-07 23:49 · claude · continuity-fix · 5725w · Mistress Katara (match ch01), hum sentence watchlist fix · `2026-11-07/2349_claude_continuity-fix`
+- 2026-11-07 23:52 · claude · lessons-pass · pl-1.2 · 5967w · fresh pass applying nugito's ch01 lessons; conductor trimmed two igloo touches (over-tie) · `2026-11-07/2352_claude_lessons-pass_pl-1.2`
+- 2026-11-07 23:55 · claude · continuity-fix · 5971w · Lao looks ~30 (canon look), younger than Hakoda · `2026-11-07/2355_claude_continuity-fix`
+- 2026-11-08 00:09 · nugito · light-polish · 6003w · nugito's in-progress ch02 markup, before Claude's Katara-not-counting fix · `2026-11-08/0009_nugito_light-polish`
+- 2026-11-08 00:10 · claude · continuity-fix · 6028w · Katara watches, not counts (nugito): three lines · `2026-11-08/0010_claude_continuity-fix`
+- 2026-11-08 01:13 · nugito · heavy-markup-polish · 6180w · nugito's ch02 markup · `2026-11-08/0113_nugito_heavy-markup-polish`
+- 2026-11-08 01:14 · claude · p5-polish · pl-1.3 · 6226w · typos in nugito's lines; warmth ending ('You're warm') · `2026-11-08/0114_claude_p5-polish_pl-1.3`
+- 2026-11-08 01:14 · claude · sync · 6226w · ch02 synced · `2026-11-08/0114_claude_sync`

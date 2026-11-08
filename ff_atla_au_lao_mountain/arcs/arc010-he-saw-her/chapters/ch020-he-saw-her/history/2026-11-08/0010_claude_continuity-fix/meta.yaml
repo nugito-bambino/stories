@@ -1,0 +1,11 @@
+who: claude
+what: continuity-fix
+why: 'Katara watches, not counts (nugito): three lines'
+when: 2026-11-08 00:10 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: bd129db
+parent: 2026-11-08/0009_nugito_light-polish
+lint_tics: 6
+words: 6028
+watchlist_hits: 0
