@@ -1,0 +1,12 @@
+who: claude
+what: p5-polish
+why: "polish of nugito's 2nd pass: one clarity fix ('done the same' → 'fidgeted too')"
+when: 2026-11-08 00:33 UTC
+files: [edits.md]
+pipeline_version: 1.2
+skills_git: a2a90bc
+parent: 2026-11-08/0033_nugito_light-polish
+lint_tics: 3
+words: 4794
+watchlist_hits: 2
+check: '1 change'

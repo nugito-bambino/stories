@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "ch01 synced after nugito's 2nd pass"
+when: 2026-11-08 00:33 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: a2a90bc
+parent: 2026-11-08/0033_claude_p5-polish_pl-1.2
+lint_tics: 3
+words: 4794
+watchlist_hits: 2
