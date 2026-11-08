@@ -224,7 +224,7 @@ He didn't say anything about Toph coming home. Sokka waited for it. Toph, up in 
 
 Appa made a low, uncertain noise. He shifted his weight from leg to leg, all six of them, and looked at Lao with one big eye, and didn't kneel down.
 
-"Thank you, Avatar," Lao said. "But I am heavier than I look. And he has carried enough today. He has been stalwart and unyielding, to my knowledge. He deserves his rest as well." He reached out and laid one hand on Appa's nose, very gently. Appa stopped shifting under it, then huffed. "I will keep up."
+"Thank you, Avatar Aang," Lao said. "But I am heavier than I look. And he has carried enough today. He has been stalwart and unyielding, to my knowledge. He deserves his rest as well." He reached out and laid one hand on Appa's nose, very gently. Appa stopped shifting under it, then huffed. "I will keep up."
 
 Sokka looked at the silk slippers. He looked at Appa, who could outfly anything Sokka had ever seen with a full saddle and a flying lemur on his head. He had no idea how a guy in slippers was going to keep up with that. Stairs were one thing. But he was too tired to argue, and Lao didn't seem like a man who joked about his feet.
 

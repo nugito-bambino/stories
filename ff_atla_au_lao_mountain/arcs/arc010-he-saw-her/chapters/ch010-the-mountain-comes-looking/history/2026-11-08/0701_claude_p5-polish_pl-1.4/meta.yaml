@@ -1,0 +1,12 @@
+who: claude
+what: p5-polish
+why: 'final polish before sync'
+when: 2026-11-08 07:01 UTC
+files: [edits.md]
+pipeline_version: 1.4
+skills_git: 8b16afa
+parent: 2026-11-08/0033_claude_sync
+lint_tics: 3
+words: 4795
+watchlist_hits: 1
+check: 'lint ok'

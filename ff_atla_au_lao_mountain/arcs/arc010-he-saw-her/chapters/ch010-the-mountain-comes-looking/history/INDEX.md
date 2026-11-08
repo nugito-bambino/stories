@@ -23,3 +23,5 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-08 00:33 · nugito · light-polish · 4792w · nugito's second ch01 pass: flow and vibe refinement · `2026-11-08/0033_nugito_light-polish`
 - 2026-11-08 00:33 · claude · p5-polish · pl-1.2 · 4794w · polish of nugito's 2nd pass: one clarity fix ('done the same' → 'fidgeted too') · `2026-11-08/0033_claude_p5-polish_pl-1.2`
 - 2026-11-08 00:33 · claude · sync · 4794w · ch01 synced after nugito's 2nd pass · `2026-11-08/0033_claude_sync`
+- 2026-11-08 07:01 · claude · p5-polish · pl-1.4 · 4795w · final polish before sync · `2026-11-08/0701_claude_p5-polish_pl-1.4`
+- 2026-11-08 07:01 · claude · sync · 4795w · synced on nugito's word (chapters below 6) · `2026-11-08/0701_claude_sync`
