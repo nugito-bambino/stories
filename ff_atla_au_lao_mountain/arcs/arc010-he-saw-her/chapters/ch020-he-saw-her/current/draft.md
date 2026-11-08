@@ -108,7 +108,7 @@ Toph opened her mouth, then shut it. Lao went on before she could find anything 
 
 Toph sat there. Her hands were fists on her knees. Katara understood that this was worse, for Toph, than any shouting would have been. Toph had come out swinging, and there was nothing there to hit.
 
-"That's not fair," Toph said finally, which was such a Katara thing to say that Katara nearly laughed.
+"That's not fair," Toph sulked finally, which was such a Katara thing to say that Katara nearly laughed.
 
 "No," Lao agreed. "I imagine it is not." The fire popped, and on Katara's left, Sokka very slowly lowered his bowl.
 
@@ -126,7 +126,7 @@ Toph's head came up. "You *what*?"
 
 "You're an earthbender," Toph declared.
 
-There was no question in her tone. She said it like an accusation, and her whole face was screwed up with fury. Katara had seen her that angry exactly once before, and it had been directed at Katara then.
+There was no question in her tone. There was an accusation. Her whole face was screwed up with fury. Katara had seen her that angry exactly once before, and it had been directed at Katara then.
 
 Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet. No stance, no breath, no strain. She knew what bending cost, the energy it drained from you, and that had cost him nothing. They had all known since then. But nobody had *said* it. Katara realized now that nobody had wanted to say it first. It wasn't theirs to say.
 
@@ -176,7 +176,7 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "A *quarter* inch."
 
-"Half an inch," Lao said gently, "and you stayed like that until they rang the gong. Your heart was going like a flying lemur's."
+"Half an inch," Lao corrected gently, "and you stayed like that until they rang the gong. Your heart was going like a flying lemur's."
 
 "I wasn't *scared*."
 
@@ -202,19 +202,19 @@ For a moment Toph didn't move at all. Katara watched her put it together, one pi
 
 "Your mother was very excited."
 
-"They walked *weird*! He kind of shuffled, and she did this little hop, and they were *nothing* like you! I thought they were just some sad old earthbenders who really liked the Rumble!" Toph's hands came up and grabbed her own hair. "They were there before anybody knew who I *was*. I wasn't called the Blind Bandit till the *third match* and they were *already there* by then. They never missed one. Not *one*."
+"They walked *weird*! He kind of shuffled, and she did this little hop, and they were *nothing* like you! I thought they were just some sad old earthbenders who really liked the Rumble!" Toph's hands came up and grabbed her own hair. "They were there before anybody knew who I *was*. I wasn't called the Blind Bandit till the *third match* and they were *already there* by then. Cheering! They never missed one. Not *one*."
 
 "No," Lao said. "We never did. When you took the belt off the last champion, your mother stood up on the bench."
 
 Katara had seen Toph angry, and smug, and once, briefly, scared. She had never seen her blush. It started at her collar and went all the way up to her hairline, a red so total it looked like it hurt.
 
-"That is *so embarrassing*," Toph said. "You're both *so embarrassing*. Do you know how many times I almost threw a rock at that hat? I can't *believe* you. I can't believe—" She was grinning. She couldn't stop. She'd ducked her head to hide it, which did nothing, because the grin went all the way back to her ears.
+"That is *so embarrassing*," Toph said. "You're both *so embarrassing*. Do you know how many times I almost threw a rock at that hat? I felt the dam—dang stones in it. It was so *distracting.* I can't *believe* you. I can't believe—" She was grinning. She couldn't stop. She'd ducked her head to hide it, which did nothing, because the grin went all the way back to her ears.
 
 *They were there*, Katara thought. *The whole time. Cheering.*
 
 Sokka made a small noise. Katara elbowed him without looking, and he shut his mouth.
 
-"And the night the badgermoles taught you to see," Lao went on, softer. "The very first time. You were standing in the big cave, and the mother came up behind you, and you turned around and *knew* she was there before she touched you. You sat down on the floor of that cave and laughed until you got the hiccups."
+"And the night the badgermoles taught you to see," Lao went on, softer. "The very first time. You were standing in the big cave, and the mother came up behind you, and you turned around and *knew* she was there before she touched you. You sat down on the floor of that cave and laughed until you got the hiccups before she found the right cavern."
 
 "I never told anybody that," Toph whispered.
 
@@ -238,7 +238,7 @@ She caught Sokka looking at her across the fire. Just for a second. He knew exac
 
 "A *cover story*?"
 
-"The guards, the hiding, the fragile daughter no one in Gaoling has ever met. If people believe the Beifongs have a blind girl too delicate to leave the house, they do not look at her very hard. They do not wonder what she gets up to at night." He looked a little rueful. "And they certainly do not wonder about her father. I will admit I played it rather well. Perhaps a bit *too* well. I have had a long time to practice looking harmless."
+"The guards, the hiding, the fragile daughter no one in Gaoling has ever met. If people believe the Beifongs have a little blind girl too delicate to leave the house, they do not look at her very hard. Not even the Fire Nation is afraid of that earthbender. They do not question what she gets up to at night." He looked a little rueful. "And they certainly do not wonder about her father. I will admit I played it rather well. Perhaps a bit *too* well. I have had a long time to practice looking harmless."
 
 Katara thought about the dinner in Gaoling. The way he'd told Toph to blow on her soup. The way he'd talked about her in front of her, as if she weren't there. And how she'd judged him for it all the way back to the bison. She'd been right about what it looked like. She'd just been wrong about everything else.
 
@@ -264,7 +264,7 @@ Aang made a strangled sound that might have been a laugh. Toph turned her face t
 
 "So why didn't you *stop* me?" Toph said. "If you feel everything."
 
-"I was sitting." Lao said it as though it were a perfectly reasonable answer. "I felt you go, from a long way off, and got up before I was finished, and then I had to sit down again two valleys back."
+"I was sitting out of town." Lao said it as though it were a perfectly reasonable answer. "I felt you go, from a long way off, and got up before I was finished, and then I had to sit down again two valleys back."
 
 Sokka leaned over to Katara. "That's the *recenter* thing," he whispered, like that cleared anything up.
 
@@ -292,7 +292,7 @@ Lao didn't say anything. Katara glanced over at him and saw his face.
 
 He was watching Toph's fingers move across the jade, and he looked like a man watching his daughter win the Earth Rumble all over again. Proud, and soft, and very carefully quiet. He didn't say *I know*.
 
-Katara looked at the tablet. Every character on it was cut to exactly the right depth for a fingertip, rounded at the edges, spaced so they wouldn't run together. Someone had made it who knew precisely how Toph read, and had known for years. And Katara thought about a garden full of little plaques. Poems, and the names of trees. Gate stones and marker posts on a road a hidden girl could walk barefoot in the dark.
+Katara looked at the tablet. Every character on it was cut to exactly the right depth for a fingertip, rounded at the edges, spaced so they wouldn't run together. The person who made it knew precisely how Toph read, and had known for years. And Katara thought about a garden full of little plaques. Poems, and the names of trees. Gate stones and marker posts on a road a hidden girl could walk barefoot in the dark.
 
 Nobody put poems on plaques in a garden by accident. Not in a house where the daughter supposedly never went outside.
 
@@ -314,7 +314,7 @@ Katara was ashamed of the jealousy, and she kept it to herself. She kept the pla
 
 Toph's fingers stopped. She went back to the start and read it again, out loud this time, under her breath, like she was checking she'd gotten it right.
 
-"'Toph dear. Your father has told you by now, and you're asking whether I knew. Oh, of course I know, Toph dear.'" Her voice wobbled, and she shoved right through it. "'Oh, my baby. It's too soon! But I know you're just like your father. Be safe. Have fun. I love you.'"
+"'Toph dear. Your father has told you by now, and you're asking whether I knew. Oh, of course I know, my little love.'" Her voice wobbled, and she shoved right through it. "'Oh, my baby. It's too soon! But I know you're just like your father. Be safe. Have fun. I love you.'"
 
 That was all of it. Toph's fingers stayed on the last line, and Katara had to look away.
 
@@ -374,7 +374,7 @@ Toph didn't say anything. She had her arms crossed tight over the jade in her sh
 
 "Don't call me that in front of people."
 
-"Of course not."
+"I will consider it."
 
 "I *mean* it."
 

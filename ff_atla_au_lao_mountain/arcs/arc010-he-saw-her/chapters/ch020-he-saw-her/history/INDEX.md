@@ -21,3 +21,6 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-08 01:13 · nugito · heavy-markup-polish · 6180w · nugito's ch02 markup · `2026-11-08/0113_nugito_heavy-markup-polish`
 - 2026-11-08 01:14 · claude · p5-polish · pl-1.3 · 6226w · typos in nugito's lines; warmth ending ('You're warm') · `2026-11-08/0114_claude_p5-polish_pl-1.3`
 - 2026-11-08 01:14 · claude · sync · 6226w · ch02 synced · `2026-11-08/0114_claude_sync`
+- 2026-11-08 07:01 · nugito · light-polish · 6258w · nugito's post-sync ch02 touches (sulked, corrected, dam—dang, my little love, I will consider it) · `2026-11-08/0701_nugito_light-polish`
+- 2026-11-08 07:01 · claude · p5-polish · pl-1.4 · 6257w · final polish before sync · `2026-11-08/0701_claude_p5-polish_pl-1.4`
+- 2026-11-08 07:01 · claude · sync · 6257w · synced on nugito's word (chapters below 6) · `2026-11-08/0701_claude_sync`

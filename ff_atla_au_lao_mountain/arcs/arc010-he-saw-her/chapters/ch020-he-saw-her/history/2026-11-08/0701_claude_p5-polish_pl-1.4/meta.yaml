@@ -1,0 +1,12 @@
+who: claude
+what: p5-polish
+why: 'final polish before sync'
+when: 2026-11-08 07:01 UTC
+files: [edits.md]
+pipeline_version: 1.4
+skills_git: 8b16afa
+parent: 2026-11-08/0701_nugito_light-polish
+lint_tics: 6
+words: 6257
+watchlist_hits: 0
+check: 'lint ok'
