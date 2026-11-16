@@ -66,7 +66,7 @@ She found Toph around the far side of the cottage, sitting with her back to the 
 
 Katara went away. She had a whole day's worth of chores in her head. She'd had one every morning since she was eight, when Gran Gran first needed the help. She went looking for them. Water to fetch. Fire to build. Bedrolls to air.
 
-There was nothing to fetch, because the water came up out of the floor. The fire was already going. Somebody had shaken out the bedrolls and folded them on the bench, corners squared, like a servant had been through. Katara stood in the middle of the cottage with her hands on her hips and felt, absurdly, a little cheated. 
+There was nothing to fetch, because the water came up out of the floor. The fire was already going. Somebody had shaken out the bedrolls and folded them on the bench, corners squared, like a servant had been through. Katara stood in the middle of the cottage with her hands on her hips and felt, absurdly, a little cheated.
 
 Those were *her* chores.
 
@@ -90,7 +90,7 @@ Toph didn't go near him all day. She didn't say a word to him, either. Katara wa
 
 Once in the night, Katara had half woken and felt a hum in the ground. It was too low to hear, really. It came up through the bench and into her back, steady as a heartbeat. Then it was gone, and she'd been asleep again before she could wonder about it.
 
-By evening, Sokka had built a fire outside, mostly so he could say he'd built something. Katara made dinner from their own supplies, plus the plums, and handed out bowls. Aang ate everything, and Momo ate Aang's plum pits. Sokka had seconds. Toph ate half of hers and put the bowl down on the rock beside her. 
+By evening, Sokka had built a fire outside, mostly so he could say he'd built something. Katara made dinner from their own supplies, plus the plums, and handed out bowls. Aang ate everything, and Momo ate Aang's plum pits. Sokka had seconds. Toph ate half of hers and put the bowl down on the rock beside her.
 
 Katara saw, and let it go, just this once. Nobody ate much on a night their whole family was being turned inside out. "It smells wonderful, Mistress Katara," Lao said. "I am afraid I have already eaten, but I thank you all the same." Sokka gave Katara a look that said *told you*.
 
@@ -132,7 +132,7 @@ Toph's head came up. "You *what*?"
 
 There was no question in her tone. There was, however, an accusation. Her whole face was screwed up with fury. Katara had seen her that angry exactly once before, and it had been directed at Katara then.
 
-Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet. No stance, no breath, no strain. She knew what bending cost, the energy it drained from you, and that had cost him nothing at all. 
+Of course he was. Katara had watched him walk up to the saddle on stone steps that rose to meet his feet. No stance, no breath, no strain. She knew what bending cost, the energy it drained from you, and that had cost him nothing at all.
 
 They had all known since then. But nobody had *said* it. Katara realized now that nobody had wanted to say it first. It wasn't theirs to say.
 
@@ -146,7 +146,7 @@ They had all known since then. But nobody had *said* it. Katara realized now tha
 
 Toph didn't say yes. She didn't get up and leave, either. Katara decided that was a start.
 
-"You know what's in the hills behind the house," Lao said.
+"You know what is in the hills behind the house," Lao said.
 
 "The badgermoles," Toph said slowly.
 
@@ -164,7 +164,7 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "You *told* him to?"
 
-"Every earthbender has a style, Toph, and mine is a very old one. Some people would know it. If not from personal experience, then from legends and old scrolls. Nobody actually uses it these days, you see, but among a particular group of very frightened people, it is known. 
+"Every earthbender has a style, Toph, and mine is a very old one. Some people would know it. If not from personal experience, then from legends and old scrolls. Nobody actually uses it these days, you see, but among a particular group of very frightened people, it is known.
 
 "If they saw it in you, they would come asking where you learned it, and the answer would put you in danger." His voice warmed. "And now nobody fights like you. Nobody *could*. You learned from the first earthbenders there were, in the dark, and made it your own. I could not have taught you that. I would have only gotten in the way."
 
@@ -182,7 +182,7 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "A *quarter* inch."
 
-"Half an inch," Lao corrected gently, "and you stayed like that until they rang the gong. Your heart was as fast as a flying lemur."
+"Half an inch," Lao corrected gently, "and you stayed like that until they rang the gong. Your heart was as fast as that of a flying lemur."
 
 "I wasn't *scared*."
 
@@ -192,7 +192,7 @@ Toph had gone very still, as she did when she was listening hard to the ground. 
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
-"I was having dinner with the governor's people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
+"I was having dinner with the people of the governor. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
 
 "See? You weren't *there*."
 
@@ -232,11 +232,11 @@ Toph turned her face away from the fire. Her eyes were wet, and she was pretendi
 
 Her hand had gone to her necklace. She left it there.
 
-Her mother had seen her, too. Every day of her, for eight years: the bad braids, the scraped knees, the first time she'd made a puddle wobble on purpose. Then Mom was gone. And Dad had stood on the shore with his hand on her head while the boats were loaded. Then he'd gotten into a boat. 
+Her mother had seen her, too. Every day of her, for eight years: the bad braids, the scraped knees, the first time she'd made a puddle wobble on purpose. Then Mom was gone. And Dad had stood on the shore with his hand on her head while the boats were loaded. Then he'd gotten into a boat.
 
 She knew why he'd gone. She did. She just didn't let herself think about it for very long, and she didn't now.
 
-She caught Sokka looking at her across the fire. Just for a second. He knew exactly what she was thinking about. He just wasn't going to make her say it, and she loved him for that, more than a little. 
+She caught Sokka looking at her across the fire. Just for a second. He knew exactly what she was thinking about. He just wasn't going to make her say it, and she loved him for that, more than a little.
 
 Then they both looked back at Lao.
 
@@ -286,7 +286,7 @@ Sokka leaned over to Katara. "That's the *recenter* thing," he whispered, like t
 
 "Mom KNOWS?"
 
-"Your mother," said Lao, "has known everything there is to know about me since roughly the second time we met. I certainly did not hide anything I sensed about you either." He reached into his sleeve. "And she thought you might ask. She told me what to put on this before I left, and I made it."
+"Your mother," said Lao, "has known everything there is to know about me since roughly the second time we met. I certainly did not hide anything I sensed about you, either." He reached into his sleeve. "And she thought you might ask. She told me what to put on this before I left, and I made it."
 
 It was a flat piece of green stone, about the size of his palm, wrapped in a square of silk. He leaned across the fire to pass it. Since Katara was closest, he gave it to her to hand on. His fingers brushed hers. They were cold, like a stone left out overnight, and he'd been sitting by the fire all evening.
 
@@ -360,7 +360,7 @@ Toph frowned. "That's not a real answer."
 
 "I did?"
 
-"Constantly! When you were seven, you stopped me in the hall and asked why my footsteps were quieter than the servants'."
+"Constantly! When you were seven, you stopped me in the hall and asked why my footsteps were quieter than those of the servants."
 
 "Because they *were*."
 

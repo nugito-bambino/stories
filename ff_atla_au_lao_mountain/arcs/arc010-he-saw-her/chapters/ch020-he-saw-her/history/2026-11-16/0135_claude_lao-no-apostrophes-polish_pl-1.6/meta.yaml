@@ -1,0 +1,12 @@
+who: claude
+what: lao-no-apostrophes-polish
+why: ''
+when: 2026-11-16 01:35 UTC
+files: [edits.md]
+pipeline_version: 1.6
+skills_git: 49b722a
+parent: 2026-11-16/0124_nugito_markup-pass
+lint_tics: 6
+words: 6287
+watchlist_hits: 0
+check: 'nugito rule 2026-11-15'
