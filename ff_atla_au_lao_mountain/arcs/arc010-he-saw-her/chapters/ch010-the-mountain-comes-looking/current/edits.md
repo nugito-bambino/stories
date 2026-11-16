@@ -12,7 +12,7 @@ It had happened too fast to stop. Iroh went down. Everyone threw everything they
 
 Sokka took a count, because inventory was what he did when he was too tired to think. Katara, on his left, water still out of her skin. Aang, staff in hand, breathing hard. Toph, a few steps behind them on the packed dirt, arms crossed. Appa, at the end of the street. Momo, somewhere. Momo was always somewhere. Five, six. Everyone. Good.
 
-He hadn't slept in, what, two days? Three? He'd lost track around the second time Azula's tank came rolling up the road while they were trying to make camp. Every time they landed, she found them. Every time they lay down, she found them. At one point he'd fallen asleep sitting up and dreamed about seal jerky so real he could taste it. He'd woken up chewing his own collar. Toph had named him Snoozles for that. 
+He hadn't slept in, what, two days? Three? He'd lost track around the second time Azula's tank came rolling up the road while they were trying to make camp. Every time they landed, she found them. Every time they lay down, she found them. At one point he'd fallen asleep sitting up and dreamed about seal jerky so real he could taste it. He'd woken up chewing his own collar. Toph had named him Snoozles for that.
 
 It was not his favorite name.
 
@@ -150,7 +150,7 @@ Under Sokka's boots, the street gave one small, deep shudder, every stone in it 
 
 "I felt the tank of the princess two valleys over," Lao said. He said it quietly and very evenly, like a man reading out a debt. "And I felt her trying to burn my daughter." He let that sit. "It was good of her to leave before I arrived."
 
-Then, for the first time, he sounded a little put out. "I would have been here sooner. I had to stop and recenter for a while, two valleys back, at the worst possible moment." He sighed through his nose. "I am beginning to suspect the Avatar's affairs arrange themselves that way."
+Then, for the first time, he sounded a little put out. "I would have been here sooner. I had to stop and recenter for a while, two valleys back, at the worst possible moment." He sighed through his nose. "I am beginning to suspect the affairs of the Avatar arrange themselves that way."
 
 Sokka had no idea what *recenter* meant. It sounded like something rich people did at hot springs when they had too many feelings. He filed it under weird rich-man talk, next to the bow and the stairs, and kept watching.
 
@@ -176,11 +176,11 @@ He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes 
 
 And under all that, in the parts of him that lived his instincts and that helped him survive all these months at the Avatar's side, something in him had gone very quiet and very polite.
 
-It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet. 
+It was like the ice shelves back home in spring. You'd be out on the floe with your spear. The cliff would be right there, a hundred feet of ice, beautiful and still, and nothing at all would be happening. And every hunter in the village knew not to stand at the foot of it. It hadn't decided to fall yet.
 
 That didn't mean it wouldn't.
 
-That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he said *rich guy*, and every bit of warrior he screamed *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
+That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*, and every bit of warrior he screamed *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right.
 
 He took his hand off his boomerang. Very slowly. It seemed polite.
 
