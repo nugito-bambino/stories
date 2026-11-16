@@ -25,3 +25,4 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-08 00:33 · claude · sync · 4794w · ch01 synced after nugito's 2nd pass · `2026-11-08/0033_claude_sync`
 - 2026-11-08 07:01 · claude · p5-polish · pl-1.4 · 4795w · final polish before sync · `2026-11-08/0701_claude_p5-polish_pl-1.4`
 - 2026-11-08 07:01 · claude · sync · 4795w · synced on nugito's word (chapters below 6) · `2026-11-08/0701_claude_sync`
+- 2026-11-16 01:24 · nugito · markup-pass · 4803w · `2026-11-16/0124_nugito_markup-pass`
