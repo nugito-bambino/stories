@@ -1,4 +1,4 @@
-# Notes: ch050-one-scene-all-the-way-through (walkthrough kit: generated)
+# Notes: ch050a-one-scene-all-the-way-through (walkthrough kit: generated)
 
 Source: ATLA `stories/ff_atla_au_lao_mountain/scenes/ch08-ill-be-fine-dad` ("I'll Be Fine, Dad").
 
