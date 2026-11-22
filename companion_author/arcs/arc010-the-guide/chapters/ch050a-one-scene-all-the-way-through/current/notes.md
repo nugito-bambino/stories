@@ -233,3 +233,61 @@ Polish added the comma ("Until they are done, I will write.") and split off nugi
 
 
 *Other candidates not written up: the badgerfrog mud and Toph's first swear (`0241_claude_conductor-insert`); the owl's parting shot, where nugito added "Except you. You and your kin" (`0438`).*
+
+## Walk feedback (2026-11-22)
+- nugito, on the walk cards link: "I really don't want to click on this website… sometimes technology is cool but it just… tries too hard to be fancy when I could have just pasted this into my notes." It did work once open. Next time, ask where he wants walk material (Notes, Obsidian, the page).
+- He flagged the last line in the passage-2 "after" card ("how scared they would have to be") as a different beat from Sokka's POV, so it shouldn't have been in that card. The chapter's after box leaves it out.
+
+## Parked rambles (ramble markers in the text point here)
+### Casting and epithets (raw, lines 219–228)
+bog standard classic from the odyssey is gray eyed athena so if you've just seen the odyssey in
+theaters recently and you notice that nobody gave uh zendaya like a fucking great context and then
+you stopped and you thought wow that seems like an easily adjusted missed opportunity you would in
+fact be correct it was complete and other nonsense that they didn't do this completely butchered it
+just like the whole percy jack all the person jack the movies he has he has black hair and he has
+ocean green eyes this is this is his epithet from greek mythology that rick reyotan is honoring with
+his use of consistent terms without necessarily going into detail about any of the rest so you're
+like oh you know what you need you need like some diversity in this and i agree with you i guess
+what you know how to make that diverse make him fucking dominican it answers all of these problems
+and it would still fit the books better like be original that like some just
+
+### Toph's parents (raw, lines 255–293). For the ATLA story's companion.
+and also the fact that like tops whole family is just like done done dirtiest fucking canon
+there's like a lot of little hints that there should be more going on and i know like the
+the comics don't do that much but like it should be there like why watch again the episode where
+toff meets the gang and you know like a couple of things pointing out about toff and they're
+really interesting are like one toff herself uh is crystal clear that she knows her parents love her
+right and that she's kind of leery to go and then kind of gets excited and goes anyway right so
+that's like one thing is that she wasn't sprinting away from her house like her parents are not that
+bad and even though she has uh clear beef with them over the the blindness thing which i agree
+based on how it's written is like you know serious thing there's a clear undertone and underpinning
+of love between that dynamic which is like by far the healthiest of uh any other individual in that
+show whilst remaining unexplored in the show itself it's only really helping about that chapter
+and a few other points and i've like looked this up before this where uh you know like you know she's
+using her family stamp and whatever and even when they you know had somebody come back to kidnap toff
+right like they never harmed her did they like i i bet that was an explicit condition of sending
+a couple of earthbenders after you know somebody discovered was like actually a master earthbender
+with irreviewable proof right so there's a couple and one other thing one other thing i just keep
+watch the episode again the earth rumble episode and the picking up of talk and uh watch what happens
+when toff and aang are mucking about at the dinner table because uh one thing i find really fun is
+that at at the dinner table um they uh they're they're going back and forth they're basically
+playing you know they're being playing air a bender footsie under the table right and at one point
+with this you know there's looks exchange that aang kind of gets bad up and he throws uh like one
+of his little you know fake sneezes like you know air gusts mini mini tornado things over at toff
+and tosses uh up the bulls and the bulls hit the mother and the uh the earthbending instructor
+and i find really interesting because they can be really tight on uh like the the faces and
+framings to give you a little hints of what the characters are feeling it's like one of the many
+things that makes that show such a legend uh william is that the mom like doesn't even blink
+like she is like as happy as could be and just seems just generally excited that their daughter
+has like a front at the table you know she's just chilling with not without an ounce of negativity
+or or a flash of bad expression on the place i think that's a really intriguing tell right like
+because somebody was just kind of uncareful around her daughter right food's going around but she's
+there uh and and like this happens like i don't know it makes you really wonder uh in uh in my
+opinion what what would happen if uh like a toff just told her parents she could see from the graph
+and like i don't think we ever get a clear answer i mean maybe in the comics i never actually read
+those but like it makes a lot of sense to me if if the answer to my question is just uh uh
+they'd be like oh my gosh wow we need to change everything if i could operate right like i don't
+know maybe i'm wrong maybe i missed something in the canon and like uh delta can double check
+you know do it do it website search or something but uh it's pretty interesting anyway that's like
+kind of a long rambly thing that might get moved or adjusted to the uh the actual story the like
+the companion novel but it's like uh the example of you need the specificity when you're doing this
