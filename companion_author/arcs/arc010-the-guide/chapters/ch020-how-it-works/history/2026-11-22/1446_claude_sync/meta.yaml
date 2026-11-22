@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: 'nugito: polish and sync (companion polish + edit log)'
+when: 2026-11-22 14:46 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: fcfb2ec
+parent: 2026-11-22/1446_claude_companion-polish
+lint_tics: 0
+words: 1868
+watchlist_hits: 1
