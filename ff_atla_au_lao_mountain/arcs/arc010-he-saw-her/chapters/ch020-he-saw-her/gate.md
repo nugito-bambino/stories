@@ -1,7 +1,7 @@
 # Gate packet: ch02-he-saw-her (built 2026-11-07)
 
 ## Scene
-scene: ch02-he-saw-her
+scene: ch020-he-saw-her
 title: "He Saw Her the Whole Time"
 episode_slot: after the sleep following 2x08, before 2x09 "Bitter Work" proper
 pov: Katara, close third, past
