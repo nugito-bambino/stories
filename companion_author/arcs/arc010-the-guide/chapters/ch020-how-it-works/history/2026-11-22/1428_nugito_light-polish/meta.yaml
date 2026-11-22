@@ -1,0 +1,11 @@
+who: nugito
+what: light-polish
+why: "nugito's markup in progress (found 2026-11-22 during lint test), with Claude's Delta notes"
+when: 2026-11-22 14:28 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: dde2db3
+parent: 2026-11-22/1331_claude_split
+lint_tics: 0
+words: 1872
+watchlist_hits: 1

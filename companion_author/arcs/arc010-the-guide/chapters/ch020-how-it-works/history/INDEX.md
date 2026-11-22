@@ -8,3 +8,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-22 12:58 · claude · cleaned-interpretation · 3430w · transcript cleaned to first-person blog prose; nugito's words, joiners trimmed, mishearings fixed (flags in decisions.md) · `2026-11-22/1258_claude_cleaned-interpretation`
 - 2026-11-22 13:31 · claude · delta-note-demo · 3487w · Delta fact-check demo added after the talking-speed paragraph; nugito approved the idea · `2026-11-22/1331_claude_delta-note-demo`
 - 2026-11-22 13:31 · claude · split · 1822w · second half (from 'Sanding it down') moved to ch030-sanding-it-down · `2026-11-22/1331_claude_split`
+- 2026-11-22 14:28 · nugito · light-polish · 1872w · nugito's markup in progress (found 2026-11-22 during lint test), with Claude's Delta notes · `2026-11-22/1428_nugito_light-polish`
