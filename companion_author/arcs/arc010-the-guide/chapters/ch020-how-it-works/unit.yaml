@@ -2,16 +2,13 @@ chapter: 20
 title: "How It Works"
 when: "dictated 2026-11-22 (Companion 2 - intake and process.m4a)"
 summary: |
-  The process chapter. Two ways a chapter starts: generation (a long brief, a dice roll, better
-  now the files carry the context) and voice drafting (nugito's reader/math/rhetoric background,
-  talking speed vs typing speed, local Whisper, transcript + LLM = an amateur-level page he can
-  edit). Why that isn't where it stops: the sanding metaphor and the pipeline in broad strokes
-  (gate, zettels and graph-style retrieval, bones, coarse-to-fine passes, ~20 min a run), the
-  many rereads and lint lists, then review, decisions, arc review, pictures and music. Complete
-  arcs only. Less than a fifth of a million words has cleared the bar. Transparency is the point.
+  How a chapter starts. Generation (a long brief, a dice roll, better now the files carry the
+  context) vs voice drafting (nugito's reader/math/rhetoric background, talking speed vs typing
+  speed with the first Delta note, local Whisper, transcript + LLM = an amateur-level page he can
+  edit). Why that isn't where it stops: voice drafts run long and slide; complete arcs only.
+  Continues in ch030-sanding-it-down.
 context_tags: [author-companion, process, voice-drafting, pipeline, transparency]
 goals:
   - Show how the work actually happens, without code and without naming the model
   - Make the reader feel the amount of human reading and deciding involved
-  - Land the ask: dislike it if you like, but don't call it deceptive
 status: editing
