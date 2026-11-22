@@ -1,0 +1,11 @@
+chapter: null   # scene: a later reference piece, no slot yet
+title: "The Energy Question"
+arc: "post-setup companion reference pieces (scenes/)"
+when: "dictated 2026-11-22 (Comp - thoughts on data and energy.m4a)"
+summary: |
+  A short manifesto on data centers and energy, recorded on the walk to the bagel place. Consumer
+  choices barely move the needle; the fix belongs at the source. Renewables struggle at consumer
+  scale because moving power is expensive, but data centers already concentrate their load in one
+  spot, so you build the generation next door. The heat isn't the problem; the energy mix is.
+context_tags: [author-companion, reference, energy, data-centers]
+status: editing
