@@ -254,3 +254,23 @@ Same folder, `cleaned-interpretation.md`:
 3. **The biggest laugh is nugito's, typed in, not spoken.** Viserys's dry "I just handed you an ancestral plot, son," and Maekar's "Bah!" first appear in nugito's third markup round, with a missing comma and all. The machine's later job was commas and one wrong pronoun ("her" for "him").
 4. **The plot logic changed in review.** "Could you send me some ash?" became "Could I *buy* ash?", which sets up the gift-versus-payment joke. The "Consider it a gift" line shows up in Claude's cleanup right after nugito's decision was logged, so the line itself may be Claude carrying out nugito's call. The files don't settle it.
 5. **The newest lines have no clear author.** "It was mostly the dragon, really." and "The idea. Was. Insane." arrived on 11-04, with no snapshot, inside a commit named for a different story. It reads like nugito's voice, but that is a guess, not evidence. The later pipeline exists to prevent exactly this: one snapshot per step, named for what it contains, with who made it.
+
+## Parked rambles (ramble markers in the text point here)
+### Flying-brick fighting doctrine (raw, lines 311–321). Its own companion someday.
+tuber man uh you know on demand like a viltrum i talk crazy and whatever uh
+alexandria from worm like you know how the fly that's where the term i think actually
+stems primarily from the flying brick i believe it's a worm term alexandria package in the flying
+brick uh anyway uh the uh yeah after i finished that the the flying brick you know the thesis on
+like what's the proper like fighting doctrine uh you know short answer it's like a
+brazilian jiu-jitsu open guard like basically a ground tactics become boosted because you are
+the ground now right and then like also clamps are critical so actually the stand and punch with the
+hand on the shoulder and you just like punch them in the face it's like it's like surprisingly
+legitimate because otherwise people just go flying away from you when you get them bleeding off with
+you but it's not important to this uh the point i was trying to get out was i was using this as
+an anchor for dragon fights and so i was trying to figure out what uh wait where am i going
+
+## Still to record (2026-11-22)
+- Passage 2, "the ash of Dragonstone" (card in the walk cards; kit below).
+- The mess itself (the four bullets on the walk card; did nugito write "It was mostly the dragon, really." and "The idea. Was. Insane."?).
+- Hand-off line to Part C.
+- Dropped from the text: where the walk went ("national recognized spot"; nugito: "I'm not going to be that obvious about my identity").
