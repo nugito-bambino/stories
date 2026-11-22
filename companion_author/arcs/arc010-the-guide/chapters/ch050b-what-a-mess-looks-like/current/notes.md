@@ -1,4 +1,4 @@
-# Notes: ch052-what-a-mess-looks-like (walkthrough kit: voice-drafted, messy history)
+# Notes: ch050b-what-a-mess-looks-like (walkthrough kit: voice-drafted, messy history)
 
 Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcome-dinner`.
 
@@ -27,7 +27,7 @@ Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcom
 
 *Why show readers this? What did it teach you, and what did you build because of it (the history scheme, 2026-11-07)?* This is a good spot for a Delta note admitting what Delta can't reconstruct.
 
-**Close:** hand off to ch054: "so I built a system. Then I rebuilt the system. Here's the same chapter through both."
+**Close:** hand off to ch050c: "so I built a system. Then I rebuilt the system. Here's the same chapter through both."
 
 ---
 
