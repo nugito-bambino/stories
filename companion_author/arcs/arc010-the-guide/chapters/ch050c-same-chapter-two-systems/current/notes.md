@@ -1,4 +1,4 @@
-# Notes: ch054-same-chapter-two-systems (walkthrough kit: one chapter, two pipeline versions)
+# Notes: ch050c-same-chapter-two-systems (walkthrough kit: one chapter, two pipeline versions)
 
 Source: Youjo `stories/ff_sw-youjo_au_max_tanya/arcs/arc020-naboo/chapters/ch120-the-compass`.
 
