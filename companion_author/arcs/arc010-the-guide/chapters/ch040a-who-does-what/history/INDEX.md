@@ -6,3 +6,6 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 
 - 2026-11-22 16:09 · voice · voice-raw · 3068w · raw Whisper transcript of 'Companion 4 initial.m4a' (first take) · `2026-11-22/1609_voice_voice-raw`
 - 2026-11-22 16:11 · claude · companion-polish · 2847w · cleaned interpretation + companion polish + Delta 'What the logs show' section (first take) · `2026-11-22/1611_claude_companion-polish`
+- 2026-11-22 18:52 · voice · voice-raw · 7912w · raw Whisper transcript of 'Companion Chap 4 cont - chp5 attempt.m4a' (ch040 addendum + ch050 attempt) · `2026-11-22/1852_voice_voice-raw`
+- 2026-11-22 18:53 · nugito · light-polish · 2877w · nugito's read of the first take (bagel, generation note, misc) · `2026-11-22/1853_nugito_light-polish`
+- 2026-11-22 18:57 · claude · companion-polish · 3960w · addendum folded in ('After the numbers' onward) with two Delta notes · `2026-11-22/1857_claude_companion-polish`
