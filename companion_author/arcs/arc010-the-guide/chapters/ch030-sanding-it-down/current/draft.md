@@ -14,17 +14,21 @@ Characters get their own pages, as separate notes, with links between them so th
 
 The point is, there's a step that gatekeeps and stops everything unless the right info is in place. There's a way to shut it off, but the standard is that it's on.
 
-That's step one, and things get filtered before anything is created. Then come the zettels: all those notes I was just talking about. There's a long list of all the characters, and it checks which ones are actually present in this one. Setting details, magic details, story details, overall details, and so on. Basically, anything that has ever happened in the story gets a proper, integrated note somewhere in a folder, and that folder gets checked to load the most relevant context for the scene.
+That's step one. Then comes what I call making a world (closer to a planet, really). Things get filtered before anything is created.
+
+First you get the sun, and the sun is all those zettels I was just talking about. There's a long list of all the characters, and it checks which ones are actually present in this one. Setting details, magic details, story details, overall details, and so on. Basically, anything that has ever happened in the story gets a proper, integrated note somewhere in a folder, and that folder gets checked to load the most relevant context for the scene.
 
 Then the chapter comes through, either by extracting story beats from what I said (what it sounds like I actually wanted) or from what was just offhand.
 
-Then it builds the bones. It takes the story beats and starts sketching them into general lines that expand out, as dry as possible. I really keep them super dry. I just want the actual facts of what's happening, no decision-making.
+Then it creates the world. It takes the story beats and starts sketching them into general lines that expand out, as dry as possible. I really keep them super dry. I just want the actual facts of what's happening, no decision-making.
 
 Then it starts going into the character details, the small things, whatever. These steps get progressively more precise. You're going from the sun, to the shape of the world, to the geography of the part of the world you're actually in. Then to the setting: the terrain, the weather, all of that, the animals interacting. Then down to what the drama is at that level. It polishes all the way through until you have a scene generated to proper spec.
 
-That's one continuous step at the main level (when I say go: under the hood it's up to like eight steps or something?), which sounds really nice, and is really nice. But note that it runs on average for maybe roughly 20 minutes. I don't think I've kept a log of every run, but the minimums are around eight minutes and the maximums have been around 28.
+That's one continuous step at the main level (when I say go: under the hood it's up to like eight steps or something? I think I mentioned it earlier. You get the point.), which sounds really nice, and is really nice. But note that it runs on average for maybe roughly 20 minutes. I don't think I've kept a log of every run, but the minimums are around eight minutes and the maximums have been around 28.
 
-> **Delta:** Checked against the records. Across 63 pipeline runs in the repo's history, the stretch from the first pass finishing to the continuity pass finishing took 8 to 65 minutes, median 16. That leaves out the setup checks and the first pass itself, so "roughly 20 minutes" holds up. The 65 was probably a run with a break in the middle; the snapshots can't say.
+> **Delta:** Two checks on this stretch. The metaphor, per the pipeline's own documentation: building a planet. The sun is the context (zettels, canon, his decisions), then accretion (which beats exist at all), core (the bare facts), mantle (scene life), crust (structure), surface (texture and voice), ecology (the final polish plus his markup), survey (continuity) and atlas (the extras: images, music).
+>
+> The runtime, checked against the records: across 63 pipeline runs in the repo's history, the stretch from the first pass finishing to the continuity pass finishing took 8 to 65 minutes, median 16. That leaves out the setup checks and the first pass itself, so "roughly 20 minutes" holds up. The 65 was probably a run with a break in the middle; the snapshots can't say.
 
 So you can imagine the sheer process going into that. And don't get me started on the whole data center energy debate. I have long thoughts. They start and end with solar, thank you. We won't dive into it here; that'll be another companion.
 
@@ -37,6 +41,8 @@ And then, oh God, the reading starts.
 The number of times you have to read a chapter before it's close to finished is kind of *crazy*. The early reads are back and forth. Is this segment right? Is that segment right? This line just doesn't make sense.
 
 The number of things an LLM will say that are textbook LLM is *staggering*. My list of lint checks, and the specific writing rules I've had to tell it to look out for or use in very specific ways, has gone crazy. It's super annoying, each telltale sign, and it takes a reader out of the story they're in. I know, because I've read a lot of them, and it drives me up a wall.
+
+~~Hello, em-dash, my old friend. I've come to murder you again.~~
 
 Okay, so there you go. That's the core.
 
@@ -97,4 +103,4 @@ That's the way it works. Feel free to dislike the content. But please, *please* 
 So thank you. Thank you for reading, and have a nice day.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, second half of "Companion 2 - intake and process.m4a", split from chapter 2). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, split three long sentences, and fixed Whisper mishearings (e.g. "a weak he's Apple style" → a Zettelkasten style, "creates the world" → builds the bones, "arch" → arc, "cell agent" → subagent). Delta notes: 2, both checked against the repo's own records. Nugito's passes: 1, with his additions (the pipe stem, the token count). Raw transcript: chapter 2's `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
+Cleaned from dictation (2026-11-22, second half of "Companion 2 - intake and process.m4a", split from chapter 2). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, split three long sentences, and fixed Whisper mishearings (e.g. "a weak he's Apple style" → a Zettelkasten style, "the sun is all of those settles" → the zettels, "arch" → arc, "cell agent" → subagent). Delta notes: 2 (three checks), against the repo's own records and the pipeline's documentation. Nugito's passes: 2, with his additions (the pipe stem, the token count, the em-dash serenade). Raw transcript: chapter 2's `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
