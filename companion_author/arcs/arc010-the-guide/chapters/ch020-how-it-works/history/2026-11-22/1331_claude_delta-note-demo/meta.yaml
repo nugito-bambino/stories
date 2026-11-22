@@ -1,0 +1,11 @@
+who: claude
+what: delta-note-demo
+why: 'Delta fact-check demo added after the talking-speed paragraph; nugito approved the idea'
+when: 2026-11-22 13:31 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 015ca60
+parent: 2026-11-22/1258_claude_cleaned-interpretation
+lint_tics: 0
+words: 3487
+watchlist_hits: 1

@@ -1,0 +1,11 @@
+who: claude
+what: split
+why: "second half (from 'Sanding it down') moved to ch030-sanding-it-down"
+when: 2026-11-22 13:31 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 015ca60
+parent: 2026-11-22/1331_claude_delta-note-demo
+lint_tics: 0
+words: 1822
+watchlist_hits: 1
