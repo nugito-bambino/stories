@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'cleaned interpretation + companion polish (first take)'
+when: 2026-11-22 18:57 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: 2026-11-22/1852_voice_voice-raw
+lint_tics: 0
+words: 1586
+watchlist_hits: 0

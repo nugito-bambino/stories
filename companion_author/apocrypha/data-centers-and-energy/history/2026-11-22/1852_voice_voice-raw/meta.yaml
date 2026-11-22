@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: "raw Whisper transcript of 'Comp - thoughts on data and energy.m4a'"
+when: 2026-11-22 18:52 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: none
+lint_tics: 0
+words: 2160
+watchlist_hits: 3
