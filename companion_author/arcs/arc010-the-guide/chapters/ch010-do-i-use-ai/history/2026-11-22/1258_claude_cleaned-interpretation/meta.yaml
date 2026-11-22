@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation
+why: "transcript cleaned to first-person blog prose; nugito's words, joiners trimmed, mishearings fixed (flags in decisions.md)"
+when: 2026-11-22 12:58 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 015ca60
+parent: 2026-11-22/1256_voice_voice-raw
+lint_tics: 0
+words: 2154
+watchlist_hits: 1

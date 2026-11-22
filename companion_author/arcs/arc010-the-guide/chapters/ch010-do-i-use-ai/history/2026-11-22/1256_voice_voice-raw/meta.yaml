@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: "raw Whisper transcript of 'Companion 1 and general house keeping.m4a'"
+when: 2026-11-22 12:56 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 015ca60
+parent: none
+lint_tics: 0
+words: 4230
+watchlist_hits: 1
