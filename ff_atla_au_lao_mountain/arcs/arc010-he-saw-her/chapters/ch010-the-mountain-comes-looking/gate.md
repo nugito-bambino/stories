@@ -1,7 +1,7 @@
 # Gate packet: ch01-the-mountain-comes-looking (built 2026-11-07)
 
 ## Scene
-scene: ch01-the-mountain-comes-looking
+scene: ch010-the-mountain-comes-looking
 title: "The Mountain Comes Looking"
 episode_slot: end of 2x08 "The Chase", straight into the night after
 pov: Sokka, close third, past
