@@ -8,101 +8,81 @@ Okay. Where was I?
 
 Oh, I *love* the welcome dinner. It's one of my favorites. I think it's where things really started to click. Lin's awesome. Maekar's pretty cool too.
 
-That whole story is centered on something I'd just finished: a thesis on the proper fighting doctrine for flying bricks. Wonder Woman, Superman, the Viltrumites, Alexandria from *Worm*.
+In this scene, Maekar is back home, introducing his new fiancée, Lin, to his family. This is the part where she goes walking in the gardens with the king, his father.
 
-> **Delta:** Checked, from model memory. "Flying brick" is older than *Worm*: it has been comics-fandom slang for Superman-style heroes (strong, tough, flies) for decades. What *Worm* added is the formal version; "the Alexandria package" is its own term. (He then went off on a ramble about the doctrine itself: grappling, clamps, and why you hold someone by the shoulder before you punch. Not pertinent here; parked. It deserves its own companion.)
+What do I remember about the walk where I recorded it? Nothing. I remember *nothing* about that walk. I remember the scene super clearly, I think because I kind of zone out on long walks. What I remember is what I was trying to do, and what I landed on as I read the scene back from the generation.
 
-I was using that doctrine as an anchor for dragon fights: the optimal way for a pair of Game of Thrones dragons to fight. Short answer: they're all *super* unoptimal. It takes a lot of work to raise the level to where it's not just two dragons dying in that fight.
+That's the thing about a voice draft, too. There are absolutely no quotation marks, no punctuation, none of that. But an LLM captures all of that easily.
 
-In this scene, Maekar is back home and chilling out. He's introducing his new fiancée to his family.
-
-### Passage 1: "But this is even better"
+### Passage 1: "He is as the dragon"
 
 > **Before: what Whisper heard (20 October)**
 >
-> Thesaurus replied pouring himself a glass of the cucumber water back up to the top and taking a sip this is good and then he held up his goblet of wine and took a sip but this is even better. Well fine ideal's a deal I suppose. Megar said.
-
-Right off the bat, this is clearly from the voice draft on that walk, before any cleanup. Whisper just butchers it. That's the thing about a voice draft, too: there are absolutely no quotation marks, no punctuation, none of that. But an LLM captures all of that easily.
+> "Maker oscillates," she said, when she switched to high valerian, seeming as this was a good time to earn some favor. [...] "He is as the dragon," she said. She could see King Viserys bright enough upon hearing the language of his ancient people and of his imperial family. "If it is in his sight, he hunts with cunning, speed, and fierceness that are awe-inspiring to behold, persistent and relentless towards the pursuit of his goals," she continued. "But if it does not capture his attention, he simply ignores it. Whether or not he understood the complexities is unimportant to him." "Yeah, so like the dragon, Viserys replied in the same language. He wanders, he hunts, he eats, and he sleeps," she said with some emphasis on the far and old earth.
 
 > **After: the final**
 >
-> "Yes, yes," Viserys replied, topping his glass of cucumber water back up to the brim and taking a sip. "This is good." Then he held up his goblet of wine and took a sip of that, a grin on his face that reminded her of Maekar's. It was the first time that she could see their relation clearly. "But this is even better."
+> "Maekar is Maekar," she said. "He is as the dragon."
 >
-> "Well, fine. A deal's a deal, I suppose," Maekar grumbled beside her. His arms were crossed and a pout sat upon his face. She had to keep her gaze away from him.
+> She watched the king brighten at hearing the language of his ancient people, and of his own royal line, from the mouth of a girl born at the far end of the world.
 >
-> *Adorable.*
-
-"A grin on his face that reminded her of Maekar's." Or is it "of Maekar's own"? I guess it could go either way, depending on how you read it.
-
-What do I remember about that walk? Nothing. I remember *nothing* about that walk. I remember the scene super clearly, I think because I kind of zone out on long walks. But the walk itself, almost not at all. What I remember clearly is what I was trying to do with this, and what I landed on as I read the scene back from the generation.
-
-## Why Lin
-
-This is the introduction of Lin, for my Maekar Game of Thrones story.
-
-Maekar comes from that idea of what a dragon fight would look like. I invented him as Aegon's twin because I needed to split off somebody independent from the plot.
-
-I don't like shaking the plot too hard. I like working inside it, because if I'm going to shake the whole board, I might as well do original fiction (which I'm also trying to do). I want to test how my ideas play against how the canon characters would react, and that's easier when they land on the same beach at later points in the story.
-
-You want a rich story that weaves alongside canon without dragging down the logical consequences of how the characters would actually behave. There's still going to be a Dance of the Dragons, but there's somebody, in Dragonwood, sitting out the core of the canon plot.
-
-Maekar gets what I call the palace package. It's context-dependent, but basically he has Wikipedia, through a memory palace. That's a whole companion of its own, on how I handle self-inserts.
-
-There's no future knowledge. He doesn't know the Dance is coming. What he knows is raw facts: physics, how air pressure and thermals work, how a dragon *should* fly, how gravity behaves. He knows those things because he spent time learning them, through the memories. Where someone like Helaena gets glimpses of the future, he gets none of that. He gets the past. That's how I'm casting it, so it fits inside the setting more easily.
-
-Lin is from Yi Ti, which is fantasy China and Japan. George does this thing where he fuses some cultures and drops them in a region, and says they didn't really intermix despite the distances. That's totally fine. I like George's stuff, and it works out surprisingly well mathematically, if you make a couple of key assumptions to give him a hand with his numbers. The seasons do a *lot* of work there, but they do it well.
-
-She's an imperial princess, because he's a prince, and she's coming out of a vicious period. Since George is already fusing in China, I was infusing Japan, particularly the warring-clans era before the shogunate, with competing daimyo and an emperor who's almost more of a spiritual leader. There's a lot of complex politics I can't go into on a short walk. That real history was my inspiration, with faster turnaround and a couple of key assumptions about how land and power transfer. I think the Yi Ti system I built works out really cleanly. I'm pretty pleased with it.
-
-So now we have this new character, Lin, who's just "the fiancée." I was trying to move us along to the setup for the dragon fights, but I got caught on Lin. The early stuff came easily: Viserys (not the other Viserys) reading Maekar's letters and reflecting on the past, then Maekar coming home, with an easy end to that arc.
-
-But then you have Lin, standing in the middle, introduced through the letters. I needed to give her a reason for anyone to care about her. What actually makes her an interesting addition, someone we want to spend POV time with?
-
-I'm better at this with some female leads than others. I struggle with ones like Padmé; that took a lot of revisions, because I'm never quite sure of her voice or how she thinks. It's a very different mindset from my own, even if it's equally valid.
-
-With Lin, I thought the right way to integrate the pieces was her imperial upbringing. She's upright and proper, and she knows court speech. That's common in rice-growing cultures, where social complexity gets ratcheted up a tremendous amount. There are papers on this, and they're really interesting.
-
-The theory is that rice takes way more hands to farm, and creates higher population density. So manners develop along the same lines we've seen in dense agrarian societies: the higher the density, the more interpersonal complexity develops. Even more so when you rely so heavily on your neighbors. Western wheat-and-corn cultures handled things a bit differently.
-
-Her family is at the top of the line. They're basically militarily unchallengeable by now, unless they splinter, because they have dragons. Dragons are like a fantasy nuke. Not exactly, but not far off. It's more like fantasy rods from God: maybe you can parry the blow.
-
-> **Delta:** Two notes on this stretch, from model memory. The rice paper: the best-known one is Thomas Talhelm and colleagues, *Science*, 2014, comparing rice-farming and wheat-farming regions within China. They found the rice regions more interdependent and holistic in how people think. It's well cited and also debated, so "pretty sound" is a fair summary of his position, not a settled verdict.
+> "If a thing is in his sight," she went on, "he hunts it with a cunning and a speed and a fierceness that are awe-inspiring to behold. He is persistent, relentless, and untiring in the pursuit of his goals. But if a thing does not capture his attention, he simply ignores it. And all learn, eventually, to let a sleeping dragon lie. Whether he understood the complexities does not matter. They did not interest him."
 >
-> And a fun fact: "rods from God" is the nickname for a real proposal for kinetic bombardment, tungsten rods dropped from orbit that hit like a large bomb with no explosive at all. It was studied, and never built.
+> "Yes," Viserys answered in the same tongue. "So like the dragon. He wanders, he hunts, he eats, and he sleeps." He gave the old words a weight and care that told her he had not had many people to speak them with in a long time.
 
-So you have Lin, and you need to give her confidence and character: wants, desires and competencies, played out against each other.
+> **To record:** your reaction. Prompts: Lin's speech is nearly word for word what you said on the walk. Why does the dragon comparison work for Maekar, and why say it in High Valyrian? You added "let a sleeping dragon lie" in your first review: what was missing? "Some emphasis on the far and old earth" became "not many people to speak them with in a long time." Is that what you meant?
 
-My conclusion was: this is clearly an arranged marriage, because that's how it worked then. So let's invert the trope. She's *smitten* with this guy, and we can build why over the course of the story. There are a couple of things I really like in her POV that happen later in the chapter, which would probably be split into two chapters if I ran it through the pipeline now.
+### Passage 2: "A more frustrating, faithful son"
 
-So: let her be smitten, and we find out why later. Let her be competent and sharp. Let that contrast with Maekar, a much more carefree guy with a dragon, who's done very well for himself by being both vaguely untouchable and cheerfully helpful. Let her be the yin to his yang. Or the yang to his yin; I'm not sure which way it goes for this dynamic, and that confusion is kind of the point. They're clearly complementary. She's basically stone-cold thinking, but soft on the inside for this one particular case, and he's the opposite.
+> **Before: what Whisper heard (20 October)**
+>
+> Then he just looked great. "For more frustrating, familiar sun, you will not find." I think that's all he said. "Well, thank you for telling me, Lady Lyn." No, scratch that, "Daughter Lyn."
 
-To do that properly, you need to give her the insights. Bringing it back to the passage: it's not just Viserys saying something. It's Lin recognizing the cues. Even through his illness, she can see the family resemblance once he smiles a certain way, and she picks that up in a way Maekar basically never would. So you get this sharply contrasting character.
+> **After: the final**
+>
+> They stood together on the garden path while the evening went on around them, and Lin did not fill the silence. The king looked down at his covered hand on the cane, and then up and away, toward the walls and the darkening sky beyond them, where somewhere a small, fast, grumpy dragon was roosting. She thought he might be counting. Years, perhaps. Or letters. Or every short, cheerful note full of whales and merchants and children on dragonback, read now with the knowledge of what had been under all of it.
+>
+> When he finally spoke, his voice was rough.
+>
+> "A more frustrating, faithful son you will not find."
+>
+> Lin said nothing. There was nothing she could have added that would have been truer.
+>
+> [...] Maekar the Dragon-Searcher. Maekar the True-Son. Maekar the Ceaseless. Her people were positively smitten with the tale.
 
-That passage isn't actually one of my favorites from the welcome dinner. But I think it illustrates the point without giving away too much of the plot.
+> **To record:** your reaction. Prompts: Whisper heard "familiar sun." Read it out loud. You can also hear yourself editing mid-sentence ("No, scratch that"); what was going on there? Four words of dictation ("then he just looked great") became a whole paragraph of silence. Is that the scene you had in your head? Why does the line land on "frustrating" before "faithful"?
 
-> **Still to record:** passage 2 ("the ash of Dragonstone"), the mess itself, and the hand-off to Part C.
+## The mess itself
+
+> **To record:** your reaction to the mess, after reading Delta's section below. The open question for you: did you write the 4 November lines? That's "Maekar the Dragon-Searcher," the Go game, the "lazy" bards, "It was mostly the dragon, really," and "The idea. Was. Insane." What was the process like a month ago, and what made you build the history scheme on 7 November? End with the hand-off to Part C: "So I built a system. Then I rebuilt the system."
 
 ## What the logs show (Delta)
 
-Counted from the chapter's history on 22 November 2026. The unit is `ff_got_palace-legacy_maekar_dragonwood`, `scenes/welcome-dinner`.
+Counted from the chapter's history and git on 22 November 2026. The unit is `ff_got_palace-legacy_maekar_dragonwood`, `scenes/welcome-dinner`.
 
 **At a glance.** He dictated about 110 minutes of audio on 20 October. The raw transcript is 10,154 words, walk asides included; the final is 13,052. The last prose change was 4 November.
 
 **Passage 1, step by step.**
 
-1. **Whisper** kept the joke's timing and lost the names: "Thesaurus" for Viserys, "Megar" for Maekar, "ideal's a deal."
+1. **The dictation** already had the speech, nearly word for word, and the king's reply: "He wanders, he hunts, he eats, and he sleeps." Whisper heard "Maekar is Maekar" as "Maker oscillates" and High Valyrian as "high valerian."
 
-2. **The cleanup** fixed the names and punctuation, and marked its guesses with "[?]".
+2. **The first prose pass** fixed the names, added Lin's reason for switching languages (Maekar "chattering at her in it for hours whenever the winds were slow"), and turned the garbled "with some emphasis on the far and old earth" into "a weight and care that told her he had not had many people to speak them with in a long time." That's Delta's reading of a phrase the audio lost.
 
-3. **The first prose pass** added one stage direction ("with a pointed look at the goblet"). Otherwise it kept his dictated lines word for word, punchline included.
+3. **His first review** (21 October) added "And all learn eventually to let sleeping dragons lie," a callback to the dragon image he'd already spoken.
 
-4. **His markup, in three rounds,** added everything warm: the grin that matches his son's, Lin noticing the family likeness, Maekar's thrown-up hands and pout, and *Adorable*. None of it is in the audio.
+4. **Delta's cleanup of that review,** the same day, tightened it to "let a sleeping dragon lie" and split the last line in two.
 
-5. **A polish pass** on 26 October fixed his typing ("His arm's crossed" became "His arms were crossed"). That pass has no snapshot; it only shows up in git.
+**Passage 2, step by step.**
 
-6. **A change on 4 November** ("Did you not say" became "Did we not say") has no snapshot either, and it was committed under a different story's commit message. The records don't say who made it.
+1. **The dictation:** "For more frustrating, familiar sun, you will not find." The cleanup read "familiar sun" as "faithful son." He can also be heard editing out loud: "No, scratch that."
 
-**Why the history is a mess.** This chapter predates the 7 November history scheme. Snapshots back then were taken *before* a step and named for it, so the folder called `before-yiti-politics` actually holds the *result* of the exposition pass. From the first author review on, each folder holds two stages at once: Delta's cleanup of the last round, and his next round of markup. Two rounds of changes have no snapshot at all. Delta can reconstruct most of it from git and the story's notes. It can't reconstruct who wrote those 4 November lines.
+2. **The first prose pass** wrote the silence: the king looking at his hand, the grumpy dragon roosting somewhere, Lin guessing that he's counting. The dictation only says "Then he just looked great," which is Whisper mangling something. The paragraph is Delta's.
+
+3. **His third review** (26 October) added the paragraph about filial piety and Yi Ti's "national tablet": why her people adore the story.
+
+4. **On 4 November,** the legend got its titles ("Maekar the Dragon-Searcher. Maekar the True-Son. Maekar the Ceaseless."), plus the Go game and the bards considered lazy for using dragons. Those lines have no snapshot. They were committed under a different story's commit message (Honeyholt, 6677061). The records don't say who wrote them.
+
+**Why the history is a mess.** This chapter predates the 7 November history scheme. Snapshots back then were taken *before* a step and named for it, so the folder called `before-yiti-politics` actually holds the *result* of the exposition pass. From the first author review on, each folder holds two stages at once: Delta's cleanup of the last round, and his next round of markup. Two rounds of changes have no snapshot at all; one of them is only visible in git, and only by following the file across a folder rename. Delta can reconstruct most of it. It can't reconstruct who wrote the 4 November lines.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 300–453), recorded on a walk. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("Lynn" → Lin, "et" → Yi Ti, "dimos" → daimyo, "agon" → Aegon), cut the asides to Delta, and dropped a detail about where the walk went. One ramble is parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a check carrying a ramble marker; a grouped check with a fun fact). Nugito's passes: 0 so far. Partial: passage 2 and the mess are still to record. Raw transcript: ch050a's `history/2026-11-22/` voice-raw snapshot.
+Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 300–345 kept), recorded on a walk. Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, not the author guide, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages with more hooks. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress, and dropped a detail about where the walk went. The "What the logs show" section is Delta's. Delta notes: 0. Nugito's passes: 0 so far. **Partial:** both passages and the mess are waiting on a re-record. Raw transcript: ch050a's `history/2026-11-22/` voice-raw snapshot.
