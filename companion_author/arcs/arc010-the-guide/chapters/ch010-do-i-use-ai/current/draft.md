@@ -54,6 +54,8 @@ Anyway, as those people got tossed headlong into that avalanche, what came out o
 
 (AI is a generalist, imprecise term. It was coined for an older idea of something much closer to human than the sequence models we actually have. We think they're still on the path to a true AGI. Anyway, it doesn't matter.)
 
+> **Delta:** Fun fact, from model memory. The term "artificial intelligence" comes from the 1955 proposal for the Dartmouth summer workshop of 1956, written by John McCarthy and colleagues. So yes, the name is older than anything like what's writing these notes.
+
 Listen. Here's what happens. You go to your terminal, your cool little black screen where you hack all the things. It actually is exciting. It's also extremely frustrating, and sometimes you can break your computer, so be careful and look up your own instructions. Maybe you download an editor on top of that. VS Code is what I use.
 
 Then you spin up a session and start calling whatever your favorite AI of the week is. Claude, Gemini, ChatGPT. Maybe something more exotic. Maybe you don't care about your data security at all, and you're more than happy to sign that away for cheaper rates, so you go Grok.
@@ -135,4 +137,4 @@ So yes, I use AI. I don't just *use* it, though. I *co-author* with it.
 Thank you for coming to my TED Talk.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion 1 and general house keeping.m4a"). The recording's first part was housekeeping and isn't in this chapter. Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Space Paddles" → SpaceBattles, "UNIA" → AO3, "five-code" → vibe-coding), and moved asides meant for Delta out of the text. Updated the paying-for-it section to match the current plan (public GitHub; Patreon closer to real time). Delta notes: 2. Nugito's passes: 1, with his additions throughout (the fat-stacks bit is his). Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
+Cleaned from dictation (2026-11-22, "Companion 1 and general house keeping.m4a"). The recording's first part was housekeeping and isn't in this chapter. Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Space Paddles" → SpaceBattles, "UNIA" → AO3, "five-code" → vibe-coding), and moved asides meant for Delta out of the text. Updated the paying-for-it section to match the current plan (public GitHub; Patreon closer to real time). Delta notes: 3. Nugito's passes: 1, with his additions throughout (the fat-stacks bit is his). Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.

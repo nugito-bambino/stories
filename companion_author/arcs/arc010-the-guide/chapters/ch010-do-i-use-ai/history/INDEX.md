@@ -9,3 +9,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-22 14:28 · nugito · light-polish · 2387w · nugito's markup in progress (found 2026-11-22 during lint test), with Claude's Delta notes · `2026-11-22/1428_nugito_light-polish`
 - 2026-11-22 14:46 · claude · companion-polish · 2438w · companion polish (polish.md): shape, lines, emphasis, Delta notes; lint --companion clean except deliberate items · `2026-11-22/1446_claude_companion-polish`
 - 2026-11-22 14:46 · claude · sync · 2438w · nugito: polish and sync (companion polish + edit log) · `2026-11-22/1446_claude_sync`
+- 2026-11-22 15:35 · claude · sync · 2480w · nugito: sync (restored Delta notes, his check) · `2026-11-22/1535_claude_sync`
