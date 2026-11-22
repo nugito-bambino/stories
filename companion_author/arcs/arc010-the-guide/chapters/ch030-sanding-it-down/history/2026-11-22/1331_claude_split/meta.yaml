@@ -1,0 +1,11 @@
+who: claude
+what: split
+why: 'split from ch020-how-it-works (cleaned interpretation + nothing else); raw transcript lives in ch020 history'
+when: 2026-11-22 13:31 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 015ca60
+parent: none
+lint_tics: 0
+words: 1665
+watchlist_hits: 0
