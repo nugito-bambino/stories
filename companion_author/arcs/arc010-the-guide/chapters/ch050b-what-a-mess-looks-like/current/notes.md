@@ -1,0 +1,256 @@
+# Notes: ch052-what-a-mess-looks-like (walkthrough kit: voice-drafted, messy history)
+
+Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcome-dinner`.
+
+**How this chapter works:** the excerpts below are quotes from the record. They go into the chapter as labeled boxes (`> **Stage 2: after the scene pass (2026-11-08)**`), not as new writing. Your dictation is everything in between: you talk over each stage, the cleanup slots it under the matching box. Don't read the excerpts aloud in full; say "stage two" and riff. Two excerpts, a stats strip at the top, then a short close.
+
+**Optional extras (decide while dictating):** a "spot the human" opener (show the final paragraph first, readers guess which lines are yours, then the stages reveal it); a screenshot of your editor's git colors on one of your markup passes.
+
+**The kit itself** (built 2026-11-22 by three research subagents, quotes spot-checked against the files) is below the prompts.
+## Talking prompts (Claude's, for you to riff on; not chapter text)
+**Open:** you wanted this one to show the confusion honestly. Stats: 8 snapshots, raw dictation 10,154 words (walk asides included), final 13,052. Dictated 2026-10-20, last prose change 2026-11-04. *What was the process back then, a month ago?*
+
+**Excerpt 1, "But this is even better"**
+1. Raw dictation: Whisper hears "Thesaurus" and "Megar." *Read it out loud. Laugh at it.*
+2. Your spoken punchline survives word for word into the final. *Why does that matter to you, the line being yours?*
+3. The warmth came later, in three of your markup rounds: the grin like his son's, the pout, Lin's *Adorable.* *Dictation gives the bones of the joke; what does the markup add?*
+
+**Excerpt 2, "the ash of Dragonstone"**
+1. Raw: "Hey, Aunt Raniera, Maekar Brogan. Could we set up?" The cleanup flagged that it couldn't parse it. *That's the honesty you want from Delta.*
+2. Cleanup and the first prose pass put "Ridiculous man, him" in Maekar's mouth; your first review moved it into Lin's narration. *Why is it hers?*
+3. The best laugh isn't in the audio: you typed "I just handed you an ancestral plot, son" / "Bah! It's different when it's your father" in round three. *Voice draft vs. keyboard: what does each give you?*
+
+**The mess itself:**
+- The old snapshot names say "before X," so `before-yiti-politics` actually holds the result of the exposition pass.
+- From author-review-1 on, one folder holds two stages at once (Claude's cleanup as `draft.md`, your next markup as `edits.md`).
+- Two rounds have no snapshot at all. One exists only in a git commit. The other was committed under a different story's message (Honeyholt, 2026-11-04), and nothing shows who made those changes.
+
+*Why show readers this? What did it teach you, and what did you build because of it (the history scheme, 2026-11-07)?* This is a good spot for a Delta note admitting what Delta can't reconstruct.
+
+**Close:** hand off to ch054: "so I built a system. Then I rebuilt the system. Here's the same chapter through both."
+
+---
+
+# Walkthrough kit: Dragonwood "welcome dinner"
+
+Unit: `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcome-dinner/`
+
+**One line:** nugito dictated a royal family dinner on a walk (~110 min of audio). Claude turned it into prose, and then the two of them traded passes over about two weeks. Two comic beats survive from the audio: the king's wine bet and the "ash of Dragonstone" request.
+
+- **Snapshots:** 8 in `history/INDEX.md`. Seven come from 2026-10-20/21/26 under the old naming scheme, plus one 2026-11-22 "alignment-sync". Two more rounds of changes happened with no snapshot at all; they are only in git (see below).
+- **Words:** the raw transcript is 10,154 words, and that includes the walk asides and planning talk. `current/edits.md` is 13,052 words (the alignment-sync meta says 13,028).
+- **Timespan:** dictated 2026-10-20. Last prose change 2026-11-04. Synced as-is 2026-11-22.
+
+**Why the history is messy.** These snapshots were taken before the 2026-11-07 renaming, and a script renamed them from their old labels only (`history-scheme.md`, "Migration"). Under the old habit, a snapshot was taken *before* a step and named for that step. So `before-yiti-politics` actually holds the *result* of the exposition pass, and `before-edit` holds the result of author review 1 plus nugito's next round of markup. Each folder has two files: `draft.md`, the last clean version, and `edits.md`, nugito's markup in progress. As a result, one folder can hold two different stages. The story notes (`current/notes.md`) are the key that says which is which.
+
+Stage key, as best the evidence shows:
+
+| Folder | `draft.md` is... | `edits.md` is... |
+|---|---|---|
+| `2026-10-20/0000_voice_voice-raw` | (`transcript.md`: Whisper output. `cleaned-interpretation.md`: Claude's reading of it, with `[?]` flags) | |
+| `2026-10-20/0000_claude_intent-pass-faithful` | Claude's first prose | |
+| `2026-10-20/2310_legacy_before-exposition-pass` | intent pass, lightly expanded (one beat was added, per notes) | same |
+| `2026-10-20/2318_legacy_before-yiti-politics` | **result of the exposition pass** | same |
+| `2026-10-21/0048_legacy_author-review-1` | (`draft-pre-review.md`) result of the Yi Ti politics fix | **nugito's review-1 markup** |
+| `2026-10-21/0350_legacy_before-edit` | Claude's cleanup of review 1 | **nugito's review-2 markup** |
+| `2026-10-26/0449_legacy_before-sync` | Claude's cleanup of review 2 | **nugito's review-3 markup** |
+| *(no snapshot; git commit b305506, 10-26)* | Claude's polish pass ("33 fixes inside nugito's changed passages") | |
+| *(no snapshot; git 6677061, 11-04)* | | more `edits.md` changes, committed under another story's message. Author unknown. |
+| `2026-11-22/0445_nugito_alignment-sync` | | identical to today's `current/edits.md` |
+
+---
+
+## Passage 1: "But this is even better" (spoken phrasing survives)
+
+### Raw dictation
+`2026-10-20/0000_voice_voice-raw/transcript.md`, chunk 03. There's a walk interruption just before it:
+
+> Oh wow a rapero. Oh that really blends in.
+> And my bad that was that was just that was walking thing back to the story three two one
+> after their third meal they cleared away the dishes
+> and dessert came out she waved off any wine.
+> Bothering another glass. Megar said she could see an vindication in his
+> father's gaze as he raised his. Is our bet not over son did you not
+> say until you came home and begged my forgiveness.
+> Makers completely ignoring decorum.
+> Fine fine I suppose that's true come now though the nutrition plan wasn't so bad.
+> He glanced at the pitcher of cucumber water and mint.
+> She had not tried to concoction herself yet but
+> Maker had spoken on about it and how he hoped that would cause his father to lessen his desire
+> for wine in his endless quest to improve his father's health. Yes yes.
+> Thesaurus replied pouring himself a glass of the cucumber water back up to the top and taking a
+> sip this is good and then he held up his goblet of wine and took a sip but this is even better.
+> Well fine ideal's a deal I suppose.
+> Megar said.
+
+### Cleaned interpretation
+Same folder, `cleaned-interpretation.md`:
+
+> "Father, another glass?" [?] Maekar said.
+>
+> [...] Maekar, completely ignoring decorum: "Fine, fine, I suppose that's true. Come now, though, the nutrition plan wasn't so bad." [...]
+>
+> "Yes, yes," Viserys replied, pouring himself a glass of the cucumber water back up to the top and taking a sip. "This is good." And then he held up his goblet of wine and took a sip. "But this is even better."
+>
+> "Well, fine. A deal's a deal, I suppose," Maekar said.
+
+### Intent pass
+`2026-10-20/0000_claude_intent-pass-faithful/draft.md` (key lines):
+
+> "Father, another glass?" Maekar said, with a pointed look at the goblet.
+>
+> [...] Maekar ignored decorum completely. "Fine, fine, I suppose that's true. Come on, though, the nutrition plan wasn't so bad." [...]
+>
+> "Yes, yes," Viserys replied, topping his glass of cucumber water back up to the brim and taking a sip. "This is good." Then he held up his goblet of wine and took a sip of that. "But this is even better."
+>
+> "Well, fine. A deal's a deal, I suppose," Maekar said.
+
+### Later stages (changed lines only)
+- `2310_legacy_before-exposition-pass`: **unchanged.**
+- `2318_legacy_before-yiti-politics` (= exposition pass result): "She could see vindication in his father's gaze" → "**Vindication gleamed in his father's eye** as he raised it."
+- `0048_legacy_author-review-1/draft-pre-review.md`: unchanged. **`edits.md` (nugito):** "took a sip of that**, a grin on his face that reminded her of Maekar's.**" and "Maekar **grumbled beside her.**"
+- `0350_legacy_before-edit/draft.md`: unchanged in this passage. **`edits.md` (nugito):** "She waved off any **further** wine." and "...reminded her of Maekar's. **It was in this she could see their relation clearly.**"
+- `0449_legacy_before-sync/draft.md`: "It was in this **that** she could see" (Claude's cleanup). **`edits.md` (nugito):** "ignored decorum completely**, throwing his hands into the air.**" / "**He wheedled,** glancing at the pitcher" / "desire for wine **he'd noted in boyhood**" / "It was **the first time** that she could see their relation clearly." / "grumbled beside her. **His arm's crossed and a pout upon his face. She had to keep her gaze away from him.**" and a new line, "***Adorable.***"
+- Polish, 10-26 (git only): "His arm's crossed and a pout upon his face" → "His arms were crossed and a pout sat upon his face"; "wine he'd noted" → "wine, which he'd noted".
+- 11-04 (git only, author unknown): "Did **you** not say" → "Did **we** not say".
+- `2026-11-22/0445_nugito_alignment-sync`: identical to final.
+
+### Final
+`current/edits.md` (= `draft.md`):
+
+> "Father, another glass?" Maekar said, with a pointed look at the goblet.
+>
+> Vindication gleamed in his father's eye as he raised it. "Is our bet not over, son? Did we not say until you came home and begged my forgiveness?"
+>
+> Maekar ignored decorum completely, throwing his hands into the air. "Fine, fine, I suppose that's true. Come on, though, the nutrition plan wasn't so bad." He wheedled, glancing at the pitcher of cucumber water and mint.
+>
+> She had not tried the concoction herself yet, but Maekar had gone on about it at length, and about how he hoped it would lessen his father's desire for wine, which he'd noted in boyhood. It was one more step in his endless quest to improve his father's health.
+>
+> "Yes, yes," Viserys replied, topping his glass of cucumber water back up to the brim and taking a sip. "This is good." Then he held up his goblet of wine and took a sip of that, a grin on his face that reminded her of Maekar's. It was the first time that she could see their relation clearly. "But this is even better."
+>
+> "Well, fine. A deal's a deal, I suppose," Maekar grumbled beside her. His arms were crossed and a pout sat upon his face. She had to keep her gaze away from him.
+>
+> *Adorable.*
+
+### What to notice
+1. **The joke was there from the first take.** "This is good... but this is even better" and "a deal's a deal" are word for word what nugito said on the walk. Whisper garbled the names ("Thesaurus" for Viserys, "Megar" and "Maker" for Maekar, "ideal's a deal"), but it kept the comic timing.
+2. **Cleanup fixed what Whisper misheard and flagged what it guessed.** "Bothering another glass" became "Father, another glass? [?]", with the question mark saying "my best guess." The intent pass then turned it into readable prose and added one small stage direction ("with a pointed look at the goblet").
+3. **The human added the warmth, over three rounds.** In his markup, nugito gave Viserys the grin that matches his son's, then made Lin notice the family likeness, then gave Maekar the thrown-up hands, the pout, and Lin's private *Adorable.* None of that was in the dictation.
+4. **nugito's additions arrive with typos, and the machine fixes them later.** "His arm's crossed and a pout upon his face" is nugito typing fast. It became "His arms were crossed..." in a polish pass that has no snapshot folder. You can only see it in git.
+5. **Not everything can be credited.** "Did you" → "Did we" landed on 11-04, inside a commit labeled for a different story, with no snapshot and no note. The evidence doesn't say who made it.
+
+---
+
+## Passage 2: "The ash of Dragonstone" (changed a lot)
+
+### Raw dictation
+`transcript.md`, end of chunk 05 into chunk 06:
+
+> Oh man, if we have to develop the Kingswood, we're gonna need concrete.
+> Maekar sent a limp.
+> Oh, let me ask.
+> She herself was not aware of this concrete new thing.
+> Yeah, yeah. Maekar continued excited now. She was already.
+>
+> [...]
+> Hey, Aunt Raniera, Maekar Brogan.
+> Could we set up?
+> Hmm.
+> Do we set the fields for?
+> The ash of Dragonstone? Maekar asked.
+> Even Lynn was hard pressed not to blink. The ash of Dragonstone?
+> What exactly is this concrete? Oh, what do you want the ash for? Raniera asked.
+> [...]
+> flames. I heard it's not nearly as good as their favorite building materials and dragons fought.
+> But it's easy, easier to acquire. If you're close to a volcano and
+> won't exhaust gale tracks nearly as much, Maekar. Sure.
+> We'll ship you all the ash you want, little brother. Raniera, you're going to be fine.
+> We'll ship you all the ash you want, little brother. Raniera, Elr seemed incredulous. The idea
+> of ash, something that Lin was sure was worthless on the island of Dragonstone itself,
+> was the thing that Maekar wanted. For you, little brother, as much as you need. Raniera says,
+> don't worry, big sis. Maekar said, the grin on his face. Won't be for free, I promise you that.
+> Old Maekar, here he patted his chest. Ridiculous man, him.
+> Doesn't believe in taking things for free. Raniera laughed.
+
+### Cleaned interpretation
+`cleaned-interpretation.md` (its notes add: "'Aunt' doesn't fit... The actual request is garbled"; "gale tracks" read as Daltrax, the dragon):
+
+> "Hey, Rhaenyra," Maekar began [?]. "Could we set up... hmm. Could you send [?]... the ash of Dragonstone?" Maekar asked.
+>
+> Even Lin was hard pressed not to blink. *The ash of Dragonstone? What exactly is this concrete?*
+>
+> [...]
+>
+> "Don't worry, big sis," Maekar said, the grin on his face. "Won't be for free, I promise you that. Old Maekar"—here he patted his chest—"ridiculous man, him. Doesn't believe in taking things for free."
+>
+> Rhaenyra laughed.
+
+### Intent pass
+`0000_claude_intent-pass-faithful/draft.md` (key lines):
+
+> "Oh man, if we have to develop the Kingswood, we're gonna need concrete," Maekar said aloud, to no one in particular. "Oh, let me ask."
+>
+> Lin herself was not aware of this concrete. It was a new word, and with Maekar, new words were rarely a good sign for her peace of mind.
+>
+> [...]
+>
+> "Hey, Rhaenyra," Maekar began. "Could I... hmm. Could you send me some ash? From Dragonstone?"
+>
+> Even Lin was hard pressed not to blink. *The ash of Dragonstone? What exactly is this concrete?*
+>
+> [...]
+>
+> "Sure. We'll ship you all the ash you want, little brother." Rhaenyra's tone was openly incredulous. [...] "For you, little brother, as much as you need."
+>
+> "Don't worry, big sis," Maekar said, the grin wide on his face. "Won't be for free, I promise you that. Old Maekar"—here he patted his chest—"ridiculous man, him. Doesn't believe in taking things for free."
+>
+> Rhaenyra laughed.
+
+### Later stages (changed lines only)
+- `2310_legacy_before-exposition-pass`: **unchanged.**
+- `2318_legacy_before-yiti-politics` (= exposition pass result): "Now she could see King Viserys's interest sharpen" → "**At that, King Viserys's interest sharpened.**" The run-on "she was absolutely sure that in his mind..." → "Filled with his odd ideas and unexpected knowledge, it was going to be a very strange-feeling land."
+- `0048_legacy_author-review-1/edits.md` (nugito): "let me ask" → "let me **think**"; "Could you send me some ash?" → "**Hey, Big Sis Rhaenyra**... Could I **buy** ash?"; Lin's thought gains "**and why would it need something as simple as ash?**"; scare quotes on 'figurines' and 'scale models'; and the joke changes owner: "—here he patted his chest**, that ridiculous man**—". (`draft-pre-review.md`: unchanged.)
+- `0350_legacy_before-edit/draft.md` (Claude's cleanup): "big sis" lowercased, and Rhaenyra gains "**Consider it a gift.**" The notes record nugito's decision ("Maekar asks to *buy* it; Rhaenyra offers it as a gift"), but it doesn't say whether nugito wrote that line or Claude did. **`edits.md` (nugito):** "**Huh,** let me think", "Maekar continued, **voice growing,** excited now."
+- `0449_legacy_before-sync/draft.md`: unchanged. **`edits.md` (nugito), the biggest round:** "Big Sis **Rhae**"; "blink **again**"; "**Heiress** Rhaenyra"; "fuddy duddy pet project"; a new digression about the words '*incubator*' and blood 'type'; a new Lin beat ("...that let her survive so long. And the fact he had an actual dragon. She rehoned her focus."); "Ol' Maekar"; and the new king's line plus Maekar's reply:
+  > "I just handed you an ancestral plot, son" King Viserys interjected, voice bone dry.
+  >
+  > "Bah! It's different when it's your father. Everyone knows *that* Dad."
+- Polish, 10-26 (git only): commas and capitals fixed, "fuddy-duddy", and "let **her** survive" → "had let **him** survive" (the notes flag that one as a real error).
+- 11-04 (git only, author unknown): "**It was mostly the dragon, really.**" added; "She honed her focus once more." moved to its own line; the incubator aside split into its own paragraph and sharpened to "*their blood* into *her body*... The idea. Was. Insane."
+- `2026-11-22/0445_nugito_alignment-sync`: identical to final.
+
+### Final
+`current/edits.md`:
+
+> "Hey, Big Sis Rhae," Maekar began. "Could I... hmm. Could I buy ash? From Dragonstone?"
+>
+> Even Lin was hard pressed not to blink again. *The ash of Dragonstone? What exactly is this concrete and why would it need something as simple as ash?*
+>
+> "Oh? What do you want the ash for?" Heiress Rhaenyra asked. She still seemed to be riding high from learning that Maekar sat at the bottom of the line of succession.
+>
+> "It's an old Valyrian technique I found," Maekar said.
+>
+> At that, King Viserys's interest sharpened considerably. Maekar had told her that his father was in love with old Valyrian architecture, and even had what he called 'figurines' and 'scale models' of it. That was his, and she quoted Maekar directly here, "fuddy-duddy pet project in his old age."
+>
+> She took another breath to remind herself that it was only his odd way of viewing the world, and his casual, unusually successful manner of dealing with people, that had let him survive so long. That, and the fact that he had an actual dragon. It was mostly the dragon, really.
+>
+> She honed her focus once more.
+>
+> [Maekar's concrete explanation, about 60 words]
+>
+> "Sure. We'll ship you all the ash you want, little brother." Rhaenyra's tone was openly confused. Ash, something that Lin was positive was currently worthless on the island of Dragonstone itself, was the thing that Maekar wanted from her. "For you, little brother, as much as you need. Consider it a gift."
+>
+> "Don't worry, big sis Rhae," Maekar said, the grin wide on his face. "Won't be for free, I promise you that. Ol' Maekar," here he patted his chest, that ridiculous man, "doesn't believe in taking things for free."
+>
+> "I just handed you an ancestral plot, son," King Viserys interjected, his voice bone dry.
+>
+> "Bah! It's different when it's your father. Everyone knows *that*, Dad."
+>
+> Rhaenyra laughed.
+
+### What to notice
+1. **The dictation gave the skeleton and the best bit.** The request, Lin's blink, the Valyrian "liquid stone" and "won't be for free, I promise you that" were all spoken. The ask itself came out as mush ("Hey, Aunt Raniera, Maekar Brogan. Could we set up? Hmm. Do we set the fields for?"), and cleanup said so openly rather than guessing.
+2. **A misreading went through two machine stages.** In the audio, "Ridiculous man, him" sounds like Lin's private aside. Cleanup and the intent pass both put it in Maekar's mouth, as if he were calling himself ridiculous. nugito's first review moved it back into Lin's narration ("that ridiculous man"). We can't tell from the files whether the machine reading was wrong or just one possible reading.
+3. **The biggest laugh is nugito's, typed in, not spoken.** Viserys's dry "I just handed you an ancestral plot, son," and Maekar's "Bah!" first appear in nugito's third markup round, with a missing comma and all. The machine's later job was commas and one wrong pronoun ("her" for "him").
+4. **The plot logic changed in review.** "Could you send me some ash?" became "Could I *buy* ash?", which sets up the gift-versus-payment joke. The "Consider it a gift" line shows up in Claude's cleanup right after nugito's decision was logged, so the line itself may be Claude carrying out nugito's call. The files don't settle it.
+5. **The newest lines have no clear author.** "It was mostly the dragon, really." and "The idea. Was. Insane." arrived on 11-04, with no snapshot, inside a commit named for a different story. It reads like nugito's voice, but that is a guess, not evidence. The later pipeline exists to prevent exactly this: one snapshot per step, named for what it contains, with who made it.
