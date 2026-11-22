@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: "raw Whisper transcript of 'Companion 4 initial.m4a' (first take)"
+when: 2026-11-22 16:09 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 2b0bec5
+parent: none
+lint_tics: 0
+words: 3068
+watchlist_hits: 2

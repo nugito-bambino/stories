@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: "cleaned interpretation + companion polish + Delta 'What the logs show' section (first take)"
+when: 2026-11-22 16:11 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 2b0bec5
+parent: 2026-11-22/1609_voice_voice-raw
+lint_tics: 0
+words: 2847
+watchlist_hits: 0
