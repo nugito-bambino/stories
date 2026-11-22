@@ -1,0 +1,17 @@
+chapter: 10
+title: "Do I Use AI?"
+when: "dictated 2026-11-22 (Companion 1 and general house keeping.m4a)"
+summary: |
+  The thesis chapter. Nagito Bambino introduces the author-level companion and answers the
+  contentious question up front: yes, and more extensively than anyone. Two pictures of what
+  readers imagine AI writing is (the tired author who doesn't disclose; the college kid prompting
+  for a quick buck, LLM tics and all), then what's actually going on: agentic coding out of the
+  layoffs, orchestrating subagents, the human reviewing. Why it suits a reader with ideas and no
+  writing training. How to trust it: posts are splits of longer author chapters, revision counts
+  in the YAML, the repo for the top tier. "I don't just use it. I co-author with it."
+context_tags: [author-companion, ai-disclosure, transparency, thesis]
+goals:
+  - Get the most contentious thing out of the way first, in the author's own voice
+  - Separate this process from the reader's picture of "AI slop"
+  - Give the reader a way to verify (revision counts, repo)
+status: editing
