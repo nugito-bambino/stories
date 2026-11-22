@@ -6,3 +6,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 
 - 2026-11-22 13:31 · claude · split · 1665w · split from ch020-how-it-works (cleaned interpretation + nothing else); raw transcript lives in ch020 history · `2026-11-22/1331_claude_split`
 - 2026-11-22 14:28 · nugito · light-polish · 1855w · nugito's markup in progress (found 2026-11-22 during lint test), with Claude's Delta notes · `2026-11-22/1428_nugito_light-polish`
+- 2026-11-22 14:46 · claude · companion-polish · 1851w · companion polish (polish.md): shape, lines, emphasis, Delta notes; lint --companion clean except deliberate items · `2026-11-22/1446_claude_companion-polish`
+- 2026-11-22 14:46 · claude · sync · 1851w · nugito: polish and sync (companion polish + edit log) · `2026-11-22/1446_claude_sync`

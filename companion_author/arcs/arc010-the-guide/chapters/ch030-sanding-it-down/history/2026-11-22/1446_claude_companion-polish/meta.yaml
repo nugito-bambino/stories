@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'companion polish (polish.md): shape, lines, emphasis, Delta notes; lint --companion clean except deliberate items'
+when: 2026-11-22 14:46 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: fcfb2ec
+parent: 2026-11-22/1428_nugito_light-polish
+lint_tics: 0
+words: 1851
+watchlist_hits: 0
