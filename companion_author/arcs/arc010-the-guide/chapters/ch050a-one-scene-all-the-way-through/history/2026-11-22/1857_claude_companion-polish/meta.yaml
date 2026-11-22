@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'cleaned from the walk dictation + Delta log section (first take, partial for 050b)'
+when: 2026-11-22 18:57 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: 2026-11-22/1852_voice_voice-raw
+lint_tics: 0
+words: 2193
+watchlist_hits: 1

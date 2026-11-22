@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: "raw Whisper transcript of 'Companion Chap 4 cont - chp5 attempt.m4a' (ch040 addendum + ch050 attempt)"
+when: 2026-11-22 18:52 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: none
+lint_tics: 0
+words: 7912
+watchlist_hits: 3
