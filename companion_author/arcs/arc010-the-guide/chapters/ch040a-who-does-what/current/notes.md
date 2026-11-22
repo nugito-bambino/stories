@@ -1,4 +1,4 @@
-# Notes: ch040-who-does-what
+# Notes: ch040a-who-does-what
 
 - First take (nugito: "I'll read it over and see if it needs a retake on the walk after").
 - nugito asked whether the Harry Osborn / Jarvis / fighting-doctrine material fits here or belongs in ch050 ("might even move some of those samples to the chapter five stuff… if Delta approved"). Kept here under its own heading: it's the clearest example of generation needing the author's vision, which is this chapter's point. Easy to move.

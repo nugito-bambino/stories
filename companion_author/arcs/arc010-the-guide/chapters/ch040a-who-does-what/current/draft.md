@@ -1,4 +1,4 @@
-# Chapter 4: Who Does What
+# Chapter 4, Part A: Who Does What
 
 Hello, hello, and welcome back, dear readers. It is I once more, Nugito Bambino. You're joining me as I *desperately* look for my phone, wallet and keys, so that I may go on a walkabout, record this chapter, then reward myself with a bagel.
 
