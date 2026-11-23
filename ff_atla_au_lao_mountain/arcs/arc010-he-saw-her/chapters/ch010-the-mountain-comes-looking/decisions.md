@@ -2,8 +2,14 @@
 
 ## Decision log
 <!-- One line per settled decision, newest last. Persists across rounds. -->
+- 2026-11-22 · Vibe: no new beats; three cue spots added (L7 Richter, L33 Holst "Saturn", L237 Hisaishi), unverified (round 1)
+- 2026-11-22 · #1 cold read reordered: Sokka's processing moved up next to Lao's line, then Zuko/Iroh, then the warrior math (round 1)
+- 2026-11-22 · #2 Azula line: the sketch, as written (round 1)
+- 2026-11-22 · #3 thesis closer: "Usually they agreed on *harmless*, and usually they were right." (Claude's take on nugito's note: agreeing on no-danger is the common case; the pop is that this time it isn't) (round 1)
+- 2026-11-22 · #4 "Sokka recognized him after a moment" cut (round 1)
+- 2026-11-22 · Will-do all applied; sidecar items wait for pass 7 (round 1)
 
-## Round 1 · 2026-11-22 · review (open)
+## Round 1 · 2026-11-22 · review (closed 2026-11-22, applied to edits.md)
 Answer on the **nugito:** lines, in any order. Shorthand is fine: y, n, 2, skip, or prose. Say "answered" in the terminal when done.
 
 *Line numbers are from `current/edits.md` as of today (4,806 words). Nothing here is applied until you answer, and then only to `edits.md`. Nothing syncs.*
@@ -28,7 +34,7 @@ All three are unverified until you listen.
 
 **Q:** No new beats, and add these three cue spots (picks are yours to swap)? y / n / change which.
 
-**nugito:** 
+**nugito:** y
 
 ### Decision points
 
@@ -43,7 +49,7 @@ Right now the order runs: Lao's line (L151) → recenter (L153–155) → Zuko d
 
 **Q:** 1, 2 or 3?
 
-**nugito:** 
+**nugito:** 1
 
 #### 2. The Azula line is tangled at the chapter's biggest danger beat
 > "Not every way that encounter could have gone had let Azula walk away, he suspected. Maybe none of them had, if the fight had gone on just a little bit longer." (L171)
@@ -54,7 +60,7 @@ This is your line, and it's the first rung of the arc's danger ladder. But it ma
 
 **Q:** Use the sketch, adjust it, or keep yours?
 
-**nugito:** 
+**nugito:** y. like that adjustment a lot
 
 #### 3. The thesis line: a grammar slip and a closer that argues with itself
 > "Every bit of common sense he had said *rich guy*, and every bit of warrior he screamed *run*. In fifteen years those two had never disagreed with each other before. Usually they took turns being right." (L183)
@@ -66,7 +72,7 @@ This is your line, and it's the first rung of the arc's danger ladder. But it ma
 
 **Q:** 1 or 2?
 
-**nugito:** 
+**nugito:** 1 ish. 'usually they both said run' is a bit vague, but the intent is on the right track. just like if they both agreed 'no danger' that's probably a more common thing for him to experience. but we want the pop of it actually being dangerous. i'm open to other ways to do it for sure
 
 #### 4. Sokka recognizes Lao twice
 > "A man walked out of the dust. He came up the middle of the street alone. Sokka recognized him after a moment." (L53)
@@ -80,7 +86,7 @@ L53 gives away the recognition, so the robes, the boar and the soft hands (L55�
 
 **Q:** 1, 2 or 3?
 
-**nugito:** 
+**nugito:** 1
 
 ### Will do unless you say no
 *Small fixes, applied to `edits.md` only. Most of them reshape your lines, as noted.*
@@ -95,4 +101,4 @@ L53 gives away the recognition, so the robes, the boar and the soft hands (L55�
 
 **Q:** Any of these you want left alone? Name them, or "all y".
 
-**nugito:** 
+**nugito:** all y
