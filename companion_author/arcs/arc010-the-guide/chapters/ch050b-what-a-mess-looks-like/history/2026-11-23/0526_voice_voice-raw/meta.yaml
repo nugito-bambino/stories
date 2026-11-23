@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: 'companion 5b.m4a: re-record of both passages and the mess'
+when: 2026-11-23 05:26 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: ddca838c
+parent: 2026-11-23/0446_claude_scaffold
+lint_tics: 0
+words: 5521
+watchlist_hits: 1

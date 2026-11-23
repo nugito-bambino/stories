@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation
+why: '5b re-record folded in under the Delta asked blocks; rambles parked'
+when: 2026-11-23 05:29 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: ddca838c
+parent: 2026-11-23/0526_claude_pre-cleanup
+lint_tics: 0
+words: 4756
+watchlist_hits: 1

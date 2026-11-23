@@ -1,0 +1,11 @@
+who: claude
+what: pre-cleanup
+why: 'edits.md before folding in the 5b re-record'
+when: 2026-11-23 05:26 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: ddca838c
+parent: 2026-11-23/0526_voice_voice-raw
+lint_tics: 0
+words: 1399
+watchlist_hits: 1

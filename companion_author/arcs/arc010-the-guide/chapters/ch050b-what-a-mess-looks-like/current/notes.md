@@ -327,3 +327,16 @@ So: let her be smitten, and we find out why later. Let her be competent and shar
 To do that properly, you need to give her the insights. Bringing it back to the passage: it's not just Viserys saying something. It's Lin recognizing the cues. Even through his illness, she can see the family resemblance once he smiles a certain way, and she picks that up in a way Maekar basically never would. So you get this sharply contrasting character.
 
 That passage isn't actually one of my favorites from the welcome dinner. But I think it illustrates the point without giving away too much of the plot.
+
+## Parked from the 5b re-record (2026-11-23, raw, from `history/2026-11-23/0026_voice_voice-raw`)
+
+**First walk's opener, cut for the bagel opener** (restore if you'd rather):
+> Oh my gosh, a golden retriever. So cute. Goldens can get kind of chunky, because they need a lot of running around, but you can tell a good owner keeps the dog in good condition. That's a beautiful pup. Okay. Where was I?
+
+**For the Dragonwood companion: the medicine research** (raw):
+> what exactly he got and why is it was research and i thought like pretty pretty deeply that i was really excited to find a uh like a thing that actually inspired a whole other godfick i did a whole i'm trying to almost go through every every kingdom and got to see to see uh like you know how i would how i try to maximize like a game of thrones very unique ecology but that's for a different companion book
+
+**For "How Models Write" (arc020): em-dashes as a token shortcut** (raw):
+> it's why the m dashes are a thing it's just a shorter way is like a shorthand on the number of like tokens [...] that they need in order to create a [...] segment of meaning that's just modestly shorter than adding a period it's like a space and like a capital or something [...] you need to add connective words if you're not using like an m dash almost implies that you're continuing your thought directly right so one of the reasons it's so annoying is is that um if the llm wants to short shortcut a word or shortcut a sentence so they can squeeze more with less they'll [...] just remove all of that and add an m dash and then do it again and again because it continues to be technically correct [...] i use m dashes but we're pretty um careful about making sure it's uh either in dialogue where it's supposed to like signal uh something in the tone of voice like somebody almost catching their voice to continue to a thing or somebody uh almost doing a hard stop on a thought [...] you can think of it as a a short brief pause when they almost have a realization that it's it's actually not this thing [...] but it's something close or something a little off to the side
+
+**A suggested fix for the Dragonwood scene itself** (his live edit, not applied there): "There was nothing she could have added that would have been truer" → "...that would have been more true."
