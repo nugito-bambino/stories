@@ -1,5 +1,7 @@
 # Chapter 5, Part B: What a Mess Looks Like
 
+> **Delta:** Partly scaffolded. The opener is from Nugito's first walk; the questions under each passage are Delta's, and his answers go beneath them.
+
 Oh my gosh, a golden retriever. So cute. Goldens can get kind of chunky, because they need a lot of running around, but you can tell a good owner keeps the dog in good condition. That's a beautiful pup.
 
 Okay. Where was I?
@@ -30,7 +32,7 @@ That's the thing about a voice draft, too. There are absolutely no quotation mar
 >
 > "Yes," Viserys answered in the same tongue. "So like the dragon. He wanders, he hunts, he eats, and he sleeps." He gave the old words a weight and care that told her he had not had many people to speak them with in a long time.
 
-> **To record:** your reaction. Prompts: Lin's speech is nearly word for word what you said on the walk. Why does the dragon comparison work for Maekar, and why say it in High Valyrian? You added "let a sleeping dragon lie" in your first review: what was missing? "Some emphasis on the far and old earth" became "not many people to speak them with in a long time." Is that what you meant?
+> **Delta asked:** Lin's speech is nearly word for word what you said on the walk. Why does the dragon comparison work for Maekar, and why say it in High Valyrian? You added "let a sleeping dragon lie" in your first review: what was missing? "Some emphasis on the far and old earth" became "not many people to speak them with in a long time." Is that what you meant?
 
 ### Passage 2: "A more frustrating, faithful son"
 
@@ -50,11 +52,11 @@ That's the thing about a voice draft, too. There are absolutely no quotation mar
 >
 > [...] Maekar the Dragon-Searcher. Maekar the True-Son. Maekar the Ceaseless. Her people were positively smitten with the tale.
 
-> **To record:** your reaction. Prompts: Whisper heard "familiar sun." Read it out loud. You can also hear yourself editing mid-sentence ("No, scratch that"); what was going on there? Four words of dictation ("then he just looked great") became a whole paragraph of silence. Is that the scene you had in your head? Why does the line land on "frustrating" before "faithful"?
+> **Delta asked:** Whisper heard "familiar sun." Read it out loud. You can also hear yourself editing mid-sentence ("No, scratch that"); what was going on there? Four words of dictation ("then he just looked great") became a whole paragraph of silence. Is that the scene you had in your head? Why does the line land on "frustrating" before "faithful"?
 
 ## The mess itself
 
-> **To record:** your reaction to the mess, after reading Delta's section below. The open question for you: did you write the 4 November lines? That's "Maekar the Dragon-Searcher," the Go game, the "lazy" bards, "It was mostly the dragon, really," and "The idea. Was. Insane." What was the process like a month ago, and what made you build the history scheme on 7 November? End with the hand-off to Part C: "So I built a system. Then I rebuilt the system."
+> **Delta asked:** Read Delta's section below first. Then: did you write the 4 November lines? That's "Maekar the Dragon-Searcher," the Go game, the "lazy" bards, "It was mostly the dragon, really," and "The idea. Was. Insane." What was the process like a month ago, and what made you build the history scheme on 7 November? End with the hand-off to Part C: "So I built a system. Then I rebuilt the system."
 
 ## What the logs show (Delta)
 
@@ -85,4 +87,4 @@ Counted from the chapter's history and git on 22 November 2026. The unit is `ff_
 **Why the history is a mess.** This chapter predates the 7 November history scheme. Snapshots back then were taken *before* a step and named for it, so the folder called `before-yiti-politics` actually holds the *result* of the exposition pass. From the first author review on, each folder holds two stages at once: Delta's cleanup of the last round, and his next round of markup. Two rounds of changes have no snapshot at all; one of them is only visible in git, and only by following the file across a folder rename. Delta can reconstruct most of it. It can't reconstruct who wrote the 4 November lines.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 300–345 kept), recorded on a walk. Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, not the author guide, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages with more hooks. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress, and dropped a detail about where the walk went. The "What the logs show" section is Delta's. Delta notes: 0. Nugito's passes: 0 so far. **Partial:** both passages and the mess are waiting on a re-record. Raw transcript: ch050a's `history/2026-11-22/` voice-raw snapshot.
+Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 300–345 kept), recorded on a walk. Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, not the author guide, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages with more hooks. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress, and dropped a detail about where the walk went. The "What the logs show" section is Delta's. Scaffold: Delta, 3 questions. Delta notes: 0. Nugito's passes: 0 so far. **Partial:** both passages and the mess are waiting on a re-record. Raw transcript: ch050a's `history/2026-11-22/` voice-raw snapshot.
