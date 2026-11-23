@@ -1,0 +1,11 @@
+who: claude
+what: pre-arc010-round1
+why: 'before applying arc010 beat-audit round 1 answers'
+when: 2026-11-23 00:15 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: 2026-11-16/0135_claude_sync
+lint_tics: 6
+words: 6287
+watchlist_hits: 0

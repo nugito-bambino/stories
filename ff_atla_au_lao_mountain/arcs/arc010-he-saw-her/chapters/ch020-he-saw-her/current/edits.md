@@ -188,7 +188,7 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "You threw him out of the ring in two moves. And afterwards you stood in the middle of it for a full breath, because you did not know if you were allowed to cheer. Then you did."
 
-Toph had gone very still, as she did when she was listening hard to the ground. Katara had never heard anyone talk about another person like that. He told it like Bato telling stories about Dad, as if every little piece was precious.
+Toph's hand had gone flat on the ground beside her, so she wouldn't miss a word. Katara had only ever heard one person talk about somebody like that: Bato, telling stories about Dad, as if every little piece was precious.
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
@@ -422,7 +422,7 @@ Lao didn't move. Katara watched him not move. He didn't look down. He didn't put
 
 "You're warm," Toph mumbled into his sleeve, so quietly Katara almost didn't hear. It didn't sound like a complaint. It sounded like something she'd known for a long time and had never said out loud.
 
-Katara remembered his fingers on hers, passing the jade. They'd been cold as a stone left out overnight. Even through the robe, his arm had to be cold. She looked at Toph, leaning into him like he was a hearth, and didn't understand it at all.
+Katara remembered his fingers on hers, passing the jade. They'd been cold as stone. Even through the robe, his arm had to be cold. She looked at Toph, leaning into him like he was a hearth, and didn't understand it at all.
 
 Toph didn't pull away.
 

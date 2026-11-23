@@ -1,0 +1,11 @@
+who: nugito
+what: sync
+why: 'nugito approved arc010 round-1 edits + L191 rewrite; synced'
+when: 2026-11-23 00:38 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 45e9986
+parent: 2026-11-23/0015_claude_pre-arc010-round1
+lint_tics: 6
+words: 6280
+watchlist_hits: 0
