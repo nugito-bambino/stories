@@ -1,0 +1,11 @@
+who: claude
+what: scaffold
+why: 'Delta asked frame from repo records'
+when: 2026-11-23 04:48 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: ddca838c
+parent: none
+lint_tics: 0
+words: 757
+watchlist_hits: 0
