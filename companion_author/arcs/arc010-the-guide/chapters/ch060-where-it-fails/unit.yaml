@@ -1,0 +1,7 @@
+chapter: "060"
+title: "Where It Fails"
+summary: |
+  Scaffolded (Delta asked). Tics, the lint list, what the system can't do, the lessons log.
+  Material pulled 2026-11-22 from lint-voice.py, style-guide.md, lessons/, pipeline/test-log.md and README versions.
+context_tags: [author-companion, scaffolded, failures]
+status: planning
