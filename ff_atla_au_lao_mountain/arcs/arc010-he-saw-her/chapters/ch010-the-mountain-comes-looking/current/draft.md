@@ -4,7 +4,7 @@
 
 ---
 
-*[After the Chase: "On the Nature of Daylight," Max Richter]*
+*[After the Chase: "Last Agni Kai," Jeremy Zuckerman]*
 
 Azula had them. Sokka kept coming back to that afterward. For about three heartbeats, the six of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
 
@@ -32,7 +32,7 @@ Katara stopped. For a second Sokka thought she might go anyway. She had that loo
 
 They started back up the street. It was the kind of town that had been empty a long time: boarded windows, a sign hanging by one nail, dust in the doorways a hand deep. The ground was all rock and old hardpack. Toph had said she liked it here. Sokka didn't like anything right now except the idea of lying down, and maybe the idea of food, and he wasn't picky about the order.
 
-*[The ground goes quiet: "Saturn, the Bringer of Old Age," Gustav Holst]*
+*[The ground goes quiet: "Herald of the Change," Hans Zimmer]*
 
 That was when the ground went quiet.
 
@@ -238,7 +238,7 @@ They climbed up. Katara took the reins, because Sokka didn't trust himself not t
 
 "Yip yip."
 
-*[Appa rises: "The Path of Wind," Joe Hisaishi]*
+*[Appa rises: "The Road of Trials," Austin Wintory]*
 
 Appa rose. The dead town dropped away under them, the empty roofs, the street, the small dark shape of Zuko still bent over his uncle in the middle of it. Then the town was behind them, and there was just the long brown country going gold in the evening light, and the road, and the ridges.
 

@@ -1,0 +1,11 @@
+who: claude
+what: pre-music-pool
+why: 'Before the cross-model music pool pass (cue swaps only)'
+when: 2026-11-26 04:44 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 30417588
+parent: 2026-11-23/0327_nugito_sync
+lint_tics: 3
+words: 4787
+watchlist_hits: 1

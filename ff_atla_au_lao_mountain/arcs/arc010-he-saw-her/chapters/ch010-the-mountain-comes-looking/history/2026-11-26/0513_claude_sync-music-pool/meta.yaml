@@ -1,0 +1,11 @@
+who: claude
+what: sync-music-pool
+why: 'Sync: 3 soundtrack cue(s) re-picked through the cross-model pool; sidecar updated'
+when: 2026-11-26 05:13 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 30417588
+parent: 2026-11-26/0444_claude_pre-music-pool
+lint_tics: 3
+words: 4787
+watchlist_hits: 1

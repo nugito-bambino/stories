@@ -30,3 +30,5 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-16 01:35 · claude · sync · 4806w · `2026-11-16/0135_claude_sync`
 - 2026-11-23 03:26 · claude · pre-review-r1-apply · 4806w · before applying /review round 1 answers · `2026-11-23/0326_claude_pre-review-r1-apply`
 - 2026-11-23 03:27 · nugito · sync · 4787w · review round 1 / soup callback applied; synced · `2026-11-23/0327_nugito_sync`
+- 2026-11-26 04:44 · claude · pre-music-pool · 4787w · Before the cross-model music pool pass (cue swaps only) · `2026-11-26/0444_claude_pre-music-pool`
+- 2026-11-26 05:13 · claude · sync-music-pool · 4787w · Sync: 3 soundtrack cue(s) re-picked through the cross-model pool; sidecar updated · `2026-11-26/0513_claude_sync-music-pool`
