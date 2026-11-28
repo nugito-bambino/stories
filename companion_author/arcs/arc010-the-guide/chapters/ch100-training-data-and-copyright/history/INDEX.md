@@ -13,3 +13,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 10:24 · voice · voice-raw-part-two · 2462w · Raw Whisper transcript, ch100 part two · `2026-11-28/1024_voice_voice-raw-part-two`
 - 2026-11-28 10:24 · nugito · markup-in-progress · 6273w · Nugito's essay markup, before part two goes in · `2026-11-28/1024_nugito_markup-in-progress`
 - 2026-11-28 10:25 · claude · cleaned-interpretation-part-two · 8324w · Part two answers (Q6-Q8 and close) slotted; 14 Delta notes · `2026-11-28/1025_claude_cleaned-interpretation-part-two`
+- 2026-11-28 10:39 · nugito · markup-in-progress · 8432w · Nugito's markup incl. the Martin nn note, before polishing that section · `2026-11-28/1039_nugito_markup-in-progress`
+- 2026-11-28 10:39 · claude · martin-polish · 8578w · Martin section: looked-up Delta note; Nugito's nn note polished into a written addition · `2026-11-28/1039_claude_martin-polish`
