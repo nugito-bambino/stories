@@ -5,3 +5,6 @@
 One line per snapshot, oldest first. Each snapshot is named for the work it contains.
 
 - 2026-11-23 04:46 · claude · scaffold · 1069w · Delta asked frame from the ch120 kit, 7 questions · `2026-11-23/0446_claude_scaffold`
+- 2026-11-28 07:01 · voice · voice-raw · 5154w · Raw Whisper transcript of the ch050c answers · `2026-11-28/0701_voice_voice-raw`
+- 2026-11-28 07:02 · claude · pre-cleanup · 1069w · Scaffold before the answers were slotted in · `2026-11-28/0702_claude_pre-cleanup`
+- 2026-11-28 07:04 · claude · cleaned-interpretation · 4528w · 5c answers slotted under the scaffold, 8 Delta notes, What the logs show · `2026-11-28/0704_claude_cleaned-interpretation`

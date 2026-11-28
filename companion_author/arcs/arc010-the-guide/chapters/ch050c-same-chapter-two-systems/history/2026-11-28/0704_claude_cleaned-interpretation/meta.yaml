@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation
+why: '5c answers slotted under the scaffold, 8 Delta notes, What the logs show'
+when: 2026-11-28 07:04 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 21acfaef
+parent: 2026-11-28/0702_claude_pre-cleanup
+lint_tics: 0
+words: 4528
+watchlist_hits: 0

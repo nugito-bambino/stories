@@ -1,0 +1,11 @@
+who: claude
+what: pre-cleanup
+why: 'Scaffold before the answers were slotted in'
+when: 2026-11-28 07:02 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 21acfaef
+parent: 2026-11-28/0701_voice_voice-raw
+lint_tics: 0
+words: 1069
+watchlist_hits: 0
