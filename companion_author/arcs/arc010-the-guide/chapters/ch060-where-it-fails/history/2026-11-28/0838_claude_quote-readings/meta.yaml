@@ -1,0 +1,11 @@
+who: claude
+what: quote-readings
+why: "Read-aloud scaffold lines set as quotes (Nugito's request)"
+when: 2026-11-28 08:38 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 21acfaef
+parent: 2026-11-28/0837_nugito_markup-in-progress
+lint_tics: 22
+words: 8170
+watchlist_hits: 23

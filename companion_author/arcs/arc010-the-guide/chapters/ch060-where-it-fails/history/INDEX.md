@@ -8,3 +8,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 07:56 · voice · voice-raw · 9984w · Raw Whisper transcript of the ch060 answers · `2026-11-28/0756_voice_voice-raw`
 - 2026-11-28 07:56 · claude · pre-cleanup · 1041w · Scaffold before the answers were slotted in · `2026-11-28/0756_claude_pre-cleanup`
 - 2026-11-28 08:01 · claude · cleaned-interpretation · 7698w · Ch6 answers slotted under the scaffold, 13 Delta notes, one ramble parked · `2026-11-28/0801_claude_cleaned-interpretation`
+- 2026-11-28 08:37 · nugito · markup-in-progress · 8170w · Nugito's markup so far (nn notes, wording), before the quote formatting · `2026-11-28/0837_nugito_markup-in-progress`
+- 2026-11-28 08:38 · claude · quote-readings · 8170w · Read-aloud scaffold lines set as quotes (Nugito's request) · `2026-11-28/0838_claude_quote-readings`
