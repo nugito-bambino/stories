@@ -15,3 +15,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 10:25 · claude · cleaned-interpretation-part-two · 8324w · Part two answers (Q6-Q8 and close) slotted; 14 Delta notes · `2026-11-28/1025_claude_cleaned-interpretation-part-two`
 - 2026-11-28 10:39 · nugito · markup-in-progress · 8432w · Nugito's markup incl. the Martin nn note, before polishing that section · `2026-11-28/1039_nugito_markup-in-progress`
 - 2026-11-28 10:39 · claude · martin-polish · 8578w · Martin section: looked-up Delta note; Nugito's nn note polished into a written addition · `2026-11-28/1039_claude_martin-polish`
+- 2026-11-28 10:44 · nugito · martin-bit · 8654w · Nugito's rewrite of his Martin bit (bicycles, OSHA) · `2026-11-28/1044_nugito_martin-bit`
+- 2026-11-28 10:44 · claude · martin-bit-polish · 8657w · Light polish of Nugito's Martin rewrite (punctuation, one reorder) · `2026-11-28/1044_claude_martin-bit-polish`
