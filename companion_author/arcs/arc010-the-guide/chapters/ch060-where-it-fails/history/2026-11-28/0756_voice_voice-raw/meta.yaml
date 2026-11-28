@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: 'Raw Whisper transcript of the ch060 answers'
+when: 2026-11-28 07:56 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 21acfaef
+parent: 2026-11-23/0448_claude_scaffold
+lint_tics: 8
+words: 9984
+watchlist_hits: 12

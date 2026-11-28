@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation
+why: 'Ch6 answers slotted under the scaffold, 13 Delta notes, one ramble parked'
+when: 2026-11-28 08:01 UTC
+files: [edits.md, notes.md]
+pipeline_version: n/a
+skills_git: 21acfaef
+parent: 2026-11-28/0756_claude_pre-cleanup
+lint_tics: 22
+words: 7698
+watchlist_hits: 24
