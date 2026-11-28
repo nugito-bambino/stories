@@ -1,0 +1,8 @@
+chapter: "090"
+title: "How to Check Me"
+summary: |
+  Scaffolded (Delta asked). The process YAML block, real revision counts and what they hide, the public mirror
+  (what's in, what's out, how to trust it, timestamps), Patreon tiers.
+  Material pulled 2026-11-28 from publishing-plan.md, launch-checklist.md, decisions.md, every history/INDEX.md and the git log.
+context_tags: [author-companion, scaffolded, verification]
+status: scaffold
