@@ -14,12 +14,14 @@
 
 <!-- answer -->
 
-> **Delta asked** (this one cuts against you): the top Patreon tier breaks the rule on purpose. How does "only complete arcs" square with selling work in progress?
+> **Delta asked** (this one cuts against you): the plan had a top Patreon tier that broke the rule on purpose, and you dropped it. Now the paid tiers only read ahead, and the repo is public for everyone. Why not sell the workshop, and does your ch010 line still hold?
 >
 > **Material** (from `docs/publishing-plan.md` and the companion's `decisions.md`):
-> - The Workshop tier, as planned: "everything as it's written + the repo + the per-work companions."
-> - Your answer on the posting rule (#3, 22 November): "my understanding is in fanfic you need to eventually post it for free or your leaning on the law. the idea was: patreon might cover an uncompleted arc, if so, then it would need a time-catch to ensure that i'm doing evreything by the book."
-> - No time catch has been set yet. "Real time or arcs early" is still open (#15).
+> - The Workshop tier, as planned (16 November): "everything as it's written + the repo + the per-work companions."
+> - Your call (28 November): "i tihnk just the public stuff then. it keeps it easier to track. it's for veracity." And: "too much at the patreon teir is asking for trouble imo. keep a launch simple is almost always better."
+> - The tiers now: $5 is 6 posts ahead, $10 is 15 posts (one full arc) ahead. All of it is finished work.
+> - Your answer on the posting rule (#3, 22 November): "my understanding is in fanfic you need to eventually post it for free or your leaning on the law."
+> - Your words in ch010, still in the text: "Want to watch it closer to real time, while it's still being written? That's the Patreon." Under the new tiers, patrons read finished arcs early, not work in progress.
 
 <!-- answer -->
 
