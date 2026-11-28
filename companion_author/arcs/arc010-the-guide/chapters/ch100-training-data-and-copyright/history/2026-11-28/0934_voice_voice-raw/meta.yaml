@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: 'Raw Whisper transcript, ch100 part one'
+when: 2026-11-28 09:34 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 512668be
+parent: 2026-11-28/0556_claude_scaffold
+lint_tics: 1
+words: 5694
+watchlist_hits: 0

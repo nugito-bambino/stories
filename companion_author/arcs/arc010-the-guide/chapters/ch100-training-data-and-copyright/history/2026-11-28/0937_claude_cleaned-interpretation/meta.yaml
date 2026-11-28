@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation
+why: 'Part one answers slotted; 10 Delta notes; hole story parked'
+when: 2026-11-28 09:37 UTC
+files: [edits.md, notes.md]
+pipeline_version: n/a
+skills_git: 512668be
+parent: 2026-11-28/0934_claude_pre-cleanup
+lint_tics: 0
+words: 6154
+watchlist_hits: 0
