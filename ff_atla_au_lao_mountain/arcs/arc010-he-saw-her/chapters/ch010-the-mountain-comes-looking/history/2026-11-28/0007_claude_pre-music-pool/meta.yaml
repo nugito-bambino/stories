@@ -1,0 +1,11 @@
+who: claude
+what: pre-music-pool
+why: ''
+when: 2026-11-28 00:07 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: c5d66e42
+parent: 2026-11-26/0513_claude_sync-music-pool
+lint_tics: 3
+words: 4787
+watchlist_hits: 3

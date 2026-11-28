@@ -31,7 +31,7 @@ Status: proposed · verified: no
 In text: yes
 Recording: *Journey* (Original Soundtrack), 2012, 4:16
 Why: *Journey*'s sand-surfing cue. Plucked notes and a skipping pulse are moving from the first second, and the rolling rhythm is the ground carrying Lao like a wave under a canoe, with a bowed melody for the flight on top. It's about the length of the stretch (about 1,000 words to the end), so it plays out over the landing and Sokka feeling safe. Replaces "The Path of Wind," Joe Hisaishi, which is gentler and slower to arrive.
-Pool: Claude, Codex (Gemini failed: quota) · picked from Codex (2026-11-25 pool pass)
-Alternatives: "A Town with an Ocean View," Joe Hisaishi (Claude and Codex: a buoyant Ghibli waltz lift-off, sweeter); "The Path of Wind," Joe Hisaishi (Claude, the previous pick: gentle wonder that suits the safe close); "Bowsprit," Balmorhea (Codex: banjo keeps it close to the earth, with an ache for the last line); "Flying with Mother," John Powell (Claude: flight with a protective parent below)
+Pool: Claude, Codex, Gemini · picked from Codex and Gemini (both listed it) (2026-11-27 pool pass; kept on the rerun)
+Alternatives: "Endless Flight," Gustavo Santaolalla (Gemini: plucked strings in a rolling, earthy pace over land; shorter, 2:52); "Awake," Tycho (Codex and Gemini: clean guitar glide and golden-hour warmth, more modern, less ground-wave); "A Town with an Ocean View," Joe Hisaishi (Claude, Codex and Gemini: a buoyant Ghibli waltz lift-off, sweeter); "Bowsprit," Balmorhea (Codex: banjo keeps it close to the earth, with an ache for the last line)
 Reuse: not placed elsewhere (docs/music-ledger.md)
 Status: proposed · verified: no
