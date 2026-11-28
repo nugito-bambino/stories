@@ -70,10 +70,10 @@
 
 ## Patreon
 
-> **Delta asked:** What exactly is a patron paying for, and once the mirror is free, what's left for the top tier?
+> **Delta asked:** What exactly is a patron paying for, now that the mirror is free for everyone and there's no top tier?
 >
 > **Material** (from `docs/publishing-plan.md` and `decisions.md`):
-> - Tiers, decided 16 November (option C): $5 gets +6 posts, "about 2 weeks ahead, rolling." $10 gets "rest of the current arc + the next arc." Workshop gets "everything as it's written + the repo + the per-work companions."
+> - Tiers, revised 28 November: $5 is 6 posts ahead, $10 is 15 posts ahead, "one full arc ahead: you always have the ending of whatever arc is public." The planned Workshop tier (the repo, everything as it's written) was dropped the same day: "usual beats + here's a git for everything public."
 > - The plan: "The model is early access only: everything goes free eventually. That's the safer framing for paid fanfic."
 > - Your answer on #11: "patreons an open question to me on how this should work at what tiers. needs discusson and consideration... e.g. patreon has the question of 'real time' or 'actually arcs but earlier --> a rate model from teh same idea sped up to ppl that want to read ahead)"
 > - Your words, ch010: "Want to watch it closer to real time, while it's still being written? That's the Patreon [link TBD]. And if you're going to be a hater about it, pay me to hate *properly*, my guy."
