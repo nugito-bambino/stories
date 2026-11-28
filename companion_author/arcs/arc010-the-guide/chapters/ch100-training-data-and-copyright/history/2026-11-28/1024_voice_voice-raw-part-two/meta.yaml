@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw-part-two
+why: 'Raw Whisper transcript, ch100 part two'
+when: 2026-11-28 10:24 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: 512668be
+parent: 2026-11-28/0951_claude_essay-own-section
+lint_tics: 0
+words: 2462
+watchlist_hits: 0

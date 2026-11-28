@@ -1,0 +1,11 @@
+who: claude
+what: cleaned-interpretation-part-two
+why: 'Part two answers (Q6-Q8 and close) slotted; 14 Delta notes'
+when: 2026-11-28 10:25 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 512668be
+parent: 2026-11-28/1024_nugito_markup-in-progress
+lint_tics: 0
+words: 8324
+watchlist_hits: 0

@@ -8,3 +8,8 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 09:34 · voice · voice-raw · 5694w · Raw Whisper transcript, ch100 part one · `2026-11-28/0934_voice_voice-raw`
 - 2026-11-28 09:34 · claude · pre-cleanup · 1469w · Scaffold before part one's answers · `2026-11-28/0934_claude_pre-cleanup`
 - 2026-11-28 09:37 · claude · cleaned-interpretation · 6154w · Part one answers slotted; 10 Delta notes; hole story parked · `2026-11-28/0937_claude_cleaned-interpretation`
+- 2026-11-28 09:51 · nugito · markup-in-progress · 6183w · Nugito's markup so far, before moving the essay · `2026-11-28/0951_nugito_markup-in-progress`
+- 2026-11-28 09:51 · claude · essay-own-section · 6214w · All-at-once answer moved out of the fanfic question into its own section (Nugito's clarification) · `2026-11-28/0951_claude_essay-own-section`
+- 2026-11-28 10:24 · voice · voice-raw-part-two · 2462w · Raw Whisper transcript, ch100 part two · `2026-11-28/1024_voice_voice-raw-part-two`
+- 2026-11-28 10:24 · nugito · markup-in-progress · 6273w · Nugito's essay markup, before part two goes in · `2026-11-28/1024_nugito_markup-in-progress`
+- 2026-11-28 10:25 · claude · cleaned-interpretation-part-two · 8324w · Part two answers (Q6-Q8 and close) slotted; 14 Delta notes · `2026-11-28/1025_claude_cleaned-interpretation-part-two`
