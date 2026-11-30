@@ -17,3 +17,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 10:39 · claude · martin-polish · 8578w · Martin section: looked-up Delta note; Nugito's nn note polished into a written addition · `2026-11-28/1039_claude_martin-polish`
 - 2026-11-28 10:44 · nugito · martin-bit · 8654w · Nugito's rewrite of his Martin bit (bicycles, OSHA) · `2026-11-28/1044_nugito_martin-bit`
 - 2026-11-28 10:44 · claude · martin-bit-polish · 8657w · Light polish of Nugito's Martin rewrite (punctuation, one reorder) · `2026-11-28/1044_claude_martin-bit-polish`
+- 2026-11-30 00:03 · nugito · markup-ditch-note · 8667w · Nugito's last markup (ditch note, wording) before the polish · `2026-11-30/0003_nugito_markup-ditch-note`
+- 2026-11-30 00:04 · claude · companion-polish · 8888w · Final polish: typos, ditch thread, edit log · `2026-11-30/0004_claude_companion-polish`

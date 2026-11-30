@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'Final polish: typos, ditch thread, edit log'
+when: 2026-11-30 00:04 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 3b5cf6a4
+parent: 2026-11-30/0003_nugito_markup-ditch-note
+lint_tics: 0
+words: 8888
+watchlist_hits: 0
