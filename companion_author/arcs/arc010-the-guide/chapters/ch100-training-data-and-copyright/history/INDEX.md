@@ -20,3 +20,6 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-30 00:03 · nugito · markup-ditch-note · 8667w · Nugito's last markup (ditch note, wording) before the polish · `2026-11-30/0003_nugito_markup-ditch-note`
 - 2026-11-30 00:04 · claude · companion-polish · 8888w · Final polish: typos, ditch thread, edit log · `2026-11-30/0004_claude_companion-polish`
 - 2026-11-30 00:06 · claude · sync · 8888w · Synced after Nugito's read and the companion polish · `2026-11-30/0006_claude_sync`
+- 2026-11-30 01:02 · nugito · markup · 8970w · Nugito's markup, before the companion polish and sync (2026-11-29) · `2026-11-30/0102_nugito_markup`
+- 2026-11-30 01:16 · claude · companion-polish · 9032w · Companion polish of Nugito's markup (2026-11-29) · `2026-11-30/0116_claude_companion-polish`
+- 2026-11-30 01:16 · claude · sync · 9032w · Synced after Nugito's markup and the companion polish · `2026-11-30/0116_claude_sync`

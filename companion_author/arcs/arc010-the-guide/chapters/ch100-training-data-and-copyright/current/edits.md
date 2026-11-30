@@ -24,7 +24,7 @@ Okay, hold on, I'm looking. *Don't Shoot the Dog.* That's an incredible book, by
 
 Oh, *The Uses of Argument*. Oh, love you, Toulmin. You're my hero. *In the Buddha's Words*, great. I have a Bible here too, in case anyone's wondering. Ecclesiastes is my favorite book in the Bible, if you're a reader and interested. A top-ten favorite of all time, too. *The Joy of Living*, really fantastic. Wow, some of these are good. I forgot how good some of my books are. *Body Language*, big fan. Terry Pratchett stuff. Oh my gosh. Okay, I've gotten completely distracted.
 
-Oh, wait, I needed this too: my thermometer, for my legendary empanada prep. That's the trick, by the way. I'm no longer doing burritos. I'm doing empanadas, so I can stuff more things in there. It's brilliant. Don't tell me it's not. It needs batteries, but I found it. That's awesome.
+Oh, wait, I needed this too: my thermometer, for my legendary empanada prep. That's the trick, by the way. I'm no longer doing burritos. I'm doing empanadas, so I can stuff more things in there. It's brilliant. Don't tell me it's not. The thermometer needs batteries, but I found it. That's awesome.
 
 And the *Tao Te Ching*. The *Dao*. There it is.
 
@@ -70,7 +70,9 @@ But let's say I build a house. I have the floor plan, I have the blueprints, I h
 
 Or maybe they didn't steal it. Maybe they were renting it, and it's debated right now. And while they were at it, maybe they took some jobs from people who could have done the work with pickaxes. How do I feel about that?
 
-My answer is, look, I just have a house. How the construction company does it is the construction company's responsibility. I'm paying for a specific use that's supposed to be within the legal boundaries. When it's not, that's a job for the company and for the courts. If I can no longer use that company, I'll take my business elsewhere. But I have the blueprints, I have the floor plan, and it gets built. What the construction company does isn't my job, unless it affects the structure of the house.
+My answer is: look, I just have a house. 
+
+How the construction company does it is the construction company's responsibility. I'm paying for a specific use that's supposed to be within the legal boundaries. When it's not, that's a job for the company and for the courts. If I can no longer use that company, I'll take my business elsewhere. But I have the blueprints, I have the floor plan, and it gets built. What the construction company does isn't my job, unless it affects the structure of the house.
 
 I don't love it. I think there are two sides to this argument. But I firmly don't believe it's the end user's responsibility. I believe it's the courts' and the government's responsibility. If they don't like it, they can put bans and restrictions on the use, or price them out, or do something else. Yeah, that's how I feel about it.
 
@@ -82,7 +84,7 @@ I don't love it. I think there are two sides to this argument. But I firmly don'
 > - Alsup, two days earlier, rejected the dilution idea in the Anthropic case.
 > - The US Copyright Office, Part 3 of its AI report (pre-publication, 9 May 2025): training on a large and diverse dataset "will often be transformative," but market harm weighs heavily, especially when the outputs compete with the works the model trained on. It proposed no new exception; each use is judged case by case.
 
-So the material: Chhabria ruled for Meta, but only in that specific case. This was an actual ruling, so it's a bit different, but he clearly stated it doesn't stand for anything general. Just this one case. That happens a lot in law. They don't want to make overarching changes with a ruling.
+So the material: Chhabria ruled for Meta, but only in that specific case. This was an actual ruling, so it's a bit different from the settlement, but he clearly stated it doesn't stand for anything general. Just this one case. That happens a lot in law. They don't want to make overarching changes with a ruling.
 
 "His opening for the authors was 'market dilution.'" Oh, I don't know how I feel about that. Let me get to that in a second. I'll say I don't like machine-written books winning that competition. And I don't like lying. Those are going to be two big things that come up. I already gave you a little preamble, but I think it goes deeper than that. In this case, though, machine-written books competing with human ones isn't a big deal to me. Or at least, it's an *economically* big deal. Not a legal one.
 
@@ -94,7 +96,9 @@ The Copyright Office: "market harm weighs heavily, especially when the outputs c
 
 Okay, so Delta's question was, does training on books hurt the people who wrote them, and which judge do I agree with? Those are actually two very different questions.
 
-Does training on books hurt the people who wrote them? Kind of. We've talked about how models take the path of least resistance. Models aren't really good enough to pass with educated readers, at least not with a critical reading population. If the vast majority of readers were poor at it, this would be a bigger problem. But they're not, because my dear readers are absolutely incredible. You're going to catch this immediately. Love you, dear readers. More importantly, it doesn't really hurt them in the moment. It's a secondary thing.
+Does training on books hurt the people who wrote them? Kind of. 
+
+We've talked about how models take the path of least resistance. Models aren't really good enough to pass with educated readers, at least not with a critical reading population. If the vast majority of readers were poor at it, this would be a bigger problem. But they're not, because my dear readers are absolutely incredible. You're going to catch this immediately. Love you, dear readers. More importantly, it doesn't really hurt them in the moment. It's a secondary thing.
 
 And the judge I agree with is the one who isn't focused on market dilution. I think that's a pretty weak argument legally. I think it's a better argument for Congress. It's an argument for a new law, not an argument for a judge to rule on under existing law. Those are very different things.
 
@@ -138,7 +142,7 @@ And does it matter that fanfic isn't sold? That's correct, it isn't. For clarity
 
 "What can count: your own text that stays perceptible." Oh, I definitely have that. "Your creative changes to the output." I definitely have that. "And creative selection and arrangement." I definitely have that. "Using AI to assist doesn't bar copyright on the human parts." Okay, cool. Then yeah, I agree with that. The phrasing is shit, since we don't have the terms for it. But I think they're generally right.
 
-"A work with no human author can't be registered." Yeah, that's fine. "The court left open how much human input an AI-assisted work needs." Yeah, of course they did. Who's going to answer that question? How would they even measure it? Is it percent of words? Percent of effort? This is the law's hardest part.
+"A work with no human author can't be registered." Yeah, that's fine. "The court left open how much human input an AI-assisted work needs." Yeah, of course they did. Who's going to answer that question? How would they even measure it? Is it percent of words? Percent of effort? This is the law's hardest thing to define.
 
 "59% of current words started as a generated first pass, 21% as your dictation. Across 310 markup rounds, about 83,000 words typed in by you and about 19,000 deleted." "Your call on credit: works are openly co-authored, you and Delta." All right, we're going.
 
@@ -156,13 +160,13 @@ But now let's get into the tricky thing. Let's start with a human comparison: ta
 
 One of my favorite founding fathers of America. I'm an American boy. I'm just going to be clear: if you're from another country, respect to you. I even have citizenship in a European country. An Irish one, of course. Let's face facts, they give those out super easily. I don't hate other groups or other people. I know America's got weird stuff going on right now. Let's not get into it. I love the land, I love the geography. I'm an American boy.
 
-And what I love most of all is our founding period, our founding fathers. I think our Constitution is one of the bee's-knees greatest documents ever written. It's just *utterly* fantastic. Sure, it's struggled to keep up with an ever-changing society, but it *can*, which is remarkable. Our Bill of Rights, our amendments, really cool stuff. Love it all.
+And what I love most of all is our founding period, and our founding fathers. I think our Constitution is one of the bee's-knees greatest documents ever written. It's just *utterly* fantastic. Sure, it's struggled to keep up with an ever-changing society, but it *can*, which is remarkable. Our Bill of Rights, our amendments, really cool stuff. Love it all.
 
 Now, one of our major founding fathers, who never became president and, to my memory, never even ran for office, was Ben Franklin. He's in my top two favorites, easily. I love him more than George Washington. Washington has some cool bits, but he's a little too much of an everyman. He doesn't feel real to me the way Ben Franklin does.
 
 Ben Franklin wrote an autobiography. He actually wrote two versions: one for the general public and one for his own son. The one for his son is better. I'd recommend reading it. It's good stuff.
 
-Why is Ben Franklin important here? He's well known in American history as a writer. He wrote quite a bit. He ran a newspaper, and he wrote an almanac, *Poor Richard's Almanack*, which is actually based on something else. I almost referenced it once for another project. Not important. An almanac is like a farmer's magazine with useful information, but also fun accounts and a little wisdom. "Early to bed and early to rise makes a man healthy, wealthy and wise." That's Ben Franklin right there.
+Why is Ben Franklin important here? He's well known in American history as a writer. He wrote quite a bit. He ran a newspaper, and he wrote an almanac, *Poor Richard's Almanack*, which is actually based on something else. I almost referenced it once for another project that failed to click for me. Not important. An almanac is like a farmer's magazine with useful information, but also fun accounts and a little wisdom. "Early to bed and early to rise makes a man healthy, wealthy and wise." That's Ben Franklin right there.
 
 And Ben Franklin tells us exactly how he learned to write. Did you know that? He did a bunch of other stuff in his youth and picked up writing later. How did he do it? He found his favorite authors, and he basically made little note cards, the equivalent for that era. On them he wrote increasing levels of detail: what the point of each sentence was, the broader structure. He basically made the outline from the finished product.
 
@@ -176,11 +180,11 @@ Wait. Doesn't that sound familiar? Yeah, yeah it does. Ben Franklin trained hims
 
 #### The chain
 
-Ben Franklin taught himself to write from other people's work, and you could call it the same level of private knowledge, because he wasn't using really old stuff. To be fair, some of the laws of the time were different. But even *Poor Richard's Almanack* was named after the author of a whole other almanac over in England, who was himself named after another author. It's this whole chain. People use each other's work to learn something. No story in history can't trace itself back to some core tropes we all use for storytelling.
+Ben Franklin taught himself to write from other people's work, and you could call it the same level of private knowledge, because he wasn't using really old stuff. To be fair, some of the laws of the time were different. But even *Poor Richard's Almanack* was named after the author of a whole other almanac over in England, who himself named it after another author. It's this whole chain. People use each other's work to learn something. No story in history can't trace itself back to some core tropes we all use for storytelling.
 
-Now, is that the exact same thing as what's going on today with LLMs? No. Why? Because when it passed through Ben, it always took on his traits. He was writing a new topic, a new thing, so it wasn't lifting and shifting, copying and pasting all of those phrases. Some of the more famous lawsuits I remember from further back were about newspaper and journalistic writing, where the material was more current and the models were directly quoting stuff. That's clearly from the source, because a human writer couldn't do that either. Well, not legally.
+Now, is that the exact same thing as what's going on today with LLMs? No. Why? Because when it passed through Ben, it always took on his traits. He was writing a new topic, a new thing, so it wasn't lifting and shifting, copying and pasting all of those phrases. Some of the more famous LLM lawsuits I remember, from further back, were about newspaper and journalistic writing, where the material was more current and the models were directly quoting stuff. That's clearly from the source, because a human writer couldn't do that either. Well, not legally.
 
-But for more general work, especially stuff you can purchase online that's been legally gathered? Not pirated works. That's illegal for a whole other reason. Which then creates a cascade of liabilities, in my opinion. So, if they acquired the data through illegal means, it's a problem. But if it's a *legally acquired dataset*, I don't actually believe there's a current legal problem with it.
+But for more general work, especially stuff you can purchase online that's been legally gathered? Not pirated works, mind. That's illegal for a whole other reason. Which then creates a cascade of liabilities, in my opinion. So, if they acquired the data through illegal means, it's a problem. *But*, if it's a *legally acquired dataset*, I don't actually believe there's a current legal problem with it.
 
 #### The spinners
 
@@ -190,17 +194,17 @@ So let's back up and look at another example of exactly where this has famously 
 
 What's the famous example? Weaving. This is really interesting. For anybody coming over from my Game of Thrones work, you know that I'm a huge, *huge* fan of ancient tech. (I emphasized that second "huge," basically underlined it. But underlining is kind of annoying in markdown, so we're probably not going to add it like that. Maybe italics, whatever.)
 
-A really famous example of ancient tech is the loom, and the textile factories. Textile factories are super interesting. The ability to turn loose fibers into thread, and thread into something you can weave with, and that into bolts of cloth. Each component is simple, but they're horribly complicated when you put them together. Actually put them together and you get massive amounts of cheap, high-quality textile goods. Which, again, is slightly different from LLMs, where some of the quality suffers. But some of the quality suffered there too. There were inconsistencies and problems.
+A really famous example of ancient tech is the loom, and the textile factories. Textile factories are super interesting. The ability to turn loose fibers into thread, and thread into something you can weave with, and that into bolts of cloth. Each component is simple, but they're horribly complicated when you try to put them together. Actually put them together and you get massive amounts of cheap, high-quality textile goods. Which, again, is slightly different from LLMs, where some of the quality suffers. But some of the quality suffered there too. There were inconsistencies and problems.
 
-Why am I bringing this up? You can already see the scale argument. But I don't think you fully appreciate what happened to that market: the market of the original spinners and weavers. Basically, the women and girls of the community. Their work was a key part of the household income. A small but consistent and very important part of it, especially in the hard times: the drop spindle, making the thread, then selling all of it. And the second the machines came, they wiped them out.
+Why am I bringing this up? You can already see the scale argument. But I don't think you fully appreciate what happened to *that market*: the market of the original spinners and weavers. Basically, the women and girls of the community. Their work was a key part of the household income. A small but consistent and very important part of it, especially in the hard times: the drop spindle, making the thread, then selling all of it. And the second the machines came, they wiped them out.
 
-They did change, though. This is a classic capitalist example of how the market taketh and the market giveth. For the textile girls, it took away the at-home work. A lot of the elderly couldn't really compete again. Maybe some did boutique stuff. I'm not sure how many did that. It would have been a very smart move for people who couldn't easily move to a new place. But a lot of the girls actually found better work inside the factories. And it *was* better work.
+They did change with the times, though. This is a classic capitalist example of how the market taketh and the market giveth. For the textile girls, it took away the at-home work. A lot of the elderly couldn't really compete again. Maybe some did boutique stuff. I'm not sure how many did that. It would have been a very smart move for people who couldn't easily move to a new place. But a lot of the girls actually found better work inside the factories. And it *was* better work.
 
 #### OSHA, and a hole
 
 I know we have horror stories about factories. And there were horror stories. They didn't have OSHA. I love you, OSHA. Nobody can claim I don't love OSHA, because I'm a big believer in safety, even when it's annoying. I also haven't worked on too many construction sites where OSHA actually came to check. I've heard horror stories.
 
-One time, almost a decade ago, we were hauling a brass or copper tub down some stairs. It was like 400 pounds. We were on the stairs trying to lift this thing, and it almost fell on top of me. I was like, ah, I *really* do love OSHA.
+One time, almost a decade ago, we were hauling a brass or copper tub *up* some stairs. It was like 400 pounds. We were on the stairs trying to lift this thing, and it almost fell on top of me. I was like, ah, I *really* do love OSHA.
 
 > **Delta:** Nugito went off on a ramble about digging a hole in 92-degree heat with no water while the foreman went for lunch. Not pertinent.
 >
@@ -208,15 +212,15 @@ One time, almost a decade ago, we were hauling a brass or copper tub down some s
 > >
 > > **Delta:** Noted: a ditch. From model memory (not looked up): OSHA's heat advice is "water, rest, shade," about a cup of water every 15 to 20 minutes in the heat. There's no federal heat rule yet; one was proposed in 2024.
 
-Anyway, why was I talking about construction? Oh, the textiles. The point is, this is market movement. It's definitely not illegal to outcompete other people with machines. To the best of my understanding, the law doesn't cover you inventing a robot to build a thing so you don't need to hire factory workers. That's basically the core of the market-dilution argument here. The only exception is where the data comes from in the first place.
+Anyway, why was I talking about construction? Oh, the textiles. The point is, this is market movement. It's definitely not illegal to outcompete other people with machines. To the best of my understanding, the law doesn't cover you inventing a robot to build a thing so you don't need to hire factory workers. That's basically the core of the market-dilution argument here. The only exception is where the data comes from in the first place. Like how you can't just steal the metal to build your robot.
 
-You might think that's unfair and harsh. I don't fully disagree. But my answer is that this isn't a judge-level issue. It's a law-level issue. There are real reasons to change it.
+You might think that's unfair and harsh. I don't fully disagree. But my answer is that this isn't a judge-level issue. It's a law-level issue. There are real reasons to change it, sure, but that's not the judge's decision to make.
 
-For the girls moving into textiles, a better path would have been a transition period: sensible tariffs, maybe, but targeted at the new money those machines made, sent toward the people they replaced. That's kind of hard to do in this case, so it makes less sense. Or hiring them preferentially. There are ways to do it in a time-bounded way. This is the government handling externalities from the invisible hand of the market.
+For the girls moving into textiles, a better path would have been a transition period: sensible tariffs, maybe, but targeted at the new money those machines made, sent toward the people they replaced. That's kind of hard to do in this case, so it makes less sense. Or hiring them preferentially. There are ways to do it in a time-bounded way. This is a job for the government: handling externalities from the invisible hand of the market.
 
 > **Delta:** From model memory (not looked up), one correction to the history: hand-spinning was mostly women's work at home, and the spinning jenny and water frame (1760s) did wipe it out. But hand-loom *weaving* was mostly men's work, and it collapsed a few decades later with the power loom; that's where the Luddites (1811–16) came from. The mill girls finding better pay is the Lowell story in New England, and it held, for a while.
 
-There's real precedent for this kind of thing, for these kinds of movements. But it doesn't live at the judicial level. It's a congressional question: okay, wait, what's the law for how this stuff should work?
+There's real precedent for this kind of thing, for these kinds of movements. But it doesn't live at the judicial level. It's a congressional question: okay, wait, you might ask. What's the law for how this stuff should work, Nugito?
 
 #### What I'd actually change
 
@@ -230,7 +234,7 @@ So that's my general opinion. There are real questions and real considerations. 
 
 The real questions should move to Congress, where we ask: how do we properly manage where that data comes from? Redefine exactly what is and isn't illegal. And make sure everyone is paid fairly for the extra scale of work. It's making a company way more money than it might ever have seen, even if each person is a small fraction of it.
 
-That's my personal opinion on the matter. And yes, I'm also a person who's doing this myself. But I'm also somebody who will almost certainly be copied and folded into a future LLM, no matter how small.
+That's my personal opinion on the matter. And yes, I'm also a person who's doing this myself. But I'm also somebody who will almost certainly be copied and folded into a future LLM, no matter how small. No matter how you cut it, I'm a bit biased on both sides.
 
 #### For the writers
 
@@ -276,7 +280,7 @@ I *do* think that if you're charging for the fanfiction directly, that's more de
 
 But that's the critical distinction. I can't see any harm to the authors. There might be some. But I think the worst case is that an author becomes more well known, and still isn't paid for the fanwork.
 
-There are a couple of fandoms I don't dive deeply into. Tanya's one. I haven't read much of the original works, but my chances of reading them are much higher because of all the *Tanya the Evil* fanfiction I've read. So I don't think the harm is there.
+There are a couple of fandoms I don't dive deeply into the source material. Tanya's one. I haven't read much of the original works, but my chances of reading them are much higher because of all the *Tanya the Evil* fanfiction I've read. So I don't think the harm is there.
 
 I think the OTW has fair use exactly right. There are carve-outs for fair use for this kind of thing, and this seems like a pretty good use case, in my opinion. There could be some bias, because I'm writing in it. But I'm all for good content wherever we can find it.
 
@@ -323,9 +327,9 @@ Once they have it, the output is like a factory. It's the textiles again. It's r
 
 #### The lock
 
-The flip side, though: I also think that writer has a real case. They should be able to lock out the AI. It's the same thing I said before. There should be a tag, so we can lock a page. There's a moral question and a legal one, and I think they're both on sliding scales. I think there should be a legal option to lock in that work.
+The flip side, though: I also think that the writer has a real case. They should be able to lock out the AI. It's the same thing I said before. There should be a tag, so we can lock a page. There's a moral question and a legal one, and I think they're both on sliding scales. I think there should be a legal option to lock in that work.
 
-But I have to say this. If you're taking such deep inspiration from other works (which is great; I love it, I love reading it), then morally there's a real case to be made. Why can't somebody else do the same, via the machine? Your core argument would have to be that the machine is different, for you. Which is a fair personal opinion to take. It's just not one I hold myself. How consistently we apply the laws, and whether we craft laws specifically for this, are different things.
+But I have to say this. If you're taking such deep inspiration from other works (which is great; I love it, I love reading it), then morally there's a real case to be made for the model. Why can't somebody else do the same, via the machine? Your core argument would have to be that the machine is different, for you. Which is a fair personal opinion to take. It's just not one I hold myself. How consistently we apply the laws, and whether we craft laws specifically for this, are different things.
 
 I don't have moral outrage in either direction: at the original scraping of AO3, or at somebody who locks a page. I think both of those are basically fair game. The biggest misstep was AO3 itself, not giving people the option to lock the page sooner, if it didn't. And if it did, well, you're playing a game. Sometimes you lose, sometimes you win. You just go along and live your life.
 
@@ -354,7 +358,7 @@ So those are my last two. Maybe this part isn't long enough to be a whole separa
 
 But these are just my honest opinions. I think this is a complex topic. I think our laws aren't designed around it. I think the judges need to stay out of making policy, and stay within the bounds of the law. I think Congress needs to take it seriously. I think the providers need to give more options. And I think anyone who writes anything has a right to stop the scraping at a given time, but not necessarily an ongoing right, if they ever put it public in the first place. Those are all different topics to me.
 
-And I think fanfiction writers have more in common with model designers than they might think. They're people who looked at a work and loved it enough that they wanted to make more of it.
+And I think fanfiction writers have more in common with model designers than they might think. They're people who looked at a work and loved it enough that they wanted to make more of it. Modelers did the same with the entire concept of language.
 
 Think about the people behind large language models, not the companies. I understand why we hate the companies. But don't think about them. Think about the engineers, the people who just want to build the coolest, best model. They're a different group of folks inside those companies, and I think they have a lot in common with fanfiction writers. So try to think of them with kindness. And fight the companies as you see fit. I think that's a perfectly acceptable answer too.
 
@@ -372,10 +376,10 @@ Yeah. Thank you, dear readers. I hope this helped, and I hope you enjoyed it. Se
 **Cleanup:** trimmed spoken "and"s and repeats; fixed about 25 mishearings (names and titles); set the lines he read from the scaffold as quotes; cut one time-of-day mention, as he asked. One ramble was parked in `notes.md`.
 
 **After his read:**
-- His markup went in over 5 passes.
+- His markup went in over 6 passes. The last (2026-11-29) adds clarity where the spoken version didn't make clear which part of a topic he meant ("different from the settlement," "*that market*," "you can't just steal the metal to build your robot," "not the judge's decision to make," "a bit biased on both sides," "Modelers did the same with the entire concept of language"), and fixes the tub: it went *up* the stairs.
 - One instruction note on Martin became a written addition, marked as written later, after a looked-up Delta note.
 - One Nugito note (the ditch) was threaded with a Delta reply.
-- Final polish: spelling and punctuation only.
+- Final polishes: spelling and punctuation only.
 
 **Delta notes:** 15 (11 checks, 1 fun fact, 3 markers). Nugito notes: 1.
 
