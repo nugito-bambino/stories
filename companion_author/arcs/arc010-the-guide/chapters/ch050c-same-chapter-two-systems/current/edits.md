@@ -10,7 +10,7 @@ So here's what we're going to do. I'm going to put my laptop somewhere on my kit
 
 This *can* be genius. And one day, if we're all lucky and this is wildly successful, you'll read Nugito Bambino's *How to Get Ripped, Arc 10: Meal Planning*. It's going to be legendary.
 
-But let's get into it. We're on chapter 5c in my notes, "Same Chapter, Two Systems." A quick disclaimer, in case I didn't add it already. I was recording this about half a week ago. Then the holiday started and things came up. So let me get into it before I start folding laundry.
+But let's get into it. We're on chapter 5c in my notes, "Same Chapter, Two Systems." A quick disclaimer, in case I didn't add it already. I was recording this about half a week ago. Then the holiday started and things came up. So let me get into it before I start folding laundry and cleaning the countertops.
 
 Delta wrote these questions. They pulled the material, and they're prompting me, so I can actually stay on track for a chapter.
 
@@ -36,7 +36,7 @@ Here's the part of the answer where it's very important you get it right. What m
 
 But because of that, I wanted to be even more sure I was getting her right. I'm using AI, so it needs to be close to flawless.
 
-AI's general path on almost any task (I think we even went over it in the companion guide last week) is that it picks the average option. In writing, in decision-making, it picks some sort of estimated average of what a bunch of people might consider. What makes that challenging is that Tanya's *super* distinctive. You really have to handle her with care, in fiction in general and in my fic in particular, because I'm taking her in a direction that's not against canon, in my opinion.
+AI's general path on almost any task (I think we even went over it in the companion guide last week) is that it picks the average option. In writing, in decision-making, it picks some sort of estimated average of what a bunch of people might consider. What makes that challenging is that Tanya's *super* distinctive. You really have to handle her with care, in fiction in general and in my fic in particular, because I'm taking her in a direction that's not against canon, in my opinion, but is outside the normal range of her character.
 
 Canon's pretty broad there. *Youjo Senki*, or *Saga of Tanya the Evil*, has basically three canon materials, and they each write the character ever so slightly differently. There's the anime, which some people might know. It has some sick fight scenes. There's a manga, which people like a lot. And there's the light novel, which takes another direction again. It's almost three similar characters, all tilted slightly differently. Which is another reason she works well in fanfiction: there are already three canonical Tanya fanfictions, in one way of looking at it.
 
@@ -46,7 +46,7 @@ Anyway, that's not the actual question. That's preparatory work. We'll see what 
 
 #### On the numbers
 
-So, "The Compass." This is going to be one of my first posts. I just decided that today, because I have the nice backlog for it, and it came to fruition under our current system. Here's the setup. After Naboo, eight-year-old Tanya writes an after-action review of her own conduct, sleeps through a Force session on her father's knee, and follows his compass to Iego. There, Max proposes to a healer on the spot. That's always been my favorite pairing. I love Max, and I love Fay.
+So, "The Compass." This story is going to be one of my first posts. I just decided that today, because I have the nice backlog for it, and it came to fruition under our current system. Here's the setup: "After Naboo, eight-year-old Tanya writes an after-action review of her own conduct, sleeps through a Force session on her father's knee, and follows his compass to Iego, where Max proposes to a healer on the spot." That's always been my favorite pairing. I love Max (an OC), and I love Fay (a criminally underutilized canon character).
 
 On the numbers: calling them run one and run two is a bit of a misnomer. "Run one" is run one *plus* my additions, and the snapshot runs get integrated with Delta's. So those numbers can be thrown off. The rebuild on November 19th had six fresh passes, and I think we used the old version as a feeder, which is why it gets counted differently. And it came in one word shy of 7,500, for a target of 6,900 to 7,400. Sure.
 
@@ -63,15 +63,15 @@ The counts on this page are a little weird in general, honestly. The current sys
 >
 > The lint, the repo's AI-tic checker: run 1 had 1 tic at every pass. The rebuild had 0 from the second pass on, and long sentences went from 9 to 1.
 
-Okay, the material. The planning audit runs before any rewriting, and every beat has to earn its place. Yeah, that's a big part of it. It keeps Delta close to the skeleton of the thing, so you're not just improvising. You determine what you want to write beforehand. What's that thing we had in English class forever? A template, maybe. It's your outline: what you plan to write before you write it.
+Okay, the material. "A planning audit runs before any rewriting. Every beat has to earn its place." Yeah, that's a big part of it. It keeps Delta close to the skeleton of the thing, so you're not just improvising. You determine what you want to write beforehand. What's that thing we had to do in English class forever ago? A template, maybe. Oh! It's your outline: what you plan to write before you write it.
 
-Every character has a want, so bystanders do something instead of just reacting. That's *huge*.
+"Every character has a 'want,' so bystanders do something instead of just reacting." That's *huge*.
 
-Your own lines get carried into the plan as KEEP by default. That can sometimes lead to problems, but it's important for a couple of reasons.
+"Your own lines get carried into the plan as KEEP by default." That can sometimes lead to problems, but it's important for a couple of reasons.
 
-Running jokes get a call. Length is checked against the target.
+"Running jokes get a call." "Length is checked against a target."
 
-And the lint, the repo's AI-tic checker. Keep in mind, those tics are what turns up *after* I've already told it not to do something. So it's catching the ones that got through anyway, which is pretty funny.
+And "the lint, the repo's AI-tic checker." Keep in mind, those tics are what turns up *after* I've already told it not to do something. So it's catching the ones that got through anyway, which is pretty funny.
 
 So Delta wants to know which of those is the most important. That's *very* hard, because a lot of them are doing very different things. What's most important on a car? It's really important that your tires grip a dry road. But if your engine isn't running, the car isn't going anywhere either.
 
@@ -155,7 +155,7 @@ It's like a construction trick: you need an anchor point. The stud holds up ever
 
 Iego. Is it "Ee-ay-go"? I don't know how to pronounce it. It's a real Star Wars place, with a hundred moons and some weird Force stuff.
 
-The rebuild: "I'm not going to," Father said, before she could speak. Yeah, that's better. I like that a lot. And including the sphere, that's better too.
+The rebuild: "'I'm not going to,' Father said, before she could speak." Yeah, that's better. I like that a lot. And including the sphere, that's better too.
 
 Wait. Now my markup on the 22nd says "It's being quite rude"? The only change there should be "It's being rude." Delta, confirm that for me, and if it's not that, put it back. Now I'm getting a little nervous.
 
@@ -175,11 +175,11 @@ We've already introduced the compass, and not letting it get reused defeats the 
 >
 > **Material:** the plan's own words: "Iego/angels explanation to three sentences"; "Status update… moved to open ch13." Which pass dropped the Padmé line wasn't traced.
 
-Anakin's angel story shrank to one sentence? Yeah, because it just wasn't needed. And Padmé finding it very funny? I don't really care about their subplot. They're not major characters in this arc.
+"Anakin's angel story went from 60-plus words to one sentence." Yeah, because it just wasn't needed. "And with it Padmé finding it 'very funny.'" I don't really care about their subplot. They're not major characters in this arc.
 
-"Faded behind them like a voice in another room" is gone? Yeah. It's kind of a vague simile. It wasn't *bad*, it just wasn't helping. Be tighter when you can.
+"'Faded behind them like a voice in another room' is gone." Yeah. It's kind of a vague simile. It wasn't *bad*, it just wasn't helping. Be tighter when you can.
 
-The 300 words of news moved to the next chapter? We already caught that in the earlier decisions. So, no, not really. When in doubt, lean tighter. It's harder to muck up. If tighter reads well, it's probably better than something long that doesn't carry more beat density. The Anakin and Padmé stuff isn't really important to Tanya and Max. Tanya already spent time thinking through Padmé's perspective, so bringing her up again through Anakin doesn't help.
+"About 300 words of news from home moved to the next chapter." We already caught that in the earlier decisions. So, no, not really. When in doubt, lean tighter. It's harder to muck up. If tighter reads well, it's probably better than something long that doesn't carry more beat density. The Anakin and Padmé stuff isn't really important to Tanya and Max. Tanya already spent time thinking through Padmé's perspective, so bringing her up again through Anakin doesn't help.
 
 I think that covers most of it.
 
@@ -222,4 +222,4 @@ The chapter's history backs up most of what Nugito said, and complicates one par
 **Not traced.** Which pass dropped Padmé finding the angel story funny. It's in the rebuild's first pass and gone by the end of the run.
 
 ## Delta's edit log
-Scaffold: Delta, 7 questions, built 2026-11-22 from the chapter's history (kit in `notes.md`, quotes checked against the snapshots). Answers: Nugito, from dictation (2026-11-28, "Companion 5c.m4a", 26 minutes): slotted under the questions, trimmed spoken "and"s and repeats, fixed 15 mishearings (names, "Force," "canon," "Naboo," "Iego," "Chekhov's gun"), moved 2 asides to Delta out, cut one time-of-day mention. The opener disclosure is his own spoken version. Delta notes: 8 (1 fun fact). One question skipped. Raw transcript: `history/2026-11-28/0201_voice_voice-raw/transcript.md`.
+Scaffold: Delta, 7 questions, built 2026-11-22 from the chapter's history (kit in `notes.md`, quotes checked against the snapshots). Answers: Nugito, from dictation (2026-11-28, "Companion 5c.m4a", 26 minutes): slotted under the questions, trimmed spoken "and"s and repeats, fixed 15 mishearings (names, "Force," "canon," "Naboo," "Iego," "Chekhov's gun"), moved 2 asides to Delta out, cut one time-of-day mention. The opener disclosure is his own spoken version. Delta notes: 8 (1 fun fact). One question skipped. Nugito's passes: 1 (2026-11-28: countertops, Tanya "outside the normal range of her character," Max as an OC and Fay as a criminally underutilized canon character, the English-class outline; polished for spelling only). Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Raw transcript: `history/2026-11-28/0201_voice_voice-raw/transcript.md`.
