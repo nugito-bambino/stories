@@ -1,6 +1,6 @@
 # Notes: ch050b-what-a-mess-looks-like (walkthrough kit: voice-drafted, messy history)
 
-Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcome-dinner`.
+Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/book-1-maekar-lin/scenes/welcome-dinner`.
 
 **How this chapter works:** the excerpts below are quotes from the record. They go into the chapter as labeled boxes (`> **Stage 2: after the scene pass (2026-11-08)**`), not as new writing. Your dictation is everything in between: you talk over each stage, the cleanup slots it under the matching box. Don't read the excerpts aloud in full; say "stage two" and riff. Two excerpts, a stats strip at the top, then a short close.
 
@@ -33,7 +33,7 @@ Source: Dragonwood `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcom
 
 # Walkthrough kit: Dragonwood "welcome dinner"
 
-Unit: `stories/ff_got_palace-legacy_maekar_dragonwood/scenes/welcome-dinner/`
+Unit: `stories/ff_got_palace-legacy_maekar_dragonwood/book-1-maekar-lin/scenes/welcome-dinner/`
 
 **One line:** nugito dictated a royal family dinner on a walk (~110 min of audio). Claude turned it into prose, and then the two of them traded passes over about two weeks. Two comic beats survive from the audio: the king's wine bet and the "ash of Dragonstone" request.
 

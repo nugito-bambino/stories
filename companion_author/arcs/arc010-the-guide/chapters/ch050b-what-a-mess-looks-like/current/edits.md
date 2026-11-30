@@ -72,7 +72,7 @@ First, we just sharpen it. "Maekar is Maekar. He is as the dragon." That would a
 
 Her mother trained her. For as long as she can remember, she's been doing these calculations, and we see it pay off in one of her first action scenes. She chooses to switch into Valyrian. She doesn't say it in Common, and she doesn't ask her translator. She knows *his* language.
 
-Then she goes on, and this is hype. She's glazing a bit. But of course you'd glaze your fiancé, whom you love, who is also the king's son. It's a justified glaze, and everyone loves a justified glaze. Also, the guy's a dragon. That's pretty cool.
+Then she goes on, and this is hype. She's glazing a bit. But of course you'd glaze your fiancé, whom you love, who is also the king's son. It's a justified glaze, and everyone loves a justified glaze. Also, the guy's got a dragon. That's pretty cool.
 
 We use good rhetorical tools here to tighten it. "A cunning and a speed and a fierceness": that's a three-beat, and it's totally fine, because all three actually describe him. "Persistent, relentless, and untiring": another triple, to drive the point home.
 
@@ -82,7 +82,7 @@ That one is setting up something specific that's about to come up. Viserys doesn
 
 "Whether he understood the complexities does not matter. They did not interest him." That's a core feature of Maekar, tied to his being a dragon rider, like his dragon's role.
 
-Then there's Viserys agreeing. "He wanders, he hunts, he eats, and he sleeps." That's a four-parter, on purpose: he's hedging more, but he has a stable foundation in his relationship with his son. It's a small thing. I just like these beat-numbering tools, and I mix them up sometimes, so don't read forever into it.
+Then there's Viserys agreeing. "He wanders, he hunts, he eats, and he sleeps." That's a four-parter, on purpose: he's hedging more, but he has a stable foundation in his relationship with his son. It's a small thing. I just like these beat-numbering tools, and I mix them up sometimes, so don't read forever into it. They're just nice when I actually get it right (I'm a math kid, yanno?).
 
 "He gave the old words a weight and care that told her he had not had many people to speak them with in a long time." That's a really interesting final line, because we're trying to echo what's going on in his family without rehashing every beat. People coming into this story already know there's friction among the Targaryens. Anybody who's watched *House of the Dragon* knows.
 
@@ -100,7 +100,7 @@ I think Delta's question almost shows what the AI will struggle with. Not that t
 
 Here, what we want is a lean and a twist. You can write this thing a couple of different ways, but you can't hedge. Going the middle route is incorrect. You almost need to pick a facet of the shape you want to show off, then make sure you're lighting everything up to highlight it.
 
-What the first voice draft did is give me the outline. What Delta did was give me the meat and potatoes, the material filling it up. After that, it's almost a fascinating task: you're shaping something down so it catches the light a certain way.
+What the first voice draft did is give me the outline. What Delta did was give me the meat and potatoes, the material filling it up. After that, it's almost a faceting task: you're shaping something down so it catches the light a certain way.
 
 ### Passage 2: "A more frustrating, faithful son"
 
@@ -116,7 +116,7 @@ It's the next part I find interesting. "I think that's all he said." That's me t
 
 This is a really common artifact, and it creates problems with voice drafting. To you, the intonation and the pauses all come together, and anybody with you would know you're saying "I think that's all he said" about your previous words. You can't hear it in a transcript, but I'm tilting my inflection down, closing off that thought. Then there's a pause, and "Well, thank you for telling me, Lady Lin." He's closing the conversation with Lin so we can move on.
 
-Then I say "No, scratch that," and that was never going in the draft. That was me asking for a change. I didn't like "Lady Lin." The second I said it, I heard "Daughter Lin" instead. It's a callback to earlier in the chapter, when she says she'll call him father. It's also him reaching out, trying to make a family connection with this new member, especially with all the family struggles we've implied and seen in the earlier parts of the chapter.
+Then I say "No, scratch that," and that was never going in the draft. That was me asking for a change. I didn't like "Lady Lin." The second I said it, I heard "Daughter Lin" instead. It's a callback to earlier in the chapter, when she says she'll call him father upon his request. It's also him reaching out, trying to make a family connection with this new member, especially with all the family struggles we've implied and seen in the earlier parts of the chapter.
 
 > **After: the final**
 >
@@ -207,4 +207,4 @@ Counted from the chapter's history and git on 22 November 2026. The unit is `ff_
 **Why the history is a mess.** This chapter predates the 7 November history scheme. Snapshots back then were taken *before* a step and named for it, so the folder called `before-yiti-politics` actually holds the *result* of the exposition pass. From the first author review on, each folder holds two stages at once: Delta's cleanup of the last round, and his next round of markup. Two rounds of changes have no snapshot at all; one of them is only visible in git, and only by following the file across a folder rename. Delta can reconstruct most of it. It can't reconstruct who wrote the 4 November lines.
 
 ## Delta's edit log
-Cleaned from dictation: the welcome-dinner intro from the first walk (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a"), everything else from the re-record ("companion 5b.m4a"). Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress. It trimmed spoken "and"s and repeats, and fixed Whisper mishearings ("Maker" → Maekar, "valerian" → Valyrian, "Lind" and "Lyn" → Lin, "a navito bambino" → Nugito Bambino). It cut the bedtime hour and the first walk's golden-retriever opener (parked in `notes.md`), relabeled the "before" boxes as raw transcripts after he found them confusing, and left his live "truer → more true" edit as spoken. The "What the logs show" section is Delta's. Scaffold: Delta, 3 questions. Delta notes: 4 (one fun fact, a grouped check that carries a ramble marker, and one ramble marker). Nugito's passes: 0 so far. Raw transcripts: ch050a's `history/2026-11-22/` and this unit's `history/2026-11-23/` voice-raw snapshots.
+Cleaned from dictation: the welcome-dinner intro from the first walk (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a"), everything else from the re-record ("companion 5b.m4a"). Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress. It trimmed spoken "and"s and repeats, and fixed Whisper mishearings ("Maker" → Maekar, "valerian" → Valyrian, "Lind" and "Lyn" → Lin, "a navito bambino" → Nugito Bambino). It cut the bedtime hour and the first walk's golden-retriever opener (parked in `notes.md`), relabeled the "before" boxes as raw transcripts after he found them confusing, and left his live "truer → more true" edit as spoken. The "What the logs show" section is Delta's. Scaffold: Delta, 3 questions. Delta notes: 4 (one fun fact, a grouped check that carries a ramble marker, and one ramble marker). Nugito's passes: 1 (2026-11-29: "fascinating" → "faceting," a math-kid aside, "father upon his request," and the Dragonwood source paths updated for the book folders; polished for punctuation only). Raw transcripts: ch050a's `history/2026-11-22/` and this unit's `history/2026-11-23/` voice-raw snapshots.
