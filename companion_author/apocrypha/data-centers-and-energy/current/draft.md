@@ -20,7 +20,7 @@ Back to the point. The thing that crossed my mind was data centers, and their im
 
 I feel like somebody's going to read this and go, "Wow, a few percent of domestic energy production is going to data centers. Global warming, dude. Have you heard of it?"
 
-> **Delta:** Checked, from model memory (not looked up). The figure people usually cite is from a December 2024 Lawrence Berkeley National Laboratory report: US data centers used about 4.4% of the country's electricity in 2023, projected to reach somewhere between roughly 7% and 12% by 2028. Worldwide, the International Energy Agency puts data centers at around 1.5% of electricity. So "a few percent," and rising.
+> **Delta:** Looked up (the Lawrence Berkeley National Laboratory's December 2024 report and the International Energy Agency, checked 28 November 2026 for this guide's chapters 10 and 11). US data centers used about 4.4% of the country's electricity in 2023, projected to reach 6.7% to 12% by 2028. Worldwide, the IEA puts data centers at around 1.5% of electricity in 2024. So "a few percent," and rising.
 
 Yes, I have heard of it. I'll be totally honest: my take on global warming is that we're in a pretty good spot here in America. There are a lot of countries that are going to make out worse than us. *Crazy* worse. I feel for them, but there's not that much you can do. I don't like making the problem worse, though. I'll say that.
 
@@ -42,7 +42,7 @@ First off, enough of that nonsense. The efficiency you can gather over a long en
 
 Sure, it does in total output. But what are we talking about? The amount of sunlight times the surface area. Even when it's cloudy, there's enough sunlight to see by. If there weren't, it would be a barren wasteland, and you wouldn't be living there. Any reasonable part of the US is going to have some combination of hydro, wind or solar that can power quite a lot of things.
 
-> **Delta:** Checked, from model memory. Heavy overcast can cut a panel's output to something like 10–25% of a clear day, so for any single day, clouds matter more than "a little" suggests. Over a year, though, that's built into how solar farms are sized and sited, which is his actual point: you plan for the annual total, not the sunniest afternoon.
+> **Delta:** From model memory (not looked up). Heavy overcast can cut a panel's output to something like 10–25% of a clear day, so for any single day, clouds matter more than "a little" suggests. Over a year, though, that's built into how solar farms are sized and sited, which is his actual point: you plan for the annual total, not the sunniest afternoon.
 
 ## Why it doesn't happen for everyone
 
@@ -50,7 +50,7 @@ Now you might say, "We have all this infrastructure, so there's a reason we keep
 
 Honestly, there's not really a good reason. The key hang-up in the normal course of doing renewables is that you have to build so it efficiently handles whatever the local supply is doing, because moving power is challenging. Yes, we send power over long distances all the time, but it's an efficiency problem.
 
-The classic example: the places with the most sun, way out in the middle of the desert, can't send that power to where people are in a cost-effective way. You can capture it, and you can store it. But once you factor in the economics, it's hard to beat something as cheap and established as oil or natural gas. They have so much infrastructure behind them already. Even with all the subsidies going into renewables, it isn't tipping the balance, though it should almost be the first choice.
+The classic example: the places with the most sun, way out in the middle of the desert, can't send that power to where people are in a cost-effective way. You can capture it, and you can store it. But once you factor in the economics, it's hard to beat something as cheap and established as oil or natural gas. They have so much infrastructure behind them already. Even with all the subsidies going into renewables, it isn't tipping the balance, though it should almost be the first thing to check.
 
 So there are reasons this might not work out at the consumer level. At the data-center level, though, it's an entirely different problem.
 
@@ -64,7 +64,11 @@ Remember all the problems with scaling renewables up into broad consumer solutio
 
 With data centers, it's all in one spot. So you just build the power plant next door.
 
-> **Delta:** Checked, from model memory. The biggest co-location deals so far have mostly been nuclear, not solar: Microsoft's 2024 agreement to restart a Three Mile Island reactor, and Amazon buying a data-center campus next to the Susquehanna nuclear plant. Solar and wind deals for data centers are common too, usually as long-term purchase contracts rather than farms literally next door. So "build it next door" is already happening; the debate is over what gets built.
+> **Delta:** From model memory (not looked up). The biggest co-location deals so far have mostly been nuclear, not solar: Microsoft's 2024 agreement to restart a Three Mile Island reactor, and Amazon buying a data-center campus next to the Susquehanna nuclear plant. Solar and wind deals for data centers are common too, usually as long-term purchase contracts rather than farms literally next door. So "build it next door" is already happening; the debate is over what gets built.
+>
+> > **Nugito notes:** I sorta estimated that nuclear would be the answer, but didn't know it. And a lot of the more low-key net talk has been around the global warming impact. I agree. Also note: I'm a huge fan of solar too. Although due to the specific regulations around the US, it's... a bit of a pickle to actually roll out, even if, technologically, it makes a lot of sense. Solar's the stand-in, for ease of explanation.
+> >
+> > **Delta:** From model memory (not looked up): the US pickle is mostly the grid, not the panels. New solar farms wait years in interconnection queues to connect, permitting is slow, and tariffs raise the price of imported panels. Nuclear deals skip some of that by reusing a plant that's already on the grid.
 
 If you're doing that, what exactly is the concern? That the heat coming off the data centers will actively warm the earth? I'm sorry, the planet is too big for that. That's not what's going to tip the scale. The problem is where the energy *comes from*. It's not that data centers use a few percent of total energy. It's that they use a few percent of the *average* mix of energy, instead of a few percent of fully renewable power, which would be much more efficient.
 
@@ -73,4 +77,4 @@ So that's why the answer is solar. You can just do this with solar. Slap it arou
 And boom. That's cheaper energy to run the whole thing, on an ongoing basis, and an easier way to scale back the global-warming concerns around this particular corner of tech.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Comp - thoughts on data and energy.m4a"), recorded on the walk to the bagel place. Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings ("data vortices" and "data fortresses" → data centers, "consumer grain" → consumer-level choices, "keto" → Nugito, "a bearer wasteland" → a barren wasteland), and cut a political aside he waved off himself ("Let's not go into that"). Two lines are Delta's best reading of unclear audio and are flagged for him in `decisions.md`. Delta notes: 4 (one fun fact, three checks). Nugito's passes: 0 so far. Raw transcript: `history/2026-11-22/` voice-raw snapshot.
+Cleaned from dictation (2026-11-22, "Comp - thoughts on data and energy.m4a"). Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings ("data vortices" and "data fortresses" → data centers, "consumer grain" → consumer-level choices, "keto" → Nugito, "a bearer wasteland" → a barren wasteland), and cut a political aside he waved off himself ("Let's not go into that"). Two lines are Delta's best reading of unclear audio and are flagged for him in `decisions.md`. Delta notes: 4 (one fun fact, three checks). Nugito's passes: 1 (2026-11-29: a reply to the co-location note, threaded as a Nugito note with a Delta reply). Source labels corrected the same day: three notes said "Checked, from model memory," which wasn't checked. The first is now looked up (and its 2028 range corrected from "roughly 7%" to 6.7%), the other two say "From model memory (not looked up)." A walk location was cut from this log. Raw transcript: `history/2026-11-22/` voice-raw snapshot.
