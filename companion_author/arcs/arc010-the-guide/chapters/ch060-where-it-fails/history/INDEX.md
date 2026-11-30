@@ -10,3 +10,6 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-28 08:01 · claude · cleaned-interpretation · 7698w · Ch6 answers slotted under the scaffold, 13 Delta notes, one ramble parked · `2026-11-28/0801_claude_cleaned-interpretation`
 - 2026-11-28 08:37 · nugito · markup-in-progress · 8170w · Nugito's markup so far (nn notes, wording), before the quote formatting · `2026-11-28/0837_nugito_markup-in-progress`
 - 2026-11-28 08:38 · claude · quote-readings · 8170w · Read-aloud scaffold lines set as quotes (Nugito's request) · `2026-11-28/0838_claude_quote-readings`
+- 2026-11-30 01:02 · nugito · markup · 8230w · Nugito's markup, before the companion polish and sync (2026-11-29) · `2026-11-30/0102_nugito_markup`
+- 2026-11-30 01:16 · claude · companion-polish · 8490w · Companion polish of Nugito's markup (2026-11-29) · `2026-11-30/0116_claude_companion-polish`
+- 2026-11-30 01:16 · claude · sync · 8490w · Synced after Nugito's markup and the companion polish · `2026-11-30/0116_claude_sync`

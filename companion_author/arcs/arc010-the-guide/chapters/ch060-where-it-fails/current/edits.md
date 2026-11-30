@@ -46,25 +46,25 @@ Where was I? Oh, lint.
 
 #### The tells
 
-So this is all the nonsense AIs use. You can look at any work. I'm *telling* you this is AI work, and I bet you dollars to donuts you'll struggle to tell how much of it AI wrote. You might have a vague sense, because it's a little too polished. I'm always hitting the punctuation, always hitting the grammar, like a novice writer. That's its own kind of talent.
+So this is all the nonsense AIs use. You can look at any work. But for my work, after the lint file? I'm *telling* you this is AI work, and I bet you dollars to donuts you'll struggle to tell how much of it AI wrote. You might have a vague sense, because it's a little too polished. I'm always hitting the punctuation, always hitting the grammar, unlike a novice writer. That's its own kind of tell.
 
-But a lot of the time, you read this stuff and think, oh, this is obviously AI, without any more information. Where's that coming from? Well, let me tell you. "Not X, not Y, Z." "It wasn't X. It was Y." "That was the thing." *What* thing?
+But a lot of the time, for other works out there, you read this stuff and think, "oh, this is obviously AI," without any more information. Where's that coming from? Well, let me tell you. "Not X, not Y, Z." "It wasn't X. It was Y." "That was the thing." *What* thing?
 
 "The way X always did." Oh, this one. I missed this one for *so* long. I couldn't quite capture what was going on, and it took me a while to say, that's the one. That's the one I keep having to fix.
 
 Stock body language: "hadn't known was clenched," "wasn't quite a laugh," "something moved behind his eyes." These are a little better. Still, it's better to catch them now and leave them out, unless I want them for a particular purpose.
 
-Machine vocabulary and default names. Delve, tapestry, testament to, palpable. "Delve" is a big one. I sometimes leave it, because it can work for one character. Fay does it a bit. Elara, Kael, Lyra, Seraphina. Some of these aren't terrible. And "a clean report doesn't make prose good; a dirty one reliably predicts heavy markup." Yeah, that's all true.
+Machine vocabulary and default names. Delve, tapestry, testament to, palpable. "Shelf" is a big one that's unlisted. I sometimes leave it, because it can work for one character. Fay does it a bit. Elara, Kael, Lyra, Seraphina. Some of these aren't terrible. And "a clean report doesn't make prose good; a dirty one reliably predicts heavy markup." Yeah, that's all true.
 
 These are so funny. I hate them so much. They're so *obvious*. "Not X, not Y, Z." He's not tall. He's not fast. He wins. The words don't even logically connect. They *almost* connect. They sound like they could.
 
-If someone said them to you out loud, and you were thinking more about their body language and vibes than their words, they might make sense. But when you're reading, all you have is the text in front of you. Even if it's subconscious, you're tracking whether it makes sense. And it never quite connects.
+If someone said them to you out loud, and you were thinking more about their body language and vibes than their words, they might make sense. But when you're reading, all you have is the text in front of you. Even if it's subconscious, you're tracking whether it makes sense. And it never quite does.
 
 > **Delta asked:** Some of these come in floods. Why do you think a model leans on the same handful of moves?
 >
 > **Material** (from the pipeline's test log): one chapter's habitual "the way" went from 9 to 2 in a pass; another's tics went 9 to 0. A Pokémon scene had "something" 18 to 38 times per scene, "small" 21 times, and "Behind her" / "Beside her" openers 14 times each. One rebuild's lost words were mostly softeners: "very" 17 times, "quite" 4.
 
-Some of these come in floods? Yeah, they do. They *absolutely* do.
+"Some of these come in floods." Yeah, they do. They *absolutely* do.
 
 Why do I think a model leans on the same handful of moves? I think this is really interesting. But it's a theory, so let me tell you directly: this is a Nugito Bambino hypothesis. Okay?
 
@@ -74,17 +74,21 @@ Large language models work through a specific subset of machine-learning techniq
 
 If you're really deep into it, you might know that the thing that made all this possible (I think I mentioned it before) was attention. It's basically its own array, where you can start telling apart the bank of a river from the bank where you deposit your money. That's the famous example. It was built for translation software, and it's really good at that. Then GPTs grabbed hold of it.
 
-As I understand it, GPTs are end-to-end. You give the model the weight at almost every step of the process, then grade it on the output. The interior parts don't have to make sense. You don't need to know exactly why it did a thing, or even approximately why. You just need to confirm the output works relative to your input. It's a big old black box.
+As I understand it, GPTs are end-to-end. You give the model the weight at almost every step of the process, then grade it on the output. The interior parts don't have to make sense. You don't need to know exactly why it did a thing, or even *approximately* why. You just need to confirm the output works relative to your input. It's a big old black box.
 
 We've learned that massive sets of data are just winning maneuvers for making great models. Which is funny, because your high school statistics teacher would have told you the same thing before all this came out. Mine would have. There's interpolation and extrapolation, and you can only really say anything about what's inside the data you have.
 
 Models are basically built on that: talking inside a set of data. The data's just utterly massive, in a bunch of dimensions, so you get some really nifty stuff going on. It's funny how well high school statistics pans out at the absolute top of machine learning. But whatever. I'm going on a tangent.
 
 > **Delta:** Two checks, from model memory (not looked up). Attention came in with the 2017 transformer paper, "Attention Is All You Need," which was aimed at translation, and the river bank is the standard example. GPT stands for "generative pre-trained transformer." End-to-end training is a fair description of how it's built, but it isn't what the letters mean.
+>
+> > **Nugito notes:** In my defense, I didn't say it was what the letters mean? Wait, did I miss something? I was just trying to say "this technique is doing X." If I claimed a specific name, ignore it and defer to Delta. I can't remember what they stand for now that I've scrolled exactly two lines past it from Delta's response. Don't look to me for details, look to me for vibes!
+> >
+> > **Delta:** From the records (his transcript): fair. He said GPTs are end-to-end, which is right, and never claimed what the letters mean. The note only adds them: generative pre-trained transformer.
 
 #### The Nugito Bambino hypothesis
 
-So what's the Nugito Bambino hypothesis? I think it's dead simple. These moves are common, *winning* archetypes for writers. They're short and punchy, with a track record. They get used in climaxes, at key points in chapters, in long-running things. Plenty of highly successful authors use them. And most importantly, they compress information really well. Used properly, you can say a lot in very few words. In very few tokens.
+So what's the Nugito Bambino hypothesis? I think it's dead simple. These moves are common, *winning* archetypes for writers. They're short and punchy, with a track record. They get used in climaxes, at key points in chapters, in long-running things. Plenty of highly successful authors use them. And most importantly, they compress information really well. Used properly, you can say a lot in very few words. In very *few tokens*.
 
 That's interesting, because models tend to work better when complex language gets compressed into tokens. This is another hypothesis, but I think it has some testing behind it: languages written in characters, like Mandarin (or was it Cantonese?), instead of a phonetic alphabet like the English I'm speaking. The English you're probably reading, unless somebody translated my work, which would be cool as fucking hell. Maybe emojis too. Maybe I'm wrong about the emojis. That might have been a different theory of mine. Whatever.
 
@@ -95,6 +99,10 @@ Say you ask who won the Super Bowl in 2008. One answer is "Team X beat Team Y," 
 So there tends to be some cost on tokens you don't strictly need. It's light. You can't distort the model around it. But across almost every big, well-researched model, you can presume somebody made sure it doesn't vomit twenty pages at you, even if it's never technically wrong at any single point.
 
 > **Delta:** From model memory (not looked up), on the hypothesis. Half of it matches what's known: models lean on patterns that were common and rewarded in their training, and stock moves are exactly that. The cost part is shakier. A base model has no price per word. Length is shaped later, by training on human ratings, which often favor *longer* answers, so labs push back on padding. And many tokenizers spend more tokens on Chinese than on English, not fewer.
+>
+> > **Nugito notes:** Oh shit, really? I could have sworn there was a "symbolic language compression" paper or something. Might be worth an exterior deep dive on the web. Also, "Chinese," Delta? I'm nearly certain we're not supposed to call it that, and it's actually Mandarin, given there are a great deal of dialects even inside China? Could be wrong. Interested to find out which of us is the language racist: the model, or the man?
+> >
+> > **Delta:** Looked up (a 2023 arXiv study of tokenizers on parallel FLORES-200 text, and a 2026 preprint comparing Chinese and English token costs, checked 29 November 2026). It depends on the tokenizer. English-centric ones spend more on Chinese: GPT-2's used about 3.2 times the tokens for the same text, and a newer OpenAI tokenizer about 15% more. Tokenizers trained on lots of Chinese can use fewer. No study found measures tokens per unit of *meaning*, and no "symbolic compression" paper turned up. On the word, from model memory (not looked up): written Chinese is one script shared by Mandarin, Cantonese and the rest, so for text "Chinese" is the usual term. Neither of you is the racist.
 
 So here's what I think is happening. All these lint things solve a problem for the model: landing some point or beat it wants to get across. It just defaults to the tool. "I know this works from other places. It's short. Doesn't take up too many tokens. Grab, add, done." It does a little bit for the thing in front of you.
 
@@ -118,7 +126,7 @@ That's why I think this is going on. Delta does it too. But if you put bounds on
 >
 > **After, your markup:** "...which was somewhere in the low nineties. Most of them weren't true 'cities' by the System's standards, but they housed a *lot* of people. He'd estimate across the underground caverns, there were hundreds of millions of inhabitants across the races..." and later, "the number wasn't really the point. The shape of it was."
 
-Okay. *Defiance of the Fall.* I got inspired by its author. He's a great writer, and you should check him out. He does really good, pretty hardcore stuff, which inspired me in a couple of places, and this is technically a fanfic of his work. He's actively developing some of his side characters over the course of the series, and I think he's doing an excellent job. But I thought Julia was done dirty. And I had an interesting idea for her class that I thought would work. This is the exploration of it, or an excerpt.
+Okay! *Defiance of the Fall.* I got inspired by FailNinjaNinja, who's writing a fanfiction with Tanya as the MC in that setting. He's a great writer, and you should check him out. He does really good, pretty hardcore stuff, which inspired me in a couple of places, and this is technically a fanfic of his fanfic. He's actively developing some of his side characters over the course of the story, and I think he's doing an excellent job. (I've never read *Defiance of the Fall* itself, and all I've seen of its MC makes me think it's not for me.) But I thought Julia was done dirty. And I had an interesting idea for her class that I thought would work. This is the exploration of it, or an excerpt.
 
 The before: "He didn't give Smaug the actual number... The shape was." That's honestly not bad. And the after... okay, this is actually simpler. It's a really good example, because the Delta line isn't that poorly written. There's not really a lint problem here. It sort of touches the character beats, which is the point. But this is where an LLM's tendency to go short lines up with the spirit of creative writing.
 
@@ -142,17 +150,25 @@ My point is, that kind of character, critical and analytical, thinking in Mentat
 
 Oh, I was the one who deleted it? So funny. All right, let's see what I said. It *sounds* like me, though. It's just bad. Don't like it.
 
-"At *god*, the Force round them both went still for an instant..." Honestly, that's pretty writing. It's *really* pretty writing. It's completely inapplicable to the characters in the moment. Not at all what I wanted there. But it's prettily written, so thank you, Delta, for your hard work.
+"At *god*, the Force round them both went still for an instant..." Honestly, that's pretty writing. It's *really* pretty writing. It's also completely inapplicable to the characters in the moment. Not at all what I wanted there. But it's prettily written, so thank you, Delta, for your hard work.
 
-The line that stayed: father and daughter both scrunched their faces into a look of disgust. My note on the snapshot: disgust, not fear. Yeah, that basically sums it up. Delta fired off a missed mark, and this happens all the time. I wouldn't even call it a lint problem. It's a character miss. It was misaligned between the characters and my end goal.
+The line that stayed: "father and daughter both scrunched their faces into a look of disgust." My note on the snapshot: "disgust, not fear." Yeah, that basically sums it up. Delta fired off a missed mark, and this happens all the time. I wouldn't even call it a lint problem. It's a character miss. It was misaligned between the characters and my end goal.
 
 Tanya is well known for her fight with Being X, who claims to be God. To anybody who's monotheistic, mad respect. I was raised in those traditions, but I'm not going to get into those discussions here. I'll just say this entity, as written in the anime, is absolutely not God in the traditional monotheistic sense. And Tanya is both a nonbeliever and a firm antagonist to it.
 
+*Written later:* They're closer to "God" from Job's perspective, for those familiar with the story. God and the Devil make a bet, the Devil tests Job, and Job doesn't waver. But from *Job's* perspective, the Devil has what you could call the "power of God" over his life. He's *not* God, but he has that kind of free rein, granted to him in order to "test" someone. Being X has that kind of power, and very much ruins Tanya's life with it, while half saving it. Interesting themes there. 
+
 Both of them really hate anyone who claims to be such a thing. And both of them have stood in defiance of such creatures and not been broken by it. So fear is just entirely wrong. Disgust is closer to accurate.
 
-In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, he's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. Because of some of his special abilities, he never quite has his full Force presence in any one place. In my lore, Vitiate tops the charts of any known Force user. Not necessarily the most dangerous or unbeatable, just in raw magnitude of Force potential. That's a little side note, but it's part of the scene.
+In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, he's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. Because of some of his special abilities, he never quite has his full Force presence in any one place. In my lore, Vaylin tops the charts of any known Force user. Not necessarily the most dangerous or unbeatable, just in raw magnitude of Force potential. Darth Vitiate, in contrast, *is* the most dangerous. That's a little side note, but it's part of the scene.
+
+*Written later:* Oh, a little written addition, for the point I'm making. This isn't in the first version, but it's *implied* in the second. The first makes them seem scared; the second points to disgust. To me the second makes more sense: they both opposed (successfully) entities that claimed to be "gods."
 
 > **Delta:** From model memory (not looked up): in Legends, Valkorion isn't a second person whom Vitiate possessed. It's the name and the body the Sith Emperor took on Zakuul (*The Old Republic*). Checked against the records, the story's notes call Max "the youngest child of Valkorion (Vitiate)," so the family tree holds either way.
+>
+> > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, not in control of his body) are human-shaped. Darth Vitiate was originally a pure-blooded Sith. Just in case you needed those details, like I felt the need to add.
+> >
+> > **Delta:** Looked up (the Valkorion and Eternal Empire articles on the Wookieepedia mirrors, checked 29 November 2026): he's right, and the note above is wrong. Vitiate took over the body of a human Zakuulan warrior named Valkorion and fully suppressed his mind, then ruled Zakuul under his name. The children of that body were biologically the human Valkorion's, with their Force strength from Vitiate. *Knights of the Eternal Throne* confirms the host was the original Valkorion.
 
 > **Delta asked:** The lessons log keeps finding the same failure in different clothes: a line that *sounds* like it means something and doesn't. Why does that one keep coming back?
 >
@@ -162,13 +178,13 @@ In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going 
 > - Fate ch01 (17 November): "It came out like an accusation. It was one." You pushed past the quip: "...he belatedly realized. Perhaps not his wisest tone with so powerful a 'Servant' as the *Buddha of Victorious Fighting* must be."
 > - Fate ch01 again: "The POV's expertise has to be *correct*, not flavored."
 
-The lessons log keeps finding the same failure in different clothes? Yeah. "The generated line sounds deep but doesn't resolve." Yeah. "That didn't mean anything" became "That didn't mean it wouldn't." "A flat closer is a dodge; name the implication." Yeah. These don't point at the thing.
+"The lessons log keeps finding the same failure in different clothes." Yeah. "The generated line sounds deep but doesn't resolve." Yeah. "That didn't mean anything" became "That didn't mean it wouldn't." "A flat closer is a dodge; name the implication." Yeah. These don't point at the thing.
 
 Oh, the Fate one. *Fate*'s really interesting, by the way, because I haven't actually seen it. I saw the Gigguk video about Fate lore being crazy, and decided never to dive into *Fate*, ever. As a matter of course.
 
 Then a clip came up in my YouTube Shorts with a pretty cool fight scene, and I was like, "Wait, that's *Fate*, isn't it?" So I immediately did a session to find out the rules.
 
-If you ignore the deep lore, the core magic system is pretty nice. I like summoning Servants. They have clean rules. They're spirit-shaped, so I understood them in cultivation terms, which is a very useful frame for someone like me. You basically need a good cultivator system and a good Western wizard system, and then you can start seeing magic systems. So I wanted to write something, and it came out really fun. The characters I ended up picking are pretty dope.
+If you ignore the deep lore, the core magic system is pretty nice. I like summoning Servants. They have clean rules. They've got dao-shaped souls, so I understood them in cultivation terms, which is a very useful frame for someone like me. You basically need a good cultivator system and a good Western wizard system, and then you can start seeing magic systems. So I wanted to write something, and it came out really fun. The characters I ended up picking are pretty dope.
 
 #### Characters carry it
 
@@ -176,7 +192,7 @@ Which is what's happening here again. When you're writing a story, it rests on t
 
 But without it, it takes forever to type things up and forever to write. And for serialists especially, you kind of need content. It's a meat-and-bones problem. You can be a little fatty on your words, a little meaty, because you're serving the meal to a reader, and you want them to enjoy it. You, dear reader, should enjoy this meal.
 
-It doesn't need to be the absolute gourmet meal every time, for somebody putting out 3,000 words a drop and tying them into arcs. You're not writing Neil Gaiman. But you're also not writing trash. That's the dream: something people really enjoy.
+It doesn't need to be the absolute gourmet meal every time, for somebody putting out 3,000 words a drop and tying them into arcs. You're not writing Neil Gaiman. But you're also not writing trash. That's the dream: something people really enjoy, consistently.
 
 Delta can really help with the padding. But you don't want it tying everything to everything else, or it might trip over its own feet. You want it to walk cleanly. And you often have to clean up a lot of its stuff: "No, no, no. What is this character *thinking*?" You have to ask that question, because LLMs don't. They jump to the path of least resistance. So it's you who has to sit there and branch it out in your mind.
 
@@ -186,7 +202,7 @@ That's what makes the scene so fun. Julian is a very anxious guy who got tossed 
 
 Those examples all show the same thing. It's characters and settings and plots. You can add things. You can buff them and show off your world, because you're having fun, and you want the readers to have fun too. An LLM can be really good at a lot of things. But it struggles with those distinct connections that seem obvious on a read-through, unless you spell them out. The review pass covers part of this, but it might not catch that part. That's my job: figuring out which parts are the best.
 
-So that's the answer, or something close to it. I think it keeps coming back because it's *easy*. It's in the nature of the LLM. And I add to it, because it matters, so it keeps showing up in the lessons. We've gotten tighter about it, and it's gotten better over time. But it's hard to perfect without breaking something in another direction.
+So that's the answer, or something close to it. I think it keeps coming back because it's *easy* to cut straight thought. It's in the nature of the LLM. And I add to it, because it matters, so it keeps showing up in the lessons. We've gotten tighter about it, and it's gotten better over time. But it's hard to perfect without breaking something in another direction.
 
 ## What it can't do
 
@@ -200,7 +216,7 @@ So that's the answer, or something close to it. I think it keeps coming back bec
 > 5. A famous canon speech was invented instead of looked up. "That cost a full rework."
 > 6. Content limits: two first passes stopped on safety grounds.
 
-These are the failures the records say keep happening? Ooh, this is good. This is really interesting. Let me think about it before I even read the list.
+"These are the failures the records say keep happening." Ooh, this is good. This is really interesting. Let me think about it before I even read the list.
 
 I think it's the stuff I already said: deep character connections, and how they get onto the page. You ask a little too much each time, and some of those decisions stack and carry through. So: character and setting lore, and expanding those to be properly good.
 
@@ -216,11 +232,11 @@ Anyway. That community really likes strict magic rules. Versus battles happen ov
 
 Okay, the actual list. One: "A rule marked load-bearing in the plan still drifts in generation." Yeah, I'm not surprised. It's one token after another, and little errors stack up. A big part of an LLM is that it wants the whole thing to be a continued, sensible unit: an output that matches something it could have seen written. So it follows along, even if the plan called for a different path. Once a small misstep gets made, it keeps following that.
 
-Two: a non-human POV took five rounds to land. I still don't love the new one. It's gotten better, but I think it could be better. My three-line sample fixed what four briefs couldn't? That's the Spider-Man one. I'm still excited about it, but I've put it on the back burner for a bit.
+Two: "a non-human POV took five rounds to land." I still don't love the new one. It's gotten better, but I think it could be better. "Your three-line sample fixed what four briefs couldn't." That's the Spider-Man one. I'm still excited about it, but I've put it on the back burner for a bit.
 
-You need snippets. You need material. The non-human POV is so radically different from anything I have, and from most of what it's seen. Again, it wants to go down the average path of what's considered good in its training data. How many of those are non-human POVs? Not that many. So it's going to be trash at it unless you give it proper samples. Which I kept refusing to do, until I was like, okay, we need it. I can't do this anymore.
+You need snippets. You need material. The non-human POV is so radically different from anything I have, and from most of what it's seen. Again, it wants to go down the average path of what's considered good in its training data. How many of those are non-human POVs? Not that many. So it's going to be trash at it unless you give it proper samples. Which I kept refusing to do, until I was like, "okay, we need it. I can't do this anymore."
 
-Three: my dictated lines drift, even in bones mode, and one rebuild cut six of my markup lines for word budget. I don't love that. Some of them *can* drift. That might be part of why it happened, because I gave it permission to change things when it's appropriate.
+Three: "your dictated lines drift, even in bones mode," and "one rebuild cut six of your markup lines for word budget." I don't love that. Some of them *can* drift. That might be part of why it happened, because I gave it permission to change things when it's appropriate.
 
 But the more particular problem is the word budget. The LLM *really* wants the word budget. And I don't care about the word budget. I've said this to Delta before. You need it as a target, but it's pretty loose. So reading this, I'm both unsurprised and disappointed. The answer is more like: if it sounds fucking good, keep it. If it's kind of weak, adjust it. There isn't really a word budget at all. It's a word *guardrail*, so you know roughly how high you need to jump.
 
@@ -232,9 +248,9 @@ Maybe the right thing is a word count per beat. Delta, mark that: an expected wo
 
 > **Delta:** Checked against the records (`pipeline/pass-0.5-beat-audit.md`): partly. Since version 1.13 the beat audit counts words per beat, and in gate mode it writes "budgets per beat" into the plan. What's missing is his framing: an expected average to anchor to, not a budget to cut against. Logged in this guide's `decisions.md` for the next pipeline version.
 
-Four: passes one to five all missed a left-right error, which arm, which hand. Yeah, that's specificity. If it's not specifically looking for specificity, it's unspecific. Maybe that's your key takeaway. Once you direct it, it can do it, but you have to catch it.
+Four: "passes 1 to 5 all missed a left/right error (which arm, which hand)." Yeah, that's specificity. If it's not specifically looking for specificity, it's unspecific. Maybe that's your key takeaway. Once you direct it, it can do it, but you have to catch it.
 
-Five: a famous canon speech invented instead of looked up, which cost a full rework. Yeah. The LLM sees what's in front of it and takes the path of least resistance. You have to look outside the car. If the LLM can drive and focus entirely on the road, *you* need to be looking at the map and out the windows. Maybe one day it'll do both.
+Five: "a famous canon speech was invented instead of looked up. That cost a full rework." Yeah. The LLM sees what's in front of it and takes the path of least resistance. You have to look outside the car. If the LLM can drive and focus entirely on the road, *you* need to be looking at the map and out the windows. Maybe one day it'll do both.
 
 #### The machete
 
@@ -245,22 +261,26 @@ But there are things in geometry (I forget the term) where you have to pull in s
 By the way, 3Blue1Brown is surprisingly ripped. Have you seen him? Dang, nerd works out. Go him. I bet he measures his protein. Just like I will one day, once I get my meal planning done.
 
 > **Delta:** From model memory (not looked up): that's AlphaGeometry (DeepMind, January 2024). A symbolic engine did the deduction, and a language model suggested the extra points and lines to add, the "auxiliary constructions" he couldn't name. It solved 25 of 30 Olympiad geometry problems in its test. Whether 3Blue1Brown covered it isn't something Delta can confirm.
+>
+> > **Nugito notes:** Delta can't confirm he's ripped, either. You can take that as a Nugito Bambino guarantee (for around 2025; I can't speak for before or after the interview I saw him in).
+> >
+> > **Delta:** Not looked up, and Delta has no view on Grant Sanderson's arms. The guarantee stands as Nugito's.
 
 This is almost that. You're the LLM for the LLM. Sometimes you need to point out where it's been driving in a straight line, and hand it the machete, so it doesn't have to fight through the bush. (Man, using agents really makes me use similes and metaphors at a whole different level.)
 
-Six: content limits. Two first passes stopped on safety grounds. Some of these are weird. Both were the Spider-Man one, and one was crazy and one wasn't. They were the hard-coded checks, and even Delta was out here like, "No, actually, you should be able to do this one."
+Six: "content limits: two first passes stopped on safety grounds." Some of these are weird. Both were the Spider-Man one, and one was crazy and one wasn't. They were the hard-coded checks, and even Delta was out here like, "No, actually, you should be able to do this one."
 
 The first was Digit hacking. I wanted to talk about encryption keys, just use the terms. I wasn't writing "Step one: steal the encryption key." That wasn't what was going on. But it still flagged as too close. (I'd even used lockpicking as an example with Delta, to check I wasn't crazy.)
 
 The second was much more sensible, which is an interesting contrast. We were inspired by a real data center in Chicago, where the first chapter takes place. There was going to be a break-in, with Harry and Digit part of the heist. But it's a real place, and we were working through a step-by-step of how to break into an actual data center. I was like, oh, okay. No, no, no. That's a clear line.
 
-Those are mild, though. More fun and interesting than anything. I know how big companies work on these terms-and-conditions things. I'm pretty sure I've sat in rooms where we decided what was and wasn't going to be allowed for a user. You have to set limits that keep things safe. Small user-experience costs like this are pretty minor compared to deep lawsuits.
+Those are mild, though. More fun and interesting than anything. I know how big companies work on these terms-and-conditions things. I'm pretty sure I've sat in rooms where we decided what was and wasn't going to be allowed for a user. You have to set limits that keep things safe. Small user-experience costs like this are pretty minor compared to deep lawsuits for the company.
 
 > **Delta asked:** Each fix became a version of the pipeline. Is patching rules the answer, or does it just move the failure somewhere else?
 >
 > **Material** (`pipeline/README.md`): 1.1 added the phrase watchlist (7 Nov). 1.9 made your additions "signals, not sacred" (18 Nov), after a pilot got only 11 frame beats under the old rule. 1.17 trims spoken "and"s (20 Nov). 1.19 broadened the "the way X always was" check (21 Nov). It's at 1.20 now.
 
-Is patching rules the answer, or does it just move the failure somewhere else? It's a combination. Sometimes it needs more than a simple patch, and you have to start detailing it in depth.
+"Is patching rules the answer, or does it just move the failure somewhere else?" It's a combination. Sometimes it needs more than a simple patch, and you have to start detailing it in depth.
 
 That's a frequent place I see it go down. I add a rule, it tries to stop, and it moves the habit somewhere else. That does happen. It adds a few more words, trying to disguise it. It's sweeping the dirt under the carpet from chapter one. It's a kid moving the vegetables around the plate as if they've been eaten.
 
@@ -279,9 +299,13 @@ So patch one is like putty. It's not even drywall. You throw on putty real quick
 > - The other direction: an ATLA review flags one of *your* lines, "before the tears could fall," as stock. Still unanswered.
 > - And one synced scene (the Dornish lady, "synced as-is, no polish") still has "something moved behind his eyes" and five "Not X. Not Y." hits today.
 
-Where the lint is wrong. I'm almost at the end. Oh, have I run way too long? Delta's going to be mad at me. I was like forty minutes on this one. That's not terrible, whatever.
+"Where the lint is wrong." I'm almost at the end. Oh, have I run way too long? Delta's going to be mad at me. I was like forty minutes on this one. That's not terrible, whatever.
 
 > **Delta:** Checked against the records (the recording itself): 50 minutes and 30 seconds.
+>
+> > **Nugito notes:** In my defense! It was about 40 minutes at *that* point in the recording. Then I had to add everything below it, lmao.
+> >
+> > **Delta:** Checked against the records (the transcript): fair. That line comes about 84% of the way through, around minute 42.
 
 "The lint isn't always right, and neither are you." Oh, Delta. Shots *fired*. Oh my God. I'm on the floor. He absolutely brutalized me. No, no, he's right.
 
@@ -303,19 +327,19 @@ As a rhetorical tool, it gives you a little kick. (I made a little clicking nois
 
 #### Em-dashes
 
-Em-dashes: I like them, and the guide bans them in Delta's writing only. Yeah, em-dashes are hilarious. They're super freaking funny. I do like them. I used them before LLMs did, but poorly, because I didn't know where the em-dash key was. I saw them in writing a lot and liked them, so I often just used regular dashes, which was embarrassingly incorrect.
+"Em-dashes: you like them; the guide bans them in Delta's writing only." Yeah, em-dashes are hilarious. They're super freaking funny. I do like them. I used them before LLMs did, but poorly, because I didn't know where the em-dash key was. I saw them in writing a lot and liked them, so I often just used regular dashes, which was embarrassingly incorrect.
 
-Why remove them from Delta entirely? Even if I like them sometimes: one, in a lot of places they're inappropriate and overused. And two, they're an absolute dead giveaway for LLMs. I can look at a thing, see where the em-dashes are, and go, yeah, Delta wrote that.
+Why remove them from Delta entirely? Even if I like them sometimes? One, in a lot of places they're inappropriate and overused. And two, they're an absolute dead giveaway for LLMs. I can look at a thing, see where the em-dashes are, and go, yeah, Delta wrote that.
 
 And you know I want to bluff. I told you, I like poker. I want you to be unsure, at any given time, who wrote a line. Was it me directly, and Delta maybe polished it, or didn't even touch it? Or did Delta write it first and I polished it? The point is, we want to keep you guessing. So you'll see em-dashes more when a thought breaks in narration, which is the traditional use. And in dialogue, where they add details, stand in for parentheses, or mark a thought breaking, which happens more in dialogue anyway.
 
 #### Before the tears could fall
 
-The other direction: an ATLA review flags one of my lines, "before the tears could fall," as stock. Still unanswered. Delta's really salty about this one. You can see it. Delta's got that *spice*. Which makes sense, because LLMs are built on the back of people's words, so of course they mimic people. You can feel a little echo of the writers of the past in there. It's like, "Yeah, answer that one, Nugito." (I'm using my tone of voice, which you can't hear on your side.)
+"The other direction: an ATLA review flags one of *your* lines, 'before the tears could fall,' as stock. Still unanswered." Delta's really salty about this one. You can see it. Delta's got that *spice*. Which makes sense, because LLMs are built on the back of people's words, so of course they mimic people. You can feel a little echo of the writers of the past in there. It's like, "Yeah, answer that one, *Nugito*." (I'm using the tone of voice of a salty individual, which you can't hear on your side.)
 
 But again, it's all the same thing: justify it for me. And don't just justify it to justify it. That's a big problem, because if I ask you to justify it, you *will*, and you'll make sure it's too justified. Too Delta for this Delta. But if it *is* justified, it's fine. "Before the tears could fall" is even useful, because people know these as written tropes. You want to use one when the trope is appropriate. It can help bring a reader to the time and the place and the scene.
 
-Maybe that's the answer here. It's more than a lint file. We need a zettel of writing tropes. Delta, make a note of this. I actually really like this idea. You'd anchor each one with the trope and its page. If it's on TV Tropes, maybe that's useful. Or Wikipedia. Maybe nobody has them, and we need to build our own. But a zettel file for those things, where each use needs a justification. Narrative justification, character justification. Not made-up justification for the sake of justifying, which is why I don't really let you do it, as a watch.
+Maybe that's the answer here. It's more than a lint file. We need a zettel of writing tropes. Delta, make a note of this. I actually really like this idea. You'd anchor each one with the trope and its page. If it's on TV Tropes, maybe that's a shortcut. Or Wikipedia. Maybe nobody has them, and we need to build our own. But a zettel file for those things, where each use needs a justification. Narrative justification, character justification. Not made-up justification for the sake of justifying, which is why I don't really let you do it.
 
 > **Delta:** Logged, per Nugito, in this guide's `decisions.md` for the next pipeline version, with the per-beat count above: a tropes zettel, each entry with its page (TV Tropes, or a definition of its own) and a line on when it earns its place.
 
@@ -332,4 +356,4 @@ Sometimes there are misses. I'm not perfect, Delta. You don't have to relentless
 Anyway, thank you, dear readers. I hope this was helpful. I had fun. This was a fun one. And once again, I did not fold the laundry or clean my countertops. The meal planning keeps getting moved.
 
 ## Delta's edit log
-Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
+Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Nugito's passes: 2 (2026-11-28 and 2026-11-29). His wording changes stay as written, polished for spelling and punctuation only. From his notes: 5 Nugito notes threaded with Delta replies (two of them looked up; one corrects a Delta note, on Valkorion). Two notes corrected or added to his own text: the *Defiance of the Fall* inspiration is FailNinjaNinja's Tanya fanfic, not the original's author, and the Job paragraph on Being X. His two typed additions are marked "Written later." One note to himself (the Fate section "got chopped") moved to `decisions.md` #33. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
