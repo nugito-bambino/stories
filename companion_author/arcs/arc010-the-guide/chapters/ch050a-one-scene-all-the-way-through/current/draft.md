@@ -24,7 +24,7 @@ Reading that again, it's *super* fucking gross. Listen to it again.
 
 And the groan is weird. It has connotations of long-term exhaustion. It's an accurate description of what a sky bison can do, but it feels wrong here, because "groan" gets used a few different ways, and not all of them are appropriate for *Avatar*.
 
-And that simile. He's not a man. It's not even that descriptive. Why would a man want everyone to know he's carrying something uphill? Honestly, it just made me ask more about the story. Is this me in high school, working out in some corner of the side gym? The girls' lacrosse team comes in, and all of a sudden I'm grunting and groaning like a dipshit, as you do when you're 15? Is that what Appa's doing? Why does he want everyone to know? It blows me away. I just don't like it.
+And that simile. He's not a man. It's not even that descriptive. Why would a man want everyone to know he's carrying something uphill? Honestly, it just made me ask more about the story. Is this me in high school, working out in some corner of the side gym? The girls' lacrosse team comes in, and all of a sudden I'm grunting and groaning like a dipshit, as you do when you're 15? Is that what Appa's doing? Is Appa's gym coach shooting him reproachful looks? Why does he want everyone to know? It blows me away. I just don't like it.
 
 > **After: the final (8 November, 04:40)**
 >
@@ -44,7 +44,7 @@ It's not about some generic man. Appa is reacting to Lao. His ears go straight u
 
 "He was pretty sure that of the two, the professor was the heavier load." Well, that explains it, doesn't it? He was surprised that Lao *wasn't* the heavier load.
 
-Then Toph starts asking for a detailed description. Why? Obviously she *really* wants to know. She's curious herself, and she's getting into it. Sokka puts it out of his mind, so he's clearly been thinking about it more than once. "It really was a sight." He's reluctantly impressed.
+Then Toph starts asking for a detailed description. Why? Obviously she *really* wants to know. She's curious herself, and she's getting into it. But Toph is someone who usually feigns being too cool to care, so what about this draws her attention? A bit of mystery there, no? Sokka puts it out of his mind, so he's clearly been thinking about it more than once. "It really was a sight." He's reluctantly impressed.
 
 Do you see how each of these sentences works? Not every sentence will have this much depth. Sometimes you just need connectors to move things along. But each of these takes something vague, simile-ish, bog standard and templated, and turns it into something that both interacts with the characters and declares what they're doing.
 
@@ -80,7 +80,7 @@ Anyway, epithets are a thing. The reason it matters for Wan Shi Tong in particul
 
 Right here, though, "turtle-duck" instantly tells you we're in *Avatar*. It's straight out of Zuko's garden. You're brought back to the exact setting and nature you're in, and that specificity is what you really want when you do this kind of thing.
 
-"A *section*?" he said, much too loud. "A whole section? On *you*?" So what do you take away from this? If you know Wan Shi Tong from canon, his biggest beef is that people burn his books. So what's being offered? You can probably pick it up from context: the right to both.
+"A *section*?" he said, much too loud. "A whole section? On *you*?" So what do you take away from this? If you know Wan Shi Tong from canon, his biggest beef is that people burn his books. So what's being offered? You can probably pick it up from context: new books.
 
 It also raises a question. Why isn't he already paying attention? He knows ten thousand things. How does he not already know this character, who we've established by this point is famous? You can pick that out too, and it feeds into the solutions later, which I'm a really big fan of.
 
@@ -127,4 +127,4 @@ Counted from the chapter's history on 22 November 2026. The unit is `ff_atla_au_
 **Who did what, in this chapter.** The machine chose the obvious version every time it had a choice, and wrote every sentence. Every change that made the scene *this* scene, rather than a generic one, started with him.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 0 so far. Raw transcript: `history/2026-11-22/` voice-raw snapshot.
+Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 1 (2026-11-29: a line on Toph's feigned cool, and "the right to both" → "new books," which answers `decisions.md` #17; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
