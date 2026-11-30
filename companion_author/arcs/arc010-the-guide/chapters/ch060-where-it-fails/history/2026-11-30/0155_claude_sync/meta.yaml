@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Synced after Nugito's third pass and the companion polish"
+when: 2026-11-30 01:55 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: e47a1682
+parent: 2026-11-30/0155_claude_companion-polish
+lint_tics: 22
+words: 8734
+watchlist_hits: 23

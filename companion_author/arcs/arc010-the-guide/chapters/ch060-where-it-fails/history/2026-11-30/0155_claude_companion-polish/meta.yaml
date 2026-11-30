@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'Second companion polish: guardrails Delta note, headings, paragraph splits'
+when: 2026-11-30 01:55 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: e47a1682
+parent: 2026-11-30/0155_nugito_markup
+lint_tics: 22
+words: 8734
+watchlist_hits: 23

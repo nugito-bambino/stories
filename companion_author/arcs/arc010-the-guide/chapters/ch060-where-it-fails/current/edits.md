@@ -126,17 +126,19 @@ That's why I think this is going on. Delta does it too. But if you put bounds on
 >
 > **After, your markup:** "...which was somewhere in the low nineties. Most of them weren't true 'cities' by the System's standards, but they housed a *lot* of people. He'd estimate across the underground caverns, there were hundreds of millions of inhabitants across the races..." and later, "the number wasn't really the point. The shape of it was."
 
-Okay! *Defiance of the Fall.* I got inspired by FailNinjaNinja, who's writing a fanfiction with Tanya as the MC in that setting. He's a great writer, and you should check him out. He does really good, pretty hardcore stuff, which inspired me in a couple of places, and this is technically a fanfic of his fanfic. He's actively developing some of his side characters over the course of the story, and I think he's doing an excellent job. (I've never read *Defiance of the Fall* itself, and all I've seen of its MC makes me think it's not for me.) But I thought Julia was done dirty. And I had an interesting idea for her class that I thought would work. This is the exploration of it, or an excerpt.
+Okay! *Defiance of the Fall.* I got inspired by FailNinjaNinja, who's writing a fanfiction with Tanya as the MC in that setting. He's a great writer, and you should check him out. He does really good, pretty amazing stuff, which inspired me in a couple of places, and this is technically a fanfic of his fanfic. He's actively developing some of his side characters over the course of the story, and I think he's doing an excellent job.
+
+(I've never read *Defiance of the Fall* itself, and all I've seen of its original MC makes me think it's not for me.) But I thought Julia, Tanya's sister in that work, was done dirty. And I had an interesting idea for her class that I thought would work. This is the exploration of it, or an excerpt.
 
 The before: "He didn't give Smaug the actual number... The shape was." That's honestly not bad. And the after... okay, this is actually simpler. It's a really good example, because the Delta line isn't that poorly written. There's not really a lint problem here. It sort of touches the character beats, which is the point. But this is where an LLM's tendency to go short lines up with the spirit of creative writing.
 
 #### Mentats
 
-This character is following the path of the Mentat, for anybody who knows. We talked about *Dune* in one of these sessions. *Dune* has a couple of soft-magic settings that aren't quite magic, depending on how you read them. And it has this big lore thing where computers can't be allowed.
+This character is following the path of the Mentat, for anybody who knows. We talked about *Dune* in one of these sessions. *Dune* has a couple of soft-magic setting details that aren't quite magic, depending on how you read them. And it has this big lore thing where computers can't be built.
 
-A lot of people want to write a very particular kind of space opera, where an AI uprising forces everyone to never use computers, or something close. Warhammer 40K does this as well, with "abominable intelligences." (It was tough to say "abominable" for a second there. Hopefully Delta can hear it.)
+A lot of people want to write a very particular kind of space opera, with a restriction on the tech. A common way to get there is to have an AI uprising that forces everyone to never use computers, or something close. Warhammer 40K does this as well, with "abominable intelligences." (It was tough to say "abominable" for a second there. Hopefully Delta can hear it.)
 
-*Dune*'s solution is really quite clever. Herbert takes some Eastern philosophies and practices to a logical extreme, which is cool, because some of it is surprisingly doable. Could I do it? No, not really. But could a child be raised in a properly engineered program? Not some horrible testing-children thing. Taught the way somebody might be taught a class in school. Yeah, kind of. Especially the thing everybody *should* be taught in school: the method of loci, the memory stuff.
+*Dune*'s solution is really quite clever. Herbert takes some Eastern philosophies and practices to a logical extreme, which is cool, because some of it is surprisingly doable. Could I do it? No, not really. But could a child be raised in a properly engineered program? Not some horrible testing-children thing. Just taught it the way somebody might be taught a class in school. Yeah, kind of. Especially the thing everybody *should* be taught in school: the method of loci, the memory stuff.
 
 My point is, that kind of character, critical and analytical, thinking in Mentat terms, is going to be *specific* in his mind. But what he says out loud is going to be shaped by his situation. He thinks in raw numbers, and what comes out can be very different. That contrast is part of the scene, and it needs to be captured.
 
@@ -148,7 +150,9 @@ My point is, that kind of character, critical and analytical, thinking in Mentat
 >
 > **The line that stayed:** "right at the word 'god', father and daughter both scrunched their faces into a look of disgust." Your note on the snapshot: disgust, not fear.
 
-Oh, I was the one who deleted it? So funny. All right, let's see what I said. It *sounds* like me, though. It's just bad. Don't like it.
+#### Disgust, not fear
+
+Oh, I was the one who deleted it? So funny. All right, let's see what I said. It *sounds* like a me thing to do, though. It's just bad. Don't like it.
 
 "At *god*, the Force round them both went still for an instant..." Honestly, that's pretty writing. It's *really* pretty writing. It's also completely inapplicable to the characters in the moment. Not at all what I wanted there. But it's prettily written, so thank you, Delta, for your hard work.
 
@@ -160,13 +164,15 @@ Tanya is well known for her fight with Being X, who claims to be God. To anybody
 
 Both of them really hate anyone who claims to be such a thing. And both of them have stood in defiance of such creatures and not been broken by it. So fear is just entirely wrong. Disgust is closer to accurate.
 
-In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, he's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. Because of some of his special abilities, he never quite has his full Force presence in any one place. In my lore, Vaylin tops the charts of any known Force user. Not necessarily the most dangerous or unbeatable, just in raw magnitude of Force potential. Darth Vitiate, in contrast, *is* the most dangerous. That's a little side note, but it's part of the scene.
+In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, Vitiate's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. Because of some of his special abilities, he never quite has his full Force presence in any one place.
+
+In my lore, Vaylin (Max's sister and the possessed Valkorion's daughter) tops the charts of any known Force user. Not necessarily the most dangerous or unbeatable, just in raw magnitude of Force potential. Darth Vitiate, in contrast, *is* the most dangerous. That's a little side note, but it's part of the scene.
 
 *Written later:* Oh, a little written addition, for the point I'm making. This isn't in the first version, but it's *implied* in the second. The first makes them seem scared; the second points to disgust. To me the second makes more sense: they both opposed (successfully) entities that claimed to be "gods."
 
 > **Delta:** From model memory (not looked up): in Legends, Valkorion isn't a second person whom Vitiate possessed. It's the name and the body the Sith Emperor took on Zakuul (*The Old Republic*). Checked against the records, the story's notes call Max "the youngest child of Valkorion (Vitiate)," so the family tree holds either way.
 >
-> > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, not in control of his body) are human-shaped. Darth Vitiate was originally a pure-blooded Sith. Just in case you needed those details, like I felt the need to add.
+> > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, not in control of his body) are human-shaped. Darth Vitiate was originally a "pure-blooded" Sith (a bit of a misnomer, with all the alchemy going on, but the technical term). Just in case you needed those details, like I felt the need to add.
 > >
 > > **Delta:** Looked up (the Valkorion and Eternal Empire articles on the Wookieepedia mirrors, checked 29 November 2026): he's right, and the note above is wrong. Vitiate took over the body of a human Zakuulan warrior named Valkorion and fully suppressed his mind, then ruled Zakuul under his name. The children of that body were biologically the human Valkorion's, with their Force strength from Vitiate. *Knights of the Eternal Throne* confirms the host was the original Valkorion.
 
@@ -184,7 +190,7 @@ Oh, the Fate one. *Fate*'s really interesting, by the way, because I haven't act
 
 Then a clip came up in my YouTube Shorts with a pretty cool fight scene, and I was like, "Wait, that's *Fate*, isn't it?" So I immediately did a session to find out the rules.
 
-If you ignore the deep lore, the core magic system is pretty nice. I like summoning Servants. They have clean rules. They've got dao-shaped souls, so I understood them in cultivation terms, which is a very useful frame for someone like me. You basically need a good cultivator system and a good Western wizard system, and then you can start seeing magic systems. So I wanted to write something, and it came out really fun. The characters I ended up picking are pretty dope.
+If you ignore the deep lore, the core magic system is pretty nice. I like summoning Servants. They have clean rules. They've got dao-shaped souls, so I understood them in cultivation terms, which is a very useful frame for someone like me. You basically need a good cultivator system and a good Western wizard system, and then you can start seeing magic systems as a whole. So I wanted to write something, and it came out really fun. The characters I ended up picking are pretty dope.
 
 #### Characters carry it
 
@@ -198,11 +204,11 @@ Delta can really help with the padding. But you don't want it tying everything t
 
 Is this what Julian would say? (He's the MC there.) Is this what he'd say to Sun Wukong? How would he feel about it? What kind of character is he? And I'm like, oh, I actually know this. It's Julian. I wrote him.
 
-That's what makes the scene so fun. Julian is a very anxious guy who got tossed into a very high-mortality game by his jerk family. He's a little frustrated, but calm by nature, and since the scare Sun Wukong gave him, he's become a little *too* okay with this nonsense. So he's probably going to talk back. Yeah, I think that's right. But he's also going to realize he shouldn't have, and course-correct. And how's she going to react? She's going to *love* it. She's very chaotic.
+That's what makes the scene so fun. Julian is a very anxious guy who got tossed into a high-mortality death game by his jerk family. He's a little frustrated, but calm by nature, and since the scare Sun Wukong gave him, he's become a little *too* okay with this nonsense. So he's probably going to talk back. Yeah, I think that's right. But he's also going to realize he shouldn't have, and course-correct. And how's she going to react? She's going to *love* it. Sun Wukong is very chaotic.
 
 Those examples all show the same thing. It's characters and settings and plots. You can add things. You can buff them and show off your world, because you're having fun, and you want the readers to have fun too. An LLM can be really good at a lot of things. But it struggles with those distinct connections that seem obvious on a read-through, unless you spell them out. The review pass covers part of this, but it might not catch that part. That's my job: figuring out which parts are the best.
 
-So that's the answer, or something close to it. I think it keeps coming back because it's *easy* to cut straight thought. It's in the nature of the LLM. And I add to it, because it matters, so it keeps showing up in the lessons. We've gotten tighter about it, and it's gotten better over time. But it's hard to perfect without breaking something in another direction.
+So that's the answer, or something close to it. I think it keeps coming back because it's *easy* to cut straight through. It's in the nature of the LLM. And I add to it, because it matters, so it keeps showing up in the lessons. We've gotten tighter about it, and it's gotten better over time. But it's hard to perfect without breaking something in another direction.
 
 ## What it can't do
 
@@ -232,13 +238,13 @@ Anyway. That community really likes strict magic rules. Versus battles happen ov
 
 Okay, the actual list. One: "A rule marked load-bearing in the plan still drifts in generation." Yeah, I'm not surprised. It's one token after another, and little errors stack up. A big part of an LLM is that it wants the whole thing to be a continued, sensible unit: an output that matches something it could have seen written. So it follows along, even if the plan called for a different path. Once a small misstep gets made, it keeps following that.
 
-Two: "a non-human POV took five rounds to land." I still don't love the new one. It's gotten better, but I think it could be better. "Your three-line sample fixed what four briefs couldn't." That's the Spider-Man one. I'm still excited about it, but I've put it on the back burner for a bit.
+Two: "a non-human POV took five rounds to land." I still don't love the new one. It's gotten better, but I think it could be better still. "Your three-line sample fixed what four briefs couldn't." That's the Spider-Man one. I'm still excited about it, but I've put it on the back burner for a bit.
 
-You need snippets. You need material. The non-human POV is so radically different from anything I have, and from most of what it's seen. Again, it wants to go down the average path of what's considered good in its training data. How many of those are non-human POVs? Not that many. So it's going to be trash at it unless you give it proper samples. Which I kept refusing to do, until I was like, "okay, we need it. I can't do this anymore."
+You need snippets. You need material. The non-human POV is so radically different from anything I have, and from most of what an LLM's seen. Again, it wants to go down the average path of what's considered good in its training data. How many of those are non-human POVs? Not that many. So it's going to be trash at it unless you give it proper samples. Which I kept refusing to do, until I was like, "okay, we need it. I can't do this anymore."
 
 Three: "your dictated lines drift, even in bones mode," and "one rebuild cut six of your markup lines for word budget." I don't love that. Some of them *can* drift. That might be part of why it happened, because I gave it permission to change things when it's appropriate.
 
-But the more particular problem is the word budget. The LLM *really* wants the word budget. And I don't care about the word budget. I've said this to Delta before. You need it as a target, but it's pretty loose. So reading this, I'm both unsurprised and disappointed. The answer is more like: if it sounds fucking good, keep it. If it's kind of weak, adjust it. There isn't really a word budget at all. It's a word *guardrail*, so you know roughly how high you need to jump.
+But the more particular problem is the word budget. The LLM *really* wants the word budget. And I don't care about the word budget. I've said this to Delta before. You need it as a target, but it's pretty loose. So reading this, I'm both unsurprised and disappointed. The answer is more like: if it sounds fucking good, keep it. If it's kind of weak, adjust it. If it's trash, cut it. There isn't really a word budget at all. It's a word *guardrail*, so you know roughly how high you need to jump.
 
 One of the reasons to have it at all is the earlier point: you don't want an LLM talking endlessly. You don't want empty words, padding to show off every facet of the jewel as it turns, where you could have gotten away with one.
 
@@ -268,6 +274,8 @@ By the way, 3Blue1Brown is surprisingly ripped. Have you seen him? Dang, nerd wo
 
 This is almost that. You're the LLM for the LLM. Sometimes you need to point out where it's been driving in a straight line, and hand it the machete, so it doesn't have to fight through the bush. (Man, using agents really makes me use similes and metaphors at a whole different level.)
 
+#### Content limits
+
 Six: "content limits: two first passes stopped on safety grounds." Some of these are weird. Both were the Spider-Man one, and one was crazy and one wasn't. They were the hard-coded checks, and even Delta was out here like, "No, actually, you should be able to do this one."
 
 The first was Digit hacking. I wanted to talk about encryption keys, just use the terms. I wasn't writing "Step one: steal the encryption key." That wasn't what was going on. But it still flagged as too close. (I'd even used lockpicking as an example with Delta, to check I wasn't crazy.)
@@ -276,13 +284,20 @@ The second was much more sensible, which is an interesting contrast. We were ins
 
 Those are mild, though. More fun and interesting than anything. I know how big companies work on these terms-and-conditions things. I'm pretty sure I've sat in rooms where we decided what was and wasn't going to be allowed for a user. You have to set limits that keep things safe. Small user-experience costs like this are pretty minor compared to deep lawsuits for the company.
 
+> **Delta:** Added at Nugito's request (29 November). Checked against the records: the style guide's "Restricted material" section, written on 21 November after these two stops, holds "for any model we use." The working line, in short:
+> - **The gut check:** if an old, well-viewed YouTube video teaches it (key bumping, lockpicking, hacking concepts), it's allowed, and encouraged when it adds realism, with a class of lock or a made-up model.
+> - **Four caps that still apply:** severity (no method detail for mass harm, however public), procedures for hurting people or hiding it, real specific targets (a real building's layout and security, an unpublished flaw), and aggregation into a full plan, which gets flagged to Nugito, not quietly cut.
+> - **Harmless but blocked:** retold through the characters. A less-knowing POV describes it, a knowing one names it, the fiction is marked, and the page shows failures and consequences, not techniques. A real flag changes the scene instead.
+> - Where a company's rules are stricter than this, Delta says so, rather than calling the rule the ethics.
+
+
 > **Delta asked:** Each fix became a version of the pipeline. Is patching rules the answer, or does it just move the failure somewhere else?
 >
 > **Material** (`pipeline/README.md`): 1.1 added the phrase watchlist (7 Nov). 1.9 made your additions "signals, not sacred" (18 Nov), after a pilot got only 11 frame beats under the old rule. 1.17 trims spoken "and"s (20 Nov). 1.19 broadened the "the way X always was" check (21 Nov). It's at 1.20 now.
 
 "Is patching rules the answer, or does it just move the failure somewhere else?" It's a combination. Sometimes it needs more than a simple patch, and you have to start detailing it in depth.
 
-That's a frequent place I see it go down. I add a rule, it tries to stop, and it moves the habit somewhere else. That does happen. It adds a few more words, trying to disguise it. It's sweeping the dirt under the carpet from chapter one. It's a kid moving the vegetables around the plate as if they've been eaten.
+That's a frequent place I see it go down. I add a rule, it tries to stop, and it moves the habit somewhere else. That does happen. It adds a few more words, trying to disguise it. It's sweeping the dirt under the carpet from chapter one. It's a kid moving the vegetables around the plate instead of actually eating them.
 
 What's better is when you catch it the second time. You stop and ask what's going on. You find the lint example and ask why it isn't working. Usually you need an explanation that's more detailed than the one you have, plus examples of the fix. Once you have those, it really starts complying.
 
@@ -323,7 +338,7 @@ Then I come in and try to plug a wire in. Most of the time I do it correctly. So
 
 The test log: "short-paragraph lint is miscalibrated for comedy." The Fate lessons: deliberate repetition as wordplay "is voice, not a tic." Yeah. Yeah, this is the thing. Remember what I said at the start of this super long chapter (or chapters, however Delta tells me we're handling it; you'll get all the content somehow)? These moves come from real writing. Writers write like this. They just do it *better*. They don't slap it in to be lazy.
 
-As a rhetorical tool, it gives you a little kick. (I made a little clicking noise with my tongue and finger again.) It tightens your focus. Writers use it, and use it appropriately. That's what they should be doing. With Delta, and LLMs in general, it isn't deliberate. So it needs to be justified. It's not that you can't have any of these rhetorical tools. Each one needs to be justified by the narrative, the character or the situation.
+As a rhetorical tool, it gives you a little kick. (I made a little clicking noise with my tongue and finger again.) It tightens your focus. Writers use it, and use it appropriately. That's what they should be doing. With Delta, and LLMs in general, it isn't deliberate. So it needs to be justified. It's not that you can't have any of these rhetorical tools. But each one needs to be justified by the narrative, the character or the situation.
 
 #### Em-dashes
 
@@ -337,7 +352,7 @@ And you know I want to bluff. I told you, I like poker. I want you to be unsure,
 
 "The other direction: an ATLA review flags one of *your* lines, 'before the tears could fall,' as stock. Still unanswered." Delta's really salty about this one. You can see it. Delta's got that *spice*. Which makes sense, because LLMs are built on the back of people's words, so of course they mimic people. You can feel a little echo of the writers of the past in there. It's like, "Yeah, answer that one, *Nugito*." (I'm using the tone of voice of a salty individual, which you can't hear on your side.)
 
-But again, it's all the same thing: justify it for me. And don't just justify it to justify it. That's a big problem, because if I ask you to justify it, you *will*, and you'll make sure it's too justified. Too Delta for this Delta. But if it *is* justified, it's fine. "Before the tears could fall" is even useful, because people know these as written tropes. You want to use one when the trope is appropriate. It can help bring a reader to the time and the place and the scene.
+But again, it's all the same thing: justify it for me. And don't just justify it to justify it. That's a big problem, because if I ask you to justify it, you *will*, and you'll make sure it's too justified. Too Delta for this Delta. But if it *is* justified, properly, it's fine. "Before the tears could fall" is even useful, because people know these as written tropes. You want to use one when the trope is appropriate. It can help bring a reader to the time and the place and the scene.
 
 Maybe that's the answer here. It's more than a lint file. We need a zettel of writing tropes. Delta, make a note of this. I actually really like this idea. You'd anchor each one with the trope and its page. If it's on TV Tropes, maybe that's a shortcut. Or Wikipedia. Maybe nobody has them, and we need to build our own. But a zettel file for those things, where each use needs a justification. Narrative justification, character justification. Not made-up justification for the sake of justifying, which is why I don't really let you do it.
 
@@ -356,4 +371,4 @@ Sometimes there are misses. I'm not perfect, Delta. You don't have to relentless
 Anyway, thank you, dear readers. I hope this was helpful. I had fun. This was a fun one. And once again, I did not fold the laundry or clean my countertops. The meal planning keeps getting moved.
 
 ## Delta's edit log
-Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Nugito's passes: 2 (2026-11-28 and 2026-11-29). His wording changes stay as written, polished for spelling and punctuation only. From his notes: 5 Nugito notes threaded with Delta replies (two of them looked up; one corrects a Delta note, on Valkorion). Two notes corrected or added to his own text: the *Defiance of the Fall* inspiration is FailNinjaNinja's Tanya fanfic, not the original's author, and the Job paragraph on Being X. His two typed additions are marked "Written later." One note to himself (the Fate section "got chopped") moved to `decisions.md` #33. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
+Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Nugito's passes: 3 (2026-11-28, and two on 2026-11-29). The third: Julia as Tanya's sister in FailNinjaNinja's story, Vaylin and the possessed Valkorion, "cut straight through" (answers `decisions.md` #34), "If it's trash, cut it," and an instruction note asking for the guardrails summary, which is the Delta note after the content-limits stretch, marked as added at his request. Delta added two subheadings ("Disgust, not fear," "Content limits") and split two long paragraphs. His wording changes stay as written, polished for spelling and punctuation only. From his notes: 5 Nugito notes threaded with Delta replies (two of them looked up; one corrects a Delta note, on Valkorion). Two notes corrected or added to his own text: the *Defiance of the Fall* inspiration is FailNinjaNinja's Tanya fanfic, not the original's author, and the Job paragraph on Being X. His two typed additions are marked "Written later." One note to himself (the Fate section "got chopped") moved to `decisions.md` #33. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
