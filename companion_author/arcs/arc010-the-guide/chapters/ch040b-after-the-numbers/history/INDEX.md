@@ -6,3 +6,6 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 
 - 2026-11-22 18:52 · voice · voice-raw · 7912w · raw Whisper transcript of 'Companion Chap 4 cont - chp5 attempt.m4a' (ch040 addendum + ch050 attempt) · `2026-11-22/1852_voice_voice-raw`
 - 2026-11-22 19:13 · claude · split · 1083w · split from ch040 (now ch040a); the addendum dictated after nugito read the numbers · `2026-11-22/1913_claude_split`
+- 2026-11-30 01:02 · nugito · markup · 1089w · Nugito's markup, before the companion polish and sync (2026-11-29) · `2026-11-30/0102_nugito_markup`
+- 2026-11-30 01:16 · claude · companion-polish · 1089w · Companion polish of Nugito's markup (2026-11-29) · `2026-11-30/0116_claude_companion-polish`
+- 2026-11-30 01:16 · claude · sync · 1089w · Synced after Nugito's markup and the companion polish · `2026-11-30/0116_claude_sync`

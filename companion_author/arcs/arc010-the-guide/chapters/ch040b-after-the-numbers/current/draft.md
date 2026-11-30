@@ -14,7 +14,7 @@ That's from the Harry Osborn story, where we're trying to get the interplay righ
 
 ## A picture is worth a thousand words
 
-It reminds me of the old saying that a picture is worth a thousand words. In an AI sense, a picture is worth *way* more than that. The amount of computation behind an image, at least for the more traditional diffusion models, compared to a single word for an LLM, is an order of magnitude different. That's why image generation is so expensive. They're doing a lot.
+It reminds me of the old saying that a picture is worth a thousand words. In an AI sense, a picture is worth *way* more than that. The amount of computation behind an image, at least for the more traditional diffusion models, compared to a thousand words for an LLM, is an order of magnitude different. That's why image generation is so expensive. Relatively. They're doing a lot.
 
 You can think of the interplay between characters the same way. Those are the places where you need a picture: a snapshot that captures a whole bunch of things at once through a very small number of actual words. Describing all of it would take forever.
 
@@ -28,7 +28,7 @@ You get the beats every time, with a lot of the wording handled, and you're not 
 
 > **Delta:** Fun fact, from model memory. The uncanny valley comes from a 1970 essay by the Japanese roboticist Masahiro Mori, about robots and prosthetic hands. It was about faces and bodies long before anyone applied it to prose.
 
-The other is genetics, which is a bit more scientific. It only takes a small fraction of genes going wrong for an organism to go off the rails, and the genetic code is the blueprint for building a whole body. Yes, I know genes have a lot of self-correcting features, and they do better than you'd expect; a massive amount of DNA can get wrecked with everything still working fine. But if a high enough fraction is damaged, damage to the organism as a whole is close to guaranteed. And that fraction can be pretty small.
+The other is genetics, which is a bit more scientific. It only takes a small fraction of genes going wrong for an organism to go off the rails, and the genetic code is the blueprint for building a whole body. Yes, I know genes have a lot of self-correcting features, and they do better than you'd expect; a massive amount of DNA can get wrecked with everything still working fine. But if a high enough *fraction* is damaged, damage to the organism as a whole is close to guaranteed. Hence, you know, radiation poisoning. And that fraction can be pretty small.
 
 ## A team of two
 
@@ -45,4 +45,4 @@ Anyway, that's my response to Delta's numbers. If anything in there points to an
 > **Delta:** One data point, checked against the records. He said generation speeds up drafting but slows editing. Generated units drew a median of 80 words of his markup per 1,000 words of text, over 5 rounds (46 units). Voice-drafted units drew 32, over 2 rounds. But only 3 voice-drafted units have measurable markup history; the rest predate the current snapshot names. Consistent with his claim, but three units prove nothing.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 1–112), recorded after he read Part A's numbers. Split out of chapter 4 as its own continuation. Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, and split long paragraphs. Delta notes: 2 (one fun fact; one check, the data point he invited). Nugito's passes: 0 so far. Raw transcript: `history/2026-11-22/` voice-raw snapshot.
+Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 1–112), recorded after he read Part A's numbers. Split out of chapter 4 as its own continuation. Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, and split long paragraphs. Delta notes: 2 (one fun fact; one check, the data point he invited). Nugito's passes: 1 (2026-11-29: "a single word" → "a thousand words" in the picture comparison, plus "Relatively."; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
