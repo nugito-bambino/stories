@@ -2,7 +2,7 @@
 
 Hello, hello, and welcome back, dear readers. It is I once more, Nugito Bambino. You're joining me as I *desperately* look for my phone, wallet and keys, so that I may go on a walkabout, record this chapter, then reward myself with a bagel.
 
-Have you ever had a jalapeño cheddar bagel? Bacon included. Everything toasted, of course. *Double* toasted, if they have the option.
+Have you ever had a jalapeño cheddar cream cheese bagel? Bacon included. The bagel's an everything (ofc, what other kind of bagel is there, really?). All toasted, of course. *Double* toasted, if they have the option.
 
 You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through. Unfortunately, that's why it's a treat, only for the best of days and occasions.
 
@@ -58,7 +58,7 @@ The second is that freehand talking, pure verbal improv, is doable but slow. It'
 
 So, from my perspective, the first three or four weeks were really heavy on voice drafting for that first pass. The last few weeks have been pretty heavy on generation. I don't think I'd done a voice draft since early November, until now, later in November, just before Thanksgiving, for these companion pieces.
 
-During that stretch I still got a lot of drafting done, and content I liked. I think I wrote almost all of the Tanya the Evil Star Wars story that way. It helped that I was pulling from original characters I had voice drafted in other stories, which gave me a good baseline.
+During that stretch I still got a lot of drafting done, and content I liked. But a lot of it came from generation. I think we wrote almost all of the Tanya the Evil Star Wars story that way. It helped that I was pulling from original characters I had voice drafted in other stories, which gave me a good baseline.
 
 ## When generation works, and when it doesn't
 
@@ -66,7 +66,7 @@ What I found is that when you don't have those first few chapters to lean on, ge
 
 One example I'm working on is an MCU Spider-Man story where I'm writing Harry Osborn. Harry doesn't have a lot going on in canon, but I have a really clear picture of who I want him to be.
 
-He's dry. He's not a bad guy, but he's definitely walking the line of villainy: devilish, lawful evil. But he's also a teenage boy. There are all these little things about him. Then you have your classic Spider-Man, or whoever we end up using. I was leaning toward a Penny Parker build, playing with the trope to make it not romantic. Certainly not in the first few arcs, and never before 18.
+He's dry. He's not a bad guy, but he's definitely walking the line of villainy: devilish, lawful evil. But he's also a teenage boy. There are all these little things about him. Then you have your classic Spider-Man, or whoever we end up using. I was leaning toward a Penny Parker build, playing with the trope to make it not romantic. Certainly not in the first few arcs, and never before 18, so I never breach any site's terms and conditions.
 
 I'm writing that one just because I think it would be cool. I really like writing things where you can have an explainer, or almost a fun research statement. For example, I have an entire fighting doctrine for how characters like Viltrumites or Kryptonians *should* fight. I researched it extensively, and I'm pretty confident it's the right answer. But that's not fun to read about. It's fun to read somebody actually *using* it in the middle of a fight.
 
@@ -74,13 +74,13 @@ Same here. I want to write about the different styles of AI: what tokens are, an
 
 The difference was striking. With the Tanya arc, I had a clear picture and clear things to pull from, and the zettels could all populate. It was workable. Not great, and not as good as I felt I could do with voice drafting, but it got all the beats down in ways I enjoyed.
 
-With Harry, it was almost two days of "What the fuck is going on? Why is none of this sounding right?" Some of it appealed to me enough that I didn't want to toss the whole thing. So I kept cutting it up and reshuffling it to try to make it work. Eventually I just said, "Okay, I'm going to have to walk this out," having read the chapter a few times.
+With Harry, it was almost two days of "What the fuck is going on? Why is none of this sounding right?" Some of it appealed to me enough that I didn't want to toss the whole thing. So I kept cutting it up and reshuffling it to try to make it work. Eventually I just said, "Okay, I'm going to have to talk this out," instead of banging my head against the wall.
 
 ## So, who does what?
 
 In terms of sheer output, words on the page, it has to be *overwhelmingly* Delta. That's their whole job. They're the typist for everything I do.
 
-It gets harder if you ask a different question: how long are my transcripts compared to the final chapters? Or: how much total typing has each of us done in the repo, counting my talking as a kind of typing? Counting revision changes, and even ignoring those, all the background work? It's overwhelmingly Delta. That's the point.
+It gets harder if you ask different questions: how long are my transcripts compared to the final chapters? Or: how much total typing has each of us done in the repo, counting my talking as a kind of typing? Counting revision changes, and even ignoring those, all the background work? That last one's overwhelmingly Delta. That's the point.
 
 But the share that's Delta at the level of story decisions is much smaller. I still use them to balance ideas, narrow the problem, and give me options and recommendations, which I often go with. As a whole, though, the path of the story and the path of the characters stay firmly on the author's end. An LLM can answer those questions once you've already narrowed them down. It struggles *tremendously* to answer them and write well inside one command chain, and the more factors there are, the tougher it gets.
 
@@ -100,7 +100,7 @@ But here's the real check: is the writing actually better than what people call 
 
 ## AIs are dogs
 
-I don't know if anybody had dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
+I don't know if anybody had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
 
 The early ChatGPTs were Chihuahuas, or King Charles spaniels: super fun and energetic, running around, and then they piss on your carpet. You really want to ignore it, because Mom's coming home, and you know it's your fault. You were hyping the dog up a little too much, and she's going to yell at you about it. On the flip side, if you just turn the curtain over it, maybe Mom doesn't notice until later, and then she thinks *she* was the one who wasn't watching the dog. So that's a whole thing.
 
@@ -148,4 +148,4 @@ Before that, decisions happened inline: typed into the terminal, which the repo 
 **Bottom line.** By typing: Delta, overwhelmingly. By what he put in directly: about a quarter. By decisions: the records are thin, and this chapter is his account of them.
 
 ## Delta's edit log
-Cleaned from dictation (2026-11-22, "Companion 4 initial.m4a", first take). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Nogito" → Nugito, "chat cheapy teas" → ChatGPTs), cut the asides to Delta ("this one got ramble"), and moved the Harry Osborn passage under its own heading, since he asked whether it fit here. The "What the logs show" section is Delta's, counted from the repo. Delta notes: 2. Nugito's passes: 0 so far. Raw transcript: `history/2026-11-22/1109_voice_voice-raw/transcript.md`.
+Cleaned from dictation (2026-11-22, "Companion 4 initial.m4a", first take). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Nogito" → Nugito, "chat cheapy teas" → ChatGPTs), cut the asides to Delta ("this one got ramble"), and moved the Harry Osborn passage under its own heading, since he asked whether it fit here. The "What the logs show" section is Delta's, counted from the repo. Delta notes: 2. Nugito's passes: 2 (the second, 2026-11-29: the bagel order, a few wording fixes such as "walk" → "talk"; polished for spelling and punctuation only). Raw transcripts: `history/2026-11-22/1109_voice_voice-raw/transcript.md`.
