@@ -9,6 +9,10 @@
 > **Material** (ATLA ch090, first pass, 8 November): "That one doesn't move. Dad taught me on the boats. Keep it over your shoulder… Left shoulder. For going east."
 >
 > **The catch** (a review, 22 November): "Dad's star is the wrong pole. A South Pole sailor never sees the north's fixed star: it stays below the horizon at home." The continuity pass checks against the story's own notes and earlier chapters, so real-world astronomy wasn't anyone's job. The fix is still waiting on your answer.
+>
+> **Two fresh ones, from this guide itself** (28 November):
+> - ch060's scaffold said the "Dornish lady" scene still had "something moved behind his eyes" and five "Not X. Not Y." hits. Checked against the files during cleanup: wrong scene name, and today's lint finds one hit and no "behind his eyes." Delta's own material, wrong twice.
+> - In the terminal, Delta told you Martin called his characters "my children." The lookup for ch100's Delta note couldn't find that line, so it never went in. Model memory said it with full confidence.
 
 <!-- answer -->
 

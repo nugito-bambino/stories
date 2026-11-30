@@ -1,0 +1,11 @@
+who: claude
+what: scaffold
+why: "Added two fresh Delta errors from 28 Nov to question 1's material"
+when: 2026-11-30 00:07 UTC
+files: [edits.md, draft.md]
+pipeline_version: n/a
+skills_git: e47a1682
+parent: 2026-11-23/0448_claude_scaffold
+lint_tics: 2
+words: 852
+watchlist_hits: 0
