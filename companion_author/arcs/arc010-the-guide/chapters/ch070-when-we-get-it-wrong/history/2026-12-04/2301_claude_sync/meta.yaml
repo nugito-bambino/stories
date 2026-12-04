@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Sync ch070 (typed answers, Nugito's read, 5 Nugito notes, 9 Delta notes)"
+when: 2026-12-04 23:01 UTC
+files: [draft.md, edits.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-12-04/2301_nugito_nugito-markup-2
+lint_tics: 2
+words: 6521
+watchlist_hits: 0

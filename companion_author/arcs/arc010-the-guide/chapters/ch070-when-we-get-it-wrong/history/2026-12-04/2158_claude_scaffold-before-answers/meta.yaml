@@ -1,0 +1,11 @@
+who: claude
+what: scaffold-before-answers
+why: 'Scaffold state before slotting the typed answers'
+when: 2026-12-04 21:58 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: d919c148
+parent: 2026-12-04/2158_nugito_typed-raw
+lint_tics: 2
+words: 852
+watchlist_hits: 0
