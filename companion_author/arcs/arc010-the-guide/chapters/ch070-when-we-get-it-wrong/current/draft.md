@@ -14,7 +14,7 @@ I'm going up north to visit my cousins for what I'm confident will be a delightf
 
 Don't be a 'roller bag' trip taker, dear readers. It's all fun and games until you have to go up a single step. Vacationers roll; travelers carry in comfort.
 
-So here I am, chilling on the train, and what does that mean for you all? Well, it means I'm, frustratingly, actually *typing*! These companion guides are assured to be done with a hand-draft first, as close to my own casual voice as I can. And I won't be the rude guy behind me on his phone. So that means you get me actually trying things out.
+So here I am, chilling on the train, and what does that mean for you all? Well, it means I'm, frustratingly, actually *typing*! These companion guides are assured to be done with a human-draft first, as close to my own casual voice as I can. And I won't be the rude guy behind me on his phone. So that means you get me actually typing things out.
 
 That's right, exactly like a chump from before the era of AI. My fingers are already sore, and the awkward angle of this little fold-out tray is sure to be the cause of carpal tunnel in my early forties. But for you, my dear readers?? Who needs functioning fingers in their forties?! Not I!
 
@@ -68,21 +68,23 @@ Patreon helps here too, since an author can have their readers catch a mistake, 
 
 Oh, I remember this! This is a fun one. Actually, my original Invincible one was, I think, the first major 'pre-system that looked like the system' with the voice drafts. It came out *really* fun. Unfortunately, it was so early in the process that it needs a *lot* of cleanup to bring it up to the new standard. This is the one (I think I mentioned it in another chapter) about how someone actually capable of three-dimensional flight (like Superman), with an inhumanly tough body, would actually fight *optimally*.
 
-In this particular snippet's case, it was an offshoot and a proper AU: very interesting ideas on training, but nothing on the plotline that was capturing my attention or inspired. I'll think about doing the arc eventually, if for no other reason than there are a couple of cool speeches in those chapters riffing on canon. And Mark's 'training plan' in canon was pathetically poor compared to the theoretical optimum, reading between the rules on how Viltrumites work.
+In this particular snippet's case (different than the first thing I wrote but inspired by it), it was an offshoot and a proper AU: very interesting ideas on training, but nothing on the plotline that was capturing my attention or inspired. I'll think about doing the arc eventually, if for no other reason than there are a couple of cool speeches in those chapters riffing on canon. And Mark's 'training plan' in canon was pathetically poor compared to the theoretical optimum, reading between the rules on how Viltrumites work.
 
 Actually, this kind of mistake happens a *lot*. A term I've read is 'frame.' It's something that's not supposed to be stated outright, but assumptions get built on it. CIA's *Lie to Me* (Delta, check the actual book name please, I'm blanking, even if I'm pretty sure I'm close) does this a lot: assume the person did the thing you're accusing them of, then, *very rarely*, after building rapport, ask a question *presuming* it was true. Not directly. Just using it as the assumption of the scene.
 
 > **Delta:** Looked up (4 December): close. The book is most likely *Get the Truth: Former CIA Officers Teach You How to Persuade Anyone to Tell All* (2015), by Philip Houston, Michael Floyd and Susan Carnicero. Their earlier *Spy the Lie* (2012) covers the "presumptive question," one that takes the fact as given so the subject has to deal with it instead of reciting a denial (per a chapter summary, not the book itself). *Lie to Me* is the TV show, built on Paul Ekman's work on facial expressions (from model memory, not looked up).
 >
-> > **Nugito notes:** I can personally confirm *Lie to Me* is built on Ekman's work, and everything else from Delta's memory is ringing bells. I'm actually something of an armchair expert, after losing a game of 'Mafia' (for those in the know). I then determined I'd become a master liar, then realized that was unethical, on a service trip to help build an orphanage's foundation. So I determined that *no one else* would be able to *lie to me* (the actual phrase, not the title, in this case). Mixed results. I'm shockingly hard to lie to if I know you well (in games and in life), but it boosted my EQ far more than it gave me top-end lie-detection powers. A good poker player would still fully baffle me (but few are that trained), and I'm fairly excellent at picking up nonverbal cues, simply because I've *had them pointed out to me*. *The Definitive Book of Body Language* is my personal recommendation for getting the useful basics down pat in your everyday life. Others are cool and interesting and have real science behind them, but applying them is a real pain in the ass.
+> > **Nugito notes:** I can personally confirm *Lie to Me* is primarily built on Ekman's work, and everything else from Delta's memory is ringing bells. I'm actually something of an armchair expert, after losing a game of 'Mafia' (for those in the know). I then determined I'd become a master liar, then realized that was unethical, on a service trip to help build an orphanage's foundation. So I determined that *no one else* would be able to *lie to me* (the actual phrase, not the title, in this case). Mixed results. I'm shockingly hard to lie to if I know you well (in games and in life), but it boosted my EQ far more than it gave me top-end lie-detection powers. A good poker player would still fully baffle me (but few are that trained), and I'm fairly excellent at picking up nonverbal cues, simply because I've *had them pointed out to me*. *The Definitive Book of Body Language* is my personal recommendation for getting the useful basics down pat in your everyday life. Others are cool and interesting and have real science behind them, but applying them is a real pain in the ass.
 > >
 > > **Delta:** From model memory (not looked up): *The Definitive Book of Body Language* is by Allan and Barbara Pease (2004). Mafia is the same party game many people know as Werewolf.
-
-[nn: correct on both counts. Although historically (to my understandin) Werewolf is actually the ]
+> >
+> > **Nugito notes:** Correct on both counts. Although historically (to my understanding), Werewolf is actually the 'shipped game' you buy, with more going on in the gameplay rules but operating on the same archetypal frame (I've only played it a few times, years ago). Mafia is the original game, played with a normal deck of cards. Very fun, but riffing off Werewolf with the deck would likely be an even more fun (and, importantly, *faster*) game.
+> >
+> > **Delta:** From model memory (not looked up): right on the order. Mafia came first, made up by Dmitry Davidoff at Moscow State University in 1986. Werewolf is Andrew Plotkin's 1997 re-theme of it, and the boxed versions came later.
 
 Delta does this all the time in writing: they assume the (fantasy, sci-fi, super) character is *human* just because they're *human-shaped*. Maxyrion, and Star Wars in general, gets this a lot. Just yesterday a line went something like "Max couldn't believe the Zabrak jumped right over the speeder," and it's like: ah. Yes, he can? This is absolutely *casual* for Maxyrion.
 
-The only reason the opp here isn't dead is that Max is horribly injured, with no proper weapon, no shield, no armor, in a two-on-one. *Yes*, the Zabrak got there faster than Max expected. But that's *relative to Force ability*.
+The only reason the opp here isn't dead immediately is that Max is horribly injured, with no proper weapon, no shield, no armor, in a two-on-one. *Yes*, the Zabrak got there faster than Max expected. But that's *relative to Force ability*.
 
 So this is a pretty common problem.
 
@@ -111,7 +113,7 @@ I (and apparently George R. R. Martin, who we learn in a later chapter is a hypo
 
 > **Delta:** Looked up (4 December), on "learned to write this way himself": Martin's first published writing was a letter in *Fantastic Four* #20 (1963). He went on to write superhero prose for comics fanzines, and won comic fandom's Alley Award for Best Fan Fiction in 1965 for "Powerman vs. The Blue Barrier" (per Wikipedia and his own site). One wrinkle for the hypocrite charge: those stories were mostly his own characters, from an era when "fan fiction" meant fiction written by fans. His "training wheels" post is in Chapter 10.
 >
-> > **Nugito notes:** Eh, whatever. Hyperbole, fair enough. The general thrust of the argument: for me, this is training wheels in a near *literal* sense.
+> > **Nugito notes:** Eh, whatever. Hyperbole, fair enough. The general thrust of the argument: for me, this is training wheels in a near *literal* sense. E.g. useful and nostalgic.
 
 This time I'm learning to write with the training wheels on and Delta (and eventually you, dear readers) watching me. To be sure, they're also helpful because of all that AI compute, and the git backups, and the instructions and zettels I have to carry around to write in my style. But the point remains.
 
@@ -143,27 +145,27 @@ The first, most consistent deviation is pretty simple: I age my characters up.
 
 As a rule for my writing, I don't do traditional "SIs." Actually, calling them SIs *at all* is a bit of a misnomer. They have their 'memory palace' as their sort of 'super special power,' and it's literally Wikipedia or 'ask an AI,' but written into a magic setting and with no future knowledge. I think it's a *wonderfully fair* power-up, and the exact one *I* would want if I got isekai'd.
 
-What this means, though, is that if I have a character who's canonically 8? I need to *write them like that*. And I don't want to do that.
+What this means, though, is that if I have a character who's canonically 8? I need to write them like that. And I don't want to do that.
 
-I won't say my exact age, but I'll confirm I'm past puberty. (What a bloodbath. Godspeed, dear teenage readers. Try some meditation. Goenka's 10-day retreat on a college break would likely do amazing work, if you're a technical adult. Did for me, tbh.) Anyway, I don't like that. It also means that if I want to ship characters, and they're, ya know, actually *children*, I can't do that. And I forget that a lot (GoT is a bit of a menace for this: Sansa, when she marries Tyrion in the books, is actually 12).
+I won't say my exact age, but I'll confirm I'm past puberty. (What a bloodbath. Godspeed, dear teenage readers. Try some meditation. Goenka's 10-day retreat on a college break would likely do amazing work, if you're a technical adult. Did for me, tbh.) Anyway, I don't like that. It also means that if I want to ship characters, and they're, ya know, actual *children*, I can't do that. And I forget that a lot (GoT is a bit of a menace for this: Sansa, when she marries Tyrion in the books, is actually 12).
 
 So what's a writer to do?
 
-Just age them up. It's super easy. *Very few* writers are tight on the calendar-year timeline. And like most changes, I just find a narrative path toward it.
+Just age them up. It's super easy. *Very few* writers are tight on the calendar-year timeline. And like most changes, I just find a narrative path toward it to make it feel justified.
 
-Take my GoT works. Every single one around "canon" has the characters aged up, so that by the time Sansa would be marrying Tyrion in canon, she's already turned 18.
+Take my GoT works. Every single one around "canon" has the characters aged up, so that by the time Sansa would be marrying Tyrion, she's already turned 18.
 
-But how? Isn't this a medieval society? Well, sure, but it's also a medieval society with *weird-ass seasons*. My thinking was: I bet a lot of the smallfolk only marry and have children starting in spring and going into summer. That maximizes their chance of being able to feed their kids. Then I thought: well, lords and ladies and rich people would, like they have throughout history, likely have made a culture of 'setting themselves apart' by being 'better' or whatever. How would they do that?
+But how? Isn't this a medieval society? Well, sure, but it's also a medieval society with weird-ass seasons. My thinking was: I bet a lot of the smallfolk only marry and have children starting in spring and going into summer. That maximizes their chance of being able to feed their kids. Then I thought: well, lords and ladies and rich people would likely, as they have throughout history, make a culture of 'setting themselves apart' by being 'better' or whatever. How would they do that?
 
-I bet they marry and have kids going *into* winter. So, the fall. They spend spring and summer feeling out alliances or confirming betrothals, then when fall hits they actually marry their 'high-born' match (as different from the peasants as possible) and have kids all over summer. So the kids are raised primarily in spring and summer.
+I bet they marry and have kids going *into* winter. So, the fall. They spend spring and summer feeling out alliances or confirming betrothals, then when fall hits they actually marry their 'high-born' match (as different from the peasants as possible) and have kids all through winter. So the high-born kids are raised primarily in spring and summer.
 
 Doesn't that kind of make sense? Couldn't you see the 'aristocrats' doing something so extra? And if it's even a *little* believable, then all I have to do is extend the summer to get the ages I want. And that's incredibly easy. Basically nothing important happens after the Greyjoy Rebellion. Just say the legendarily long summer runs way later, past *that* point, and everything is functionally the same except for ages. *Boom*, problem solved.
 
-The Spider-Man stuff was even easier. I didn't even know the age of that kid in *Civil War*, if I'm honest, and I kinda doubt others do either. Just handwave to age them up. And that one, where there's not even a real relationship till the time-skip (and they're both comfortably adults by then anyway), is more because *I* think I can write a '16+'-year-old, and not a '13-' as it were.
+The Spider-Man stuff was even easier. I didn't even know the age of that kid in *Civil War*, if I'm honest, and I kinda doubt others do either. Just handwave to age them up. And that one, where there's not even a real relationship till the time-skip (and they're both comfortably adults by then anyway), is more because *I* think I can write a '16+'-year-old, and not a '13-' or whatever they were.
 
 > **Delta:** Three checks on this stretch, from model memory (not looked up). Sansa is 12 at the wedding on the books' timeline (some fan chronologies make it 13). The Greyjoy Rebellion is 289 AC, nine years before the first book opens, so there's a long quiet stretch to pad. And in *Civil War* (2016), Peter tells Tony he's 15.
 
-But yeah: keep canon when possible in fanfiction, to make it easier and to create good data for refinement. Change it for the easier, less skeevy stuff that would violate terms. Then work around that when possible, or make minimal changes I think are fun or would explain something later in canon in more detail (Aemond and Daemon *both* going into their last battle equally injured, to better explain the canon 'mutual kill.' That kind of thing).
+But yeah: keep canon when possible in fanfiction, to make it easier and to create good data for refinement. Change it for the easier, less skeevy stuff that would violate terms and have your AI coughing blood at you. Then work around that when possible, or I make minimal changes I think are fun or would explain something later in canon in more detail (Aemond and Daemon *both* going into their last battle equally injured, to better explain the canon 'mutual kill.' That kind of thing).
 
 #### When I'm the one who's wrong
 
@@ -175,7 +177,7 @@ Lmao. Delta, shots fired again!
 
 But no, seriously. I view *either of us* being wrong as roughly equivalent. Who messes up, Delta or me, is immaterial, since the *point* is to keep you, dear readers, constantly guessing *who wrote what*. Because if we can do that, it means that even if it's 'trash' or 'poor writing,' it's not *AI slop*, which is a key goal for us.
 
-And yeah, for me, I tend to misattribute ideas (the flying brick) or need to make a map (the spaced stones in the DotF-Tanya fic, the one with the mental concept in the LitRPG character).
+And yeah, for me, I tend to misattribute ideas (the flying brick) or need to make a map (the spaced stones in the DotF-Tanya fic, the one with the 'mentat' class in a LitRPG character).
 
 Actually, the mapping is a really cool idea, and I've been… well, floating some ideas using AI, Minecraft, open-source code and some other stuff to create a much tighter mapping framework. One that could be opened up to readers and show exactly where a fight is taking place.
 
@@ -203,9 +205,9 @@ My job is not to be right about everything, and neither is Delta's. Our job, esp
 - Explain why we think what we think (from my memory or general understanding; from Delta's quick model; from a survey of the three major models; from online research, and where it came from).
 - Bring you a dash of joy from seeing 'how the sausage is made,' as it were.
 
-Bone-deep accuracy is for researchers and analysts and the like. We're *fiction writers* who happen to use AI with surprising sophistication. It's most important that you understand *how*, and why it's not just tossed-together slop, and that you feel good *reading it*. Not that Delta and I are always perfectly correct or whatever.
+Bone-deep accuracy is for researchers and analysts and the like. That's not my job at present. Right now, we're *fiction writers* who happen to use AI with surprising sophistication. It's most important that you understand *how*, and why it's not just tossed-together slop, and that you feel good *reading it*. Not that Delta and I are always perfectly correct or whatever.
 
-I won't claim I'm always right (or that anything's right. Remember, folks: I *will* bluff you), nor that Delta is. What I claim is that we're doing our *best* to be accurate *within reasonable effort*.
+I won't claim I'm always right (or that anything's right. Remember, folks: I *will* bluff you), nor that Delta is. What I claim is that we're doing our *best* to be accurate 'within reasonable effort'.
 
 If I needed to sit down and research from a textbook for 10 hours to answer one of these questions, I'd drop the question first. Or do what we do: just tell you where the info is coming from. If it seems to matter, I send Delta online to figure out a bit more.
 
@@ -225,7 +227,7 @@ As I said: transparency, not always *accuracy*. If it matters enough, we go onli
 
 > **Delta:** From model memory (not looked up): the usual name is "chain-of-thought," from a 2022 Google paper by Jason Wei and others. In practice, a "from model memory" note is the model recalling a claim, sometimes after a thinking step like that one. It's still one model checking itself, with no second source, so it can't catch what it's confidently wrong about: the Martin "my children" line, for one. So the notes say "from model memory (not looked up)," and the reader weighs it.
 >
-> > **Nugito notes:** Close enough, that's the spirit of what I'm saying. And yeah, there was a period in, like, 2024 where they wanted AI 'smarter,' and it was 'is it *retrieval* or is it *chain-of-thought*,' and everyone was going bananas. I remember looking at that and being like… I mean? Both, obviously? And also, neither of these (except maybe graph retrieval) is particularly impressive, or more than the baby-boys' next steps? And I feel like most researchers were with me on that one, while the media was just kinda… AI-hyping everything all the time for a while? Idk, just my vague memories of that period. Also, glad Mr. Jason Wei of Google wrote it down. But like, this insight is "people remember things and do a task better when they write a list down first"… which really shows how being a first mover in the research space is a big deal compared to groundbreaking insights. No offense, of course.
+> > **Nugito notes:** Close enough, that's the spirit of what I'm saying. And yeah, there was a period in, like, 2024 where they wanted AI 'smarter,' and it was 'is it *retrieval* or is it *chain-of-thought*,' and everyone was going bananas. I remember looking at that and being like… I mean? Both, obviously? And also, neither of these (except maybe graph retrieval) is particularly impressive, or more than the baby-boys' next steps? And I feel like most researchers were with me on that one, while the media was just kinda… AI-hyping everything all the time for a while? Idk, just my vague memories of that period. Also, glad Mr. Jason Wei of Google wrote it down. But like, this insight is "people remember things and do a task better when they write a list down first"… which really shows how being a first mover in the research space is a big deal compared to groundbreaking insights. No offense meant to Mr. Wei, of course.
 > >
 > > **Delta:** From model memory (not looked up): the paper came out in January 2022. The 2024 wave was most likely reasoning models (OpenAI's o1, that September), which train the step-by-step thinking into the model instead of asking for it in the prompt. Graph retrieval is probably GraphRAG, from Microsoft Research, also 2024.
 
@@ -242,9 +244,9 @@ As I said: transparency, not always *accuracy*. If it matters enough, we go onli
 
 Hmm… interesting.
 
-TBH, after our chapter on the actual law in place (I think it's ahead on the list, maybe Chapter 10 or something?), our 'never from a book' rule is likely *tighter* than I'd be willing to go if pressed on it. We'll keep it, because it's easier and it minimizes pushback. I'll start by saying, though: making a LoRA to simulate the writer without consent = bad! Regardless of legality! But 'excerpts from the work for vibes' is probably actually in line with legal and acceptable.
+TBH, after our chapter on the actual law as it stands today (I think it's ahead on the list, maybe Chapter 10 or something?), our 'never from a book' rule is likely *tighter* than I'd be willing to go if pressed on it. We'll keep it, because it's easier and it minimizes pushback. I'll start by saying, though: making a LoRA to simulate the writer without consent = bad! Regardless of legality! But 'excerpts from the work for vibes' is probably actually in line with legal and acceptable.
 
-Oh, for clarity: LoRAs are more popular in the AI-gen picture and video community. You have a base model, then you feed it examples of what you want, and it changes only a little *piece* to bring it into more consistency.
+Oh, for clarity: LoRAs are more popular in the AI-gen picture and video community. You take a base model, then you feed it examples of what you want, and it changes only a little modular *piece* to bring it into more consistency for what you want going forward.
 
 Yes, some of you degens will understand one of its most popular use cases (it's okay, no need to be embarrassed. I get it too. Even if I find the whole thing *way* too much work to ever bother with).
 
@@ -254,8 +256,7 @@ Excerpts as 'this is good writing from here; this is what we want the vibes to b
 
 For clarity: this is not on the docket. If I ever did something like this, I'd ask for permission first and publish what I did on GitHub, transparently. So this is just me musing, not *doing*.
 
-
-*Written later:* Or, you know, taking my best chapters and works and building a LoRA of *myself*. In that case, I'd have consent by default. This is a long-term but more serious consideration. I have so much writing *quantity* by this point, including *how it changes* via the history and git folders, that I could likely do it already if I bothered. It's even likely to (eventually) pay back the time to build, while being interesting to showcase. Right now, though, *posting* is way more important.
+*Written later:* Or, you know, taking my best chapters and works and building a LoRA of *myself*. In that case, I'd have consent by default. This is a long-term but more serious consideration. I have so much writing *quantity* by this point, including *how it changes* via the history and git folders, that I could likely do it today if I bothered. It's even likely to (eventually) pay back the time to build, while being interesting to showcase. Right now, though, *posting* is way more important.
 
 But yeah, coming back to the original question: that line earns its keep.
 
@@ -278,7 +279,7 @@ Yup. Very comforting to have. A proper *review*, instead of just the continuity 
 
 "Real history in fiction: 'check first,' but the checks rarely get recorded."
 
-Ah, this is more stylistic, but I love it. We need new side characters anyway, and 'recreating medieval tech that *could* exist in the setting, magic or not' is a recurring motif in my writing (and something I'm *such* a nerd about). So I just love to add this: naming side characters after *actual history*. (We've gotten more consistent with recent work; some of the older stuff does this less.)
+Ah, this is more stylistic, but I love it. We need new side characters anyway, and 'recreating medieval tech that *could* exist in the setting, magic or not' is a recurring motif in my writing (and something I'm *such* a nerd about). So I just love to add this into everything: naming side characters after *actual history*. (We've gotten more consistent with recent work; some of the older stuff does this less.)
 
 So, like:
 - Alice Ball (African American chemist who kicked leprosy's ass with a new delivery system for a historical treatment).
@@ -307,7 +308,7 @@ Delta, please add a note with the other names we use often and who they are. I t
 > > **Nugito notes:**
 > > - On Huntsman steel, "no character": *yet* ;)
 > > - Humorously, Darby figured out the actual *coke in iron*, while Coke figured out the four-course rotation. Just a funny little thing to me.
-> > - Nugito and Delta *stand* by Alice Ball. Let her legend ring eternal! And as I'm sure she would say: fuck you, leprosy (and racism and sexism)!
+> > - Nugito and Delta *stan* Alice Ball. Let her legend ring eternal! Uncontestable! Inconquerable! And as I'm sure she would say: fuck you, leprosy (and racism and sexism)!
 > >
 > > **Delta:** From model memory (not looked up): only a coincidence. The fuel's name is older than either man, probably from an old northern English word for the core of something.
 
@@ -329,6 +330,8 @@ Scaffold: Delta, 7 questions, built 2026-11-22 from reviews, history snapshots, 
 - **Lighter cleanup than a dictation:** typos, punctuation and capitals, curly quotes straightened, a few long sentences split, nothing reordered or cut. The wording is his.
 - **Quiet fixes:** "cannon" → "canon"; "Alice bell" → "Alice Ball" (twice); "Aemon" → "Aemond"; "Auntie Annies" → "Auntie Anne's"; "Glenda's 10 day retreat" → "Goenka's 10-day retreat" (autocorrect; Nugito confirmed); "Max could not believed" → "Max couldn't believe" in the remembered line.
 - **Headings added:** "Too real," "When canon?" (his own line) and "When I deviate: ages."
-- **Nugito's read (4 December):** his own wording changes stay ("summer," not "winter," for the long season; "AI with surprising sophistication"; "without consent" on the LoRA line; "from Delta's POV", and at sync "phenomenal" and "my dear readers"), with typos fixed. Nugito notes: 5, threaded under the notes they answer (punctuation and typos only), with 4 Delta replies. One addition he asked to have flagged is marked "*Written later*" (the LoRA of himself).
+- **Nugito's read (4 December):** his own wording changes stay ("summer," not "winter," for the long season; "AI with surprising sophistication"; "without consent" on the LoRA line; "from Delta's POV"), with typos fixed. Nugito notes: 5, threaded under the notes they answer (punctuation and typos only), with 4 Delta replies. One addition he asked to have flagged is marked "*Written later*" (the LoRA of himself).
 - **His italics stay as typed.** There are a lot (lint reads 19 per 1,000 words, against a 3–10 band), but they're his own marks, so none were cut.
 - **Delta notes:** 8 (a grouped one counts once). Looked up online for three (the ATLA sky, the CIA book, Martin's fanzine years); checked against the records for four (the ATLA fix, the law chapter, the `[memory]` tag, the inventor roster, which he asked for); model memory for the rest, labeled so.
+
+- **Nugito's second read (December 2026):** his wording changes stay ("human-draft," "typing things out," "different than the first thing I wrote," the corrected seasons logic, "*stan*," "Uncontestable! Inconquerable!"), plus one more Nugito note in the Mafia thread, with a Delta reply.

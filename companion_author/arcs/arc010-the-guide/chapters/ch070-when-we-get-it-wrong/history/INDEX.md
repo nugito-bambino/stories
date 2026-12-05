@@ -13,3 +13,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-04 22:49 · claude · companion-polish-2 · 6501w · Nugito's read: 5 Nugito notes threaded, 1 written-later addition, typos · `2026-12-04/2249_claude_companion-polish-2`
 - 2026-12-04 23:01 · nugito · nugito-markup-2 · 6521w · Two word changes before sync · `2026-12-04/2301_nugito_nugito-markup-2`
 - 2026-12-04 23:01 · claude · sync · 6521w · Sync ch070 (typed answers, Nugito's read, 5 Nugito notes, 9 Delta notes) · `2026-12-04/2301_claude_sync`
+- 2026-12-05 04:32 · nugito · nugito-markup · 6635w · Nugito's read-through, ch010-ch070 (Dec 2026) · `2026-12-05/0432_nugito_nugito-markup`
+- 2026-12-05 04:34 · claude · sync · 6723w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
