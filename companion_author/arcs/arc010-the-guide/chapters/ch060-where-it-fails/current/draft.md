@@ -36,7 +36,7 @@ The term itself comes from a lint roller. If you've ever had dogs or cats, you g
 
 So the name, as I understand it, comes from that. And a lint roller for prose is so funny. It's *so* funny when you have agents going at writing.
 
-Quick detour on how I work with agents. I use code tools: the command line, writing right in the terminal.
+Quick rehash on how I work with agents. I use code tools: the command line, writing right in the terminal.
 
 And I recently added something. I used to do tags, but it got messy, and I hated hitting the shift key for brackets (I told you that in an earlier chapter). So now I write little "nn" notes, for Nugito notes, right inside chapters and scenes. I can leave a bunch at once. I'm not sure I rolled that into a new version yet, because the polish pass might just treat them as something to clean up. They almost need their own section, because polish needs to be quick for me to read through. Delta, make a note of that.
 
@@ -56,6 +56,10 @@ Stock body language: "hadn't known was clenched," "wasn't quite a laugh," "somet
 
 Machine vocabulary and default names. Delve, tapestry, testament to, palpable. "Shelf" is a big one that's unlisted. I sometimes leave it, because it can work for one character. Fay does it a bit. Elara, Kael, Lyra, Seraphina. Some of these aren't terrible. And "a clean report doesn't make prose good; a dirty one reliably predicts heavy markup." Yeah, that's all true.
 
+*Written later:* Side-character names are even easier now: we use real historical inventors whenever possible. It's next chapter, I think? Or another one? Whatever. Point is, that's the new default, which is both fun *and* educational, hehe.
+
+> **Delta:** Checked against the records: it's the next chapter, near the end of Chapter 7, with the roster of names in use so far.
+
 These are so funny. I hate them so much. They're so *obvious*. "Not X, not Y, Z." He's not tall. He's not fast. He wins. The words don't even logically connect. They *almost* connect. They sound like they could.
 
 If someone said them to you out loud, and you were thinking more about their body language and vibes than their words, they might make sense. But when you're reading, all you have is the text in front of you. Even if it's subconscious, you're tracking whether it makes sense. And it never quite does.
@@ -72,7 +76,7 @@ Why do I think a model leans on the same handful of moves? I think this is reall
 
 Large language models work through a specific subset of machine-learning techniques. If you're this deep in the companion guide, you've probably watched the YouTube explainers, so here's a quick refresher. They break text into tokens, make little arrays for them, and predict the next token.
 
-If you're really deep into it, you might know that the thing that made all this possible (I think I mentioned it before) was attention. It's basically its own array, where you can start telling apart the bank of a river from the bank where you deposit your money. That's the famous example. It was built for translation software, and it's really good at that. Then GPTs grabbed hold of it.
+If you're really deep into it, you might know that the thing that made all this possible (I think I mentioned it before) was attention. It's basically its own array, where you can start telling apart the 'bank' of a river from the 'bank' where you deposit your money. That's the famous example. It was built for translation software, and it's really good at that. Then GPTs grabbed hold of it.
 
 As I understand it, GPTs are end-to-end. You give the model the weight at almost every step of the process, then grade it on the output. The interior parts don't have to make sense. You don't need to know exactly why it did a thing, or even *approximately* why. You just need to confirm the output works relative to your input. It's a big old black box.
 
@@ -94,7 +98,7 @@ That's interesting, because models tend to work better when complex language get
 
 And one reason models sometimes work better saying more with fewer tokens is that they're penalized for length. Somewhere in there, some engineer has priced out some coefficient, some cost, and told it, "Say less."
 
-Say you ask who won the Super Bowl in 2008. One answer is "Team X beat Team Y," with the score. Another is "What an excellent question! That's totally awesome that you asked. In fact, I really think this is super smart." And *then* it gives you the right answer. Technically correct. Which one does the engineer want to lean toward? The short one.
+Say you ask who won the Super Bowl in 2008. One answer is "Team X beat Team Y," with the score. Another is "What an excellent question! That's totally awesome that you asked. In fact, I really think this is a super smart thing to ask." And *then* it gives you the right answer. Technically correct. Which one does the engineer want to lean toward? The short one.
 
 So there tends to be some cost on tokens you don't strictly need. It's light. You can't distort the model around it. But across almost every big, well-researched model, you can presume somebody made sure it doesn't vomit twenty pages at you, even if it's never technically wrong at any single point.
 
@@ -138,9 +142,9 @@ This character is following the path of the Mentat, for anybody who knows. We ta
 
 A lot of people want to write a very particular kind of space opera, with a restriction on the tech. A common way to get there is to have an AI uprising that forces everyone to never use computers, or something close. Warhammer 40K does this as well, with "abominable intelligences." (It was tough to say "abominable" for a second there. Hopefully Delta can hear it.)
 
-*Dune*'s solution is really quite clever. Herbert takes some Eastern philosophies and practices to a logical extreme, which is cool, because some of it is surprisingly doable. Could I do it? No, not really. But could a child be raised in a properly engineered program? Not some horrible testing-children thing. Just taught it the way somebody might be taught a class in school. Yeah, kind of. Especially the thing everybody *should* be taught in school: the method of loci, the memory stuff.
+*Dune*'s solution is really quite clever. Herbert takes some Eastern philosophies and practices to a logical extreme, which is cool, because some of it is surprisingly doable. Could I do it? No, not really. But could a child be raised in a properly engineered program? Not some horrible testing-children experimental thing. Just taught it the way somebody might be taught a class in school. Yeah, kind of. Especially the thing everybody *should* be taught in school: the method of loci, the memory stuff.
 
-My point is, that kind of character, critical and analytical, thinking in Mentat terms, is going to be *specific* in his mind. But what he says out loud is going to be shaped by his situation. He thinks in raw numbers, and what comes out can be very different. That contrast is part of the scene, and it needs to be captured.
+My point is, that kind of character, critical and analytical, thinking in Mentat terms, is going to be *specific* in his mind. But what he says out loud is going to be shaped by his situation. He thinks in raw numbers, but what comes out can be very different. That contrast is part of the scene, and it needs to be captured.
 
 > **Delta:** From model memory (not looked up): the ban is *Dune*'s Butlerian Jihad ("Thou shalt not make a machine in the likeness of a human mind"), which is why Mentats exist. Warhammer 40K's term really is "Abominable Intelligence." And the method of loci is the memory palace, which readers of his memory-palace stories will recognize.
 
@@ -158,13 +162,13 @@ Oh, I was the one who deleted it? So funny. All right, let's see what I said. It
 
 The line that stayed: "father and daughter both scrunched their faces into a look of disgust." My note on the snapshot: "disgust, not fear." Yeah, that basically sums it up. Delta fired off a missed mark, and this happens all the time. I wouldn't even call it a lint problem. It's a character miss. It was misaligned between the characters and my end goal.
 
-Tanya is well known for her fight with Being X, who claims to be God. To anybody who's monotheistic, mad respect. I was raised in those traditions, but I'm not going to get into those discussions here. I'll just say this entity, as written in the anime, is absolutely not God in the traditional monotheistic sense. And Tanya is both a nonbeliever and a firm antagonist to it.
+Tanya is well known for her fight with Being X, who claims to be God. To anybody who's monotheistic, mad respect. I was raised in those traditions and feel honored to have been so, but I'm not going to get into those discussions here. I'll just say this entity, as written in the anime, is absolutely not God in the traditional monotheistic sense. And Tanya is both a nonbeliever and a firm antagonist to it.
 
 *Written later:* They're closer to "God" from Job's perspective, for those familiar with the story. God and the Devil make a bet, the Devil tests Job, and Job doesn't waver. But from *Job's* perspective, the Devil has what you could call the "power of God" over his life. He's *not* God, but he has that kind of free rein, granted to him in order to "test" someone. Being X has that kind of power, and very much ruins Tanya's life with it, while half saving it. Interesting themes there. 
 
-Both of them really hate anyone who claims to be such a thing. And both of them have stood in defiance of such creatures and not been broken by it. So fear is just entirely wrong. Disgust is closer to accurate.
+Both of them really hate anyone who claims to be such a thing. They are *adamantly opposed* to 'false idols', in their particular way. And both of them have stood in defiance of such creatures and not been broken by it. So fear is just entirely wrong. Disgust is closer to accurate.
 
-In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, Vitiate's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. Because of some of his special abilities, he never quite has his full Force presence in any one place.
+In Max's case, his father is Valkorion, who's possessed by Darth Vitiate. Going with the monotheistic theme, Vitiate's basically the Antichrist of Star Wars, and one of the most broadly powerful Force users ever, full stop. However, because of some of his special abilities, he never quite has his full Force presence in any one place.
 
 In my lore, Vaylin (Max's sister and the possessed Valkorion's daughter) tops the charts of any known Force user. Not necessarily the most dangerous or unbeatable, just in raw magnitude of Force potential. Darth Vitiate, in contrast, *is* the most dangerous. That's a little side note, but it's part of the scene.
 
@@ -172,7 +176,7 @@ In my lore, Vaylin (Max's sister and the possessed Valkorion's daughter) tops th
 
 > **Delta:** From model memory (not looked up): in Legends, Valkorion isn't a second person whom Vitiate possessed. It's the name and the body the Sith Emperor took on Zakuul (*The Old Republic*). Checked against the records, the story's notes call Max "the youngest child of Valkorion (Vitiate)," so the family tree holds either way.
 >
-> > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, not in control of his body) are human-shaped. Darth Vitiate was originally a "pure-blooded" Sith (a bit of a misnomer, with all the alchemy going on, but the technical term). Just in case you needed those details, like I felt the need to add.
+> > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, the one not in control of his body) are human-shaped. Darth Vitiate was originally a "pure-blooded" Sith (a bit of a misnomer, with all the alchemy going on, but the technical term). Just in case you needed those details, like I felt the need to add them.
 > >
 > > **Delta:** Looked up (the Valkorion and Eternal Empire articles on the Wookieepedia mirrors, checked 29 November 2026): he's right, and the note above is wrong. Vitiate took over the body of a human Zakuulan warrior named Valkorion and fully suppressed his mind, then ruled Zakuul under his name. The children of that body were biologically the human Valkorion's, with their Force strength from Vitiate. *Knights of the Eternal Throne* confirms the host was the original Valkorion.
 
@@ -196,15 +200,15 @@ If you ignore the deep lore, the core magic system is pretty nice. I like summon
 
 Which is what's happening here again. When you're writing a story, it rests on the back of the characters, the setting and the plot beats. Not on the back of the prose. And LLMs really struggle to tie those together when you give them big, complex instructions. You're stitching different things together, and they do this huge thing in one go and say, "Look, it's a single cloth." Yeah, I guess that's true.
 
-But without it, it takes forever to type things up and forever to write. And for serialists especially, you kind of need content. It's a meat-and-bones problem. You can be a little fatty on your words, a little meaty, because you're serving the meal to a reader, and you want them to enjoy it. You, dear reader, should enjoy this meal.
+But without it, it takes forever to type things up and forever to write. And for serialists especially, you kind of need content. It's a meat-and-bones problem. You can be a little fatty on your words, a little meaty, because you're serving a hot meal to the reader, and you want them to enjoy it. You, dear reader, should enjoy this meal.
 
-It doesn't need to be the absolute gourmet meal every time, for somebody putting out 3,000 words a drop and tying them into arcs. You're not writing Neil Gaiman. But you're also not writing trash. That's the dream: something people really enjoy, consistently.
+It doesn't need to be an absolute gourmet meal every time, for somebody putting out 3,000 words a drop and tying them into arcs. You're not writing Neil Gaiman. But you're also not writing trash. That's the dream: something people really enjoy, consistently.
 
 Delta can really help with the padding. But you don't want it tying everything to everything else, or it might trip over its own feet. You want it to walk cleanly. And you often have to clean up a lot of its stuff: "No, no, no. What is this character *thinking*?" You have to ask that question, because LLMs don't. They jump to the path of least resistance. So it's you who has to sit there and branch it out in your mind.
 
 Is this what Julian would say? (He's the MC there.) Is this what he'd say to Sun Wukong? How would he feel about it? What kind of character is he? And I'm like, oh, I actually know this. It's Julian. I wrote him.
 
-That's what makes the scene so fun. Julian is a very anxious guy who got tossed into a high-mortality death game by his jerk family. He's a little frustrated, but calm by nature, and since the scare Sun Wukong gave him, he's become a little *too* okay with this nonsense. So he's probably going to talk back. Yeah, I think that's right. But he's also going to realize he shouldn't have, and course-correct. And how's she going to react? She's going to *love* it. Sun Wukong is very chaotic.
+That's what makes the scene so fun. Julian is a very anxious guy who got tossed into a high-mortality death game by his jerk family. He's a little frustrated, but calm by nature, and since the scare Sun Wukong gave him, he's become a little *too* okay with this nonsense. So he's probably going to talk back. Yeah, I think that's right. But he's also going to realize he shouldn't have, and course-correct. And how's she going to react? She's going to *love* it. Sun Wukong is very chaotic and loves shit-stirring.
 
 Those examples all show the same thing. It's characters and settings and plots. You can add things. You can buff them and show off your world, because you're having fun, and you want the readers to have fun too. An LLM can be really good at a lot of things. But it struggles with those distinct connections that seem obvious on a read-through, unless you spell them out. The review pass covers part of this, but it might not catch that part. That's my job: figuring out which parts are the best.
 
@@ -224,7 +228,7 @@ So that's the answer, or something close to it. I think it keeps coming back bec
 
 "These are the failures the records say keep happening." Ooh, this is good. This is really interesting. Let me think about it before I even read the list.
 
-I think it's the stuff I already said: deep character connections, and how they get onto the page. You ask a little too much each time, and some of those decisions stack and carry through. So: character and setting lore, and expanding those to be properly good.
+I think it's the stuff I already said: deep character connections, and how they get onto the page. You ask an LLM a little too much each time, and some of those decisions stack and carry through. So: character and setting lore, and expanding those to be properly good.
 
 One example from just today. I want my magic systems to be tight. There's a rule book behind all of them. It crosses basically all my settings, even though I haven't finished the first full unified magic theory document. But in Star Wars, I know exactly how I want things to work. I know the lore well enough to say, "This is what I'd try if I were reincarnated into it." I'm almost positive it would work. Nothing in the setting rules it out, and some of it seems to support it.
 
@@ -236,7 +240,7 @@ Anyway. That community really likes strict magic rules. Versus battles happen ov
 
 #### The list
 
-Okay, the actual list. One: "A rule marked load-bearing in the plan still drifts in generation." Yeah, I'm not surprised. It's one token after another, and little errors stack up. A big part of an LLM is that it wants the whole thing to be a continued, sensible unit: an output that matches something it could have seen written. So it follows along, even if the plan called for a different path. Once a small misstep gets made, it keeps following that.
+Okay, the actual list. One: "A rule marked load-bearing in the plan still drifts in generation." Yeah, I'm not surprised. It's one token after another, and little errors stack up. A big part of an LLM is that it wants the whole thing to be a continuous, sensible unit: an output that matches something it could have seen written. So it follows along, even if the plan called for a different path. Once a small misstep gets made, it keeps following that.
 
 Two: "a non-human POV took five rounds to land." I still don't love the new one. It's gotten better, but I think it could be better still. "Your three-line sample fixed what four briefs couldn't." That's the Spider-Man one. I'm still excited about it, but I've put it on the back burner for a bit.
 
@@ -372,3 +376,5 @@ Anyway, thank you, dear readers. I hope this was helpful. I had fun. This was a 
 
 ## Delta's edit log
 Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Nugito's passes: 3 (2026-11-28, and two on 2026-11-29). The third: Julia as Tanya's sister in FailNinjaNinja's story, Vaylin and the possessed Valkorion, "cut straight through" (answers `decisions.md` #34), "If it's trash, cut it," and an instruction note asking for the guardrails summary, which is the Delta note after the content-limits stretch, marked as added at his request. Delta added two subheadings ("Disgust, not fear," "Content limits") and split two long paragraphs. His wording changes stay as written, polished for spelling and punctuation only. From his notes: 5 Nugito notes threaded with Delta replies (two of them looked up; one corrects a Delta note, on Valkorion). Two notes corrected or added to his own text: the *Defiance of the Fall* inspiration is FailNinjaNinja's Tanya fanfic, not the original's author, and the Job paragraph on Being X. His two typed additions are marked "Written later." One note to himself (the Fate section "got chopped") moved to `decisions.md` #33. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("rehash," "'bank'" in quotes, "traditions and feel honored to have been so," "adamantly opposed to 'false idols,'" "a hot meal," "loves shit-stirring"). One typed addition, marked "*Written later*" (inventor names), with a Delta note pointing to Chapter 7.

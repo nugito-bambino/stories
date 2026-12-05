@@ -16,3 +16,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-30 01:55 · nugito · markup · 8619w · Nugito's second markup pass on ch060 (guardrails nn, wording) · `2026-11-30/0155_nugito_markup`
 - 2026-11-30 01:55 · claude · companion-polish · 8734w · Second companion polish: guardrails Delta note, headings, paragraph splits · `2026-11-30/0155_claude_companion-polish`
 - 2026-11-30 01:55 · claude · sync · 8734w · Synced after Nugito's third pass and the companion polish · `2026-11-30/0155_claude_sync`
+- 2026-12-05 04:32 · nugito · nugito-markup · 8807w · Nugito's read-through, ch010-ch070 (Dec 2026) · `2026-12-05/0432_nugito_nugito-markup`
+- 2026-12-05 04:34 · claude · sync · 8876w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
