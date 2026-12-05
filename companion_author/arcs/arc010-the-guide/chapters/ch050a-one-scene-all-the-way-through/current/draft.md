@@ -24,7 +24,9 @@ Reading that again, it's *super* fucking gross. Listen to it again.
 
 And the groan is weird. It has connotations of long-term exhaustion. It's an accurate description of what a sky bison can do, but it feels wrong here, because "groan" gets used a few different ways, and not all of them are appropriate for *Avatar*.
 
-And that simile. He's not a man. It's not even that descriptive. Why would a man want everyone to know he's carrying something uphill? Honestly, it just made me ask more about the story. Is this me in high school, working out in some corner of the side gym? The girls' lacrosse team comes in, and all of a sudden I'm grunting and groaning like a dipshit, as you do when you're 15? Is that what Appa's doing? Is Appa's gym coach shooting him reproachful looks? Why does he want everyone to know? It blows me away. I just don't like it.
+And that simile. He's not a man. It's not even that descriptive. Why would a man want everyone to know he's carrying something uphill? Honestly, it just made me ask more about the story. Is this me in high school, working out in some corner of the side gym? The girls' lacrosse team comes in, and all of a sudden I'm grunting and groaning like a dipshit, as you do when you're 15?
+
+Is that what Appa's doing? Is Appa's gym coach shooting him reproachful looks? Why does he want everyone to know? It blows me away. I just don't like it.
 
 > **After: the final (8 November, 04:40)**
 >
@@ -36,7 +38,7 @@ And that simile. He's not a man. It's not even that descriptive. Why would a man
 >
 > It really was a sight.
 
-Oh, that's *much* better. That's tighter. Wow. Holy shit, I did this. I'm fucking good.
+Oh, that's *much* better. That's tighter. Wow. Holy shit, I did this! I'm fucking good.
 
 Here's what you get from it. It's descriptive and declarative. We've removed a lot of the similes, and we've tied everything back to the characters and the setting.
 
@@ -48,7 +50,7 @@ Then Toph starts asking for a detailed description. Why? Obviously she *really* 
 
 Do you see how each of these sentences works? Not every sentence will have this much depth. Sometimes you just need connectors to move things along. But each of these takes something vague, simile-ish, bog standard and templated, and turns it into something that both interacts with the characters and declares what they're doing.
 
-That's how you don't end up sounding like a man carrying something uphill who wants everyone to know about it. Which I said out loud while walking outside, so I am, once again, the local crazy one. But okay, whatever.
+That's how you don't end up sounding like a man carrying something uphill who wants everyone to know about it. Which I said out loud while walking outside, so I am, once again, the local crazy. But okay, whatever.
 
 ### Passage 2: Wan Shi Tong can't place Lao
 
@@ -73,10 +75,12 @@ Oh, I remember this one. I remember this a lot. I remember the confusion I had.
 I'm not going to go into my super long... no, yes I am. I'm going into my super long dive on this, at least part of the way. Epithets are a classical oratory tool. They helped the bards of ancient times pass stories on, one to another. The absolute bog-standard classic, from the *Odyssey*, is grey-eyed Athena.
 
 > **Delta:** Fun fact, from model memory. Homer's word for Athena is *glaukopis*, usually translated "grey-eyed" or "bright-eyed," and sometimes "owl-eyed." The owl is her bird, so the classic epithet he reached for is, fittingly, about an owl. (He then went off on a ramble about recent casting and the epithets it ignored. Not pertinent; parked.)
+>
+> > **Nugito notes:** 'Percy Jackson can be Dominican!' Delta drags me off the stage while I scream incoherently.
 
 Anyway, epithets are a thing. The reason it matters for Wan Shi Tong in particular is that spirits, especially in my take on this world, are *very* particular. They're like little gods, closer to a kami: they think in terms of their own domain. Including the epithet both identifies the character and gives you a hint at what he might value. "He who knows ten thousand things" is going to come up in a future chapter, as a hook that explains an action.
 
-"He gave a little hop on the spot, like a turtle-duck chick that has just been handed a whole fish." Okay, this one is a simile, and it's descriptive. My problem with similes, and even with patterns like "it's not A, it's not B, it's C," isn't that models found literary structures that work. They're proven to work. It's that models use them *way* more often than they're meant to be used, and they become non-specific. That's a big thing for me.
+"He gave a little hop on the spot, like a turtle-duck chick that has just been handed a whole fish." Okay, this one is a simile, but it's descriptive. My problem with similes, and even with patterns like "it's not A, it's not B, it's C," isn't that models found literary structures that work. They're proven to work. It's that models use them *way* more often than they're meant to be used, and they become non-specific. That's a big thing for me.
 
 Right here, though, "turtle-duck" instantly tells you we're in *Avatar*. It's straight out of Zuko's garden. You're brought back to the exact setting and nature you're in, and that specificity is what you really want when you do this kind of thing.
 
@@ -128,3 +132,5 @@ Counted from the chapter's history on 22 November 2026. The unit is `ff_atla_au_
 
 ## Delta's edit log
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 1 (2026-11-29: a line on Toph's feigned cool, and "the right to both" → "new books," which answers `decisions.md` #17; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("this!", "the local crazy," "but it's descriptive"). One Nugito note, threaded under the Athena note (his last word, no reply).
