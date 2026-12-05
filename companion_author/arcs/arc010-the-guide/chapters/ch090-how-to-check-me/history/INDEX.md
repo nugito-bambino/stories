@@ -11,3 +11,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-05 06:33 · claude · companion-polish-2 · 5103w · At Nugito's direction: preamble trim, frequency softened, 'Since this recording' section · `2026-12-05/0633_claude_companion-polish-2`
 - 2026-12-05 06:54 · nugito · nugito-markup · 5439w · Nugito's revision pass on ch090 · `2026-12-05/0654_nugito_nugito-markup`
 - 2026-12-05 06:55 · claude · sync · 5615w · Sync ch090 (recording, Nugito's two reads, 5 Nugito notes, 'Since this recording') · `2026-12-05/0655_claude_sync`
+- 2026-12-05 06:58 · claude · sync · 5657w · Block-change note; honeyweed line per Nugito · `2026-12-05/0658_claude_sync`

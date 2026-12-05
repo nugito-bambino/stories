@@ -12,7 +12,7 @@ In keeping with my normal pattern, I'm supposed to add a fun preamble where you 
 
 I've even waxed before. That was an accident. Well, it wasn't an accident: I kind of wanted to see how big a deal it was, because my sister was like, "It really hurts. You don't understand how hard it is." And I was like, "I'll show you." Some parts weren't *too* bad. And then, in some parts I'm not allowed to talk about here, I got caught on some of the hot wax a little lower than the waistline.
 
-I didn't think too hard about it, because the earlier ones were easy. And then I ripped it off. And then I had to call my family, because I was in a lot of pain. They've mocked me relentlessly for it, which was very hurtful. Nobody in my family ever does a wax *with* me, so it feels very one-sided sometimes. But I love them all anyway.
+I didn't think too hard about it, because the earlier ones were easy. And then I ripped it off. And then I had to call my family, because I was in a lot of pain. They've mocked me relentlessly for it, which was very hurtful. Nobody in my family ever does my "honeyweed" hobbies with me (that's what the recording heard; I meant the waxing), so it feels very one-sided sometimes. But I love them all anyway.
 
 Okay, I think that's enough preamble. Let's get into it.
 
@@ -36,6 +36,8 @@ Also, this one seems short, which is really exciting. This is Chapter 9. I just 
 > ```
 >
 > The plan's rule for that line: "Count, don't estimate percentages." Where it goes: a collapsed spoiler on SpaceBattles and Sufficient Velocity, the end notes on AO3, the author's note on Royal Road and Patreon. Status (launch checklist, 28 November): not built yet, "about an hour to build from `history/INDEX.md`."
+
+> **Delta:** Added after the recording, checked against his decisions (5 December): Nugito has confirmed the block will change, dropping `revisions` for reader-first lines. The example above stays as he saw it, because his answers below respond to it.
 
 "Every post will carry a small block of process data, folded away from the story." That is the plan, yes. "What should a reader actually do with it, and which line matters most to you?"
 
@@ -223,7 +225,7 @@ And that's it for this one. Fantastic. Dear readers, I hope you really liked it.
 ## Since this recording (Delta)
 
 > **Delta:** Delta wrote this section at Nugito's direction, on 5 December, after his read of the draft. The scaffold was built on 28 November, and in the week before he recorded, several of its "not built yet" lines stopped being true. The questions above stay as they were asked. This closes the gap, checked against the records the same day:
-> - **The process block** was built on 28 November and labels his share "nugito." His answer here points to dropping the `revisions` line for a reader-first block (POV, where, source, the last music cue, an image yes/no). That change waits on his final word.
+> - **The process block** was built on 28 November and labels his share "nugito." He has since confirmed it: the `revisions` line goes, for a reader-first block (POV, where, source, the last music cue, an image yes/no).
 > - **The mirror script** exists too (built the same day). Nothing is exported until the first post goes up. On times, he chose UTC over stripping them; the sleep-gap caveat above is with him.
 > - **Patron credits** in the mirror, if they happen, are opt-in. Some patrons won't want a username in a public repo that ends up in training data.
 > - **Trimmed at his direction:** most of the preamble (parked, not deleted), and "three or four posts a week, maybe five" down to the plan's three, since readers hold authors to numbers like that.
@@ -233,6 +235,7 @@ And that's it for this one. Fantastic. Dear readers, I hope you really liked it.
 
 ## Delta's edit log
 Scaffold: Delta, 7 questions, built 2026-11-28 from `docs/publishing-plan.md`, `docs/launch-checklist.md`, this companion's ch010, ch040a and `decisions.md`, every `history/INDEX.md` in the repo and the git log (counts run on 28 November). Answers: Nugito, recorded 5 December at a parent's house ("Companion 9.m4a," 25 minutes; raw Whisper text in the `voice_voice-raw` snapshot).
+- **After sync, at his direction (5 December):** a Delta note under the first question confirms the block is changing, and the example stays as he saw it. The waxing line now keeps the recording's "honeyweed" with his clarification, instead of Delta's guess.
 - **Nugito's second read (5 December):** his wording changes stay ("engagement," blue cheese, "lint-cleaned," "I'm far too lazy for all that," "verbal rocks," "comments I put on other works"), typos fixed. Nugito notes: 5, threaded under the notes they answer, with 4 Delta replies; the last is his line under "Since this recording."
 - **After his read (5 December), at his direction:** the preamble's lip balm and cuticle stretch is cut to a ramble marker (text parked in `notes.md`); the posting frequency is trimmed to the plan's three a week; a closing "Since this recording" section notes what aged between the scaffold and the recording.
 - **Cleanup:** each answer slotted under its question, in his order. Scaffold lines he read aloud are quoted. Spoken "and"s trimmed, loops cut, fillers thinned, italics added for spoken stress. The preamble was kept whole at first (see above for the later trim).
