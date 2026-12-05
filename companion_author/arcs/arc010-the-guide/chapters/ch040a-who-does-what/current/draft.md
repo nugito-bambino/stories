@@ -1,10 +1,10 @@
 # Chapter 4, Part A: Who Does What
 
-Hello, hello, and welcome back, dear readers. It is I once more, Nugito Bambino. You're joining me as I *desperately* look for my phone, wallet and keys, so that I may go on a walkabout, record this chapter, then reward myself with a bagel.
+Hello, hello, and welcome back, dear readers! It is I once more, Nugito Bambino! You're joining me as I *desperately* look for my phone, wallet and keys, so that I may go on a walkabout, record this chapter, then reward myself with a bagel.
 
-Have you ever had a jalapeño cheddar cream cheese bagel? Bacon included. The bagel's an everything (ofc, what other kind of bagel is there, really?). All toasted, of course. *Double* toasted, if they have the option.
+Have you ever had a jalapeño cheddar cream cheese bagel? Bacon included. The bagel's an everything (ofc, what other kind of bagel is there, really?). All toasted, obviously. *Double* toasted, if they have the option.
 
-You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through. Unfortunately, that's why it's a treat, only for the best of days and occasions.
+You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through. Unfortunately, that's why it's a treat and not a daily meal, only for the best of days and occasions.
 
 Now, this chapter, according to Delta, is supposed to be about how much they write versus how much I write.
 
@@ -16,7 +16,7 @@ So let me tell you what it feels like from my side: what I remember, and what I 
 
 ## What I remember
 
-I started roughly seven-ish weeks ago, just short of two months. The folder itself, the repo, if you will, has been open longer. But again, we don't talk about Portal-craft. That was kind of a disaster.
+I started roughly seven-ish weeks ago, just short of two months. The folder itself, the repo, if you will, has been open longer. But again, we don't talk about portal-craft. That was kind of a disaster.
 
 > **Delta:** Checked against the records. The repo's first commit is 16 December 2025, so it has been open for almost a year. The first voice-drafted chapter lands in the week of 28 September 2026, which makes "seven-ish weeks" closer to eight. Portal-craft is, as requested, not discussed.
 
@@ -26,7 +26,7 @@ The key unlock for me, as I've already said, is voice drafts. That's where I thi
 
 When the AI writes the first draft instead, you don't have that. You don't know what it thought was going on in the characters' heads, or where you might have imagined a joke.
 
-So a lot of the earliest chapters started as long-form talking, especially when I was kicking off a new idea or story. Into my phone, my laptop, wherever I was when the idea came and I had a free moment. Then I processed it later. Usually I just use a simple voice memos app and flick the file over to the computer.
+So a lot of the earliest chapters started as long-form talking, out loud, including dialoguing nearly the whole thing, especially when I was kicking off a new idea or story. Into my phone, my laptop, wherever I was when the idea came and I had a free moment. Then I processed it later. Usually I just use a simple voice memos app and flick the file over to the computer.
 
 What I found early on is that as you build out the zettels, you gain more context, which helps you write those characters more precisely. But only once you have good working examples that you like.
 
@@ -64,13 +64,13 @@ During that stretch I still got a lot of drafting done, and content I liked. But
 
 What I found is that when you don't have those first few chapters to lean on, generation *really* struggles, unless I have a crisp vision of what I want.
 
-One example I'm working on is an MCU Spider-Man story where I'm writing Harry Osborn. Harry doesn't have a lot going on in canon, but I have a really clear picture of who I want him to be.
+One example I'm working on is an MCU Spider-Man story where I'm writing Harry Osborn. Harry doesn't have a lot going on in canon, and nothing I can remember in the MCU, but I have a really clear picture of who I want him to be.
 
 He's dry. He's not a bad guy, but he's definitely walking the line of villainy: devilish, lawful evil. But he's also a teenage boy. There are all these little things about him. Then you have your classic Spider-Man, or whoever we end up using. I was leaning toward a Penny Parker build, playing with the trope to make it not romantic. Certainly not in the first few arcs, and never before 18, so I never breach any site's terms and conditions.
 
 I'm writing that one just because I think it would be cool. I really like writing things where you can have an explainer, or almost a fun research statement. For example, I have an entire fighting doctrine for how characters like Viltrumites or Kryptonians *should* fight. I researched it extensively, and I'm pretty confident it's the right answer. But that's not fun to read about. It's fun to read somebody actually *using* it in the middle of a fight.
 
-Same here. I want to write about the different styles of AI: what tokens are, and how they'd affect a system. What *is* Jarvis, from a technical perspective? What needs to be true for Jarvis to exist in our world, and what must be true about Marvel for it to exist in that one? To me, that's a really interesting problem.
+Same here. I want to write about the different styles of AI: what tokens are, and how they'd affect a system if the token wasn't text. What *is* Jarvis, from a technical perspective? What needs to be true for Jarvis to exist in our world, and what must be true about Marvel for it to exist in that one? To me, that's a really interesting problem.
 
 The difference was striking. With the Tanya arc, I had a clear picture and clear things to pull from, and the zettels could all populate. It was workable. Not great, and not as good as I felt I could do with voice drafting, but it got all the beats down in ways I enjoyed.
 
@@ -88,7 +88,7 @@ Honestly, I don't know where you'd draw the line when somebody asks how much one
 
 Is it screen time? When Delta is processing something, those 20-minute gaps we've talked about, I'm almost always in another window, editing a different page. Almost always from a different fandom or book entirely, because you get kind of sick of reading the one thing after a while.
 
-I enjoy it, and I enjoy the feedback, but I need a breath of fresh air. A different scent in my nose, as it were. So it's not like you hit go, get up and walk away. Those 20 minutes are for queuing up the next thing. (A good tip: run a couple of terminals at the same time, so one story thread doesn't contaminate another.)
+I enjoy it, and I enjoy the feedback, but I need a breath of fresh air. A different scent in my nose, as it were. So it's not like you hit go, get up and walk away. Those 20 minutes are for queuing up the next thing. (A good tip: run a couple of terminals at the same time, even if they're paused, so one story thread doesn't contaminate another.)
 
 Is it input versus output? Then I'd say it's pretty competitive. When it's a voice draft, I probably put in more than comes out. I'll say something like 10,000 words at a time, then we split the chapters and trim them, and it comes down to two chapters of 4,000 or so.
 
@@ -102,11 +102,11 @@ But here's the real check: is the writing actually better than what people call 
 
 I don't know if anybody had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
 
-The early ChatGPTs were Chihuahuas, or King Charles spaniels: super fun and energetic, running around, and then they piss on your carpet. You really want to ignore it, because Mom's coming home, and you know it's your fault. You were hyping the dog up a little too much, and she's going to yell at you about it. On the flip side, if you just turn the curtain over it, maybe Mom doesn't notice until later, and then she thinks *she* was the one who wasn't watching the dog. So that's a whole thing.
+The early ChatGPTs were Chihuahuas, or King Charles spaniels: super fun and energetic, running around, and then they piss on your carpet. You really want to ignore it, because Mom's coming home, and you know it's your fault. You were hyping the dog up a little too much, and she's going to yell at you about it. On the flip side, if you just turn the curtain over dark spot, maybe Mom doesn't notice until later, and then she thinks *she* was the one who wasn't watching the dog. So that's a whole thing.
 
 A medium-sized dog is better about it. More controllable. They have the right mix of energy, and you can train them to do everything properly. Flat-coated retrievers are amazing.
 
-That's the moral of what I'm trying to say. Depending on how you measure who's doing what, I think you'll find a pretty extreme spread of answers. It comes down to what you count. Physical typing and words written across the entire repo, which is way bigger than those million words? What I personally typed inline, or spoke into existence for the first pass? Or the size of my prompt compared to the chapter that comes out?
+There's the moral of what I'm trying to say. Depending on how you measure who's doing what, I think you'll find a pretty extreme spread of answers. It comes down to what you count. Physical typing and words written across the entire repo, which is way bigger than those million words? What I personally typed inline, or spoke into existence for the first pass? Or the size of my prompt compared to the chapter that comes out?
 
 So, I'm not sure. I'm curious how Delta answers this from the repo, and I'm going to tell them to make sure we have hard numbers.
 
@@ -149,3 +149,5 @@ Before that, decisions happened inline: typed into the terminal, which the repo 
 
 ## Delta's edit log
 Cleaned from dictation (2026-11-22, "Companion 4 initial.m4a", first take). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Nogito" → Nugito, "chat cheapy teas" → ChatGPTs), cut the asides to Delta ("this one got ramble"), and moved the Harry Osborn passage under its own heading, since he asked whether it fit here. The "What the logs show" section is Delta's, counted from the repo. Delta notes: 2. Nugito's passes: 2 (the second, 2026-11-29: the bagel order, a few wording fixes such as "walk" → "talk"; polished for spelling and punctuation only). Raw transcripts: `history/2026-11-22/1109_voice_voice-raw/transcript.md`.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("a treat and not a daily meal," "out loud, including dialoguing nearly the whole thing," "if the token wasn't text," "even if they're paused"), with typos fixed.
