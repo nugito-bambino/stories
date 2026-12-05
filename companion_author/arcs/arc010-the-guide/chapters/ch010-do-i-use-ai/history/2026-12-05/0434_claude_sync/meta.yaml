@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos"
+when: 2026-12-05 04:34 UTC
+files: [draft.md, edits.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-12-05/0432_nugito_nugito-markup
+lint_tics: 0
+words: 2613
+watchlist_hits: 1
