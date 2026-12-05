@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'Answers slotted from Companion 8.m4a; 8 Delta notes (2 looked up)'
+when: 2026-12-05 05:17 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-12-05/0515_claude_scaffold-before-answers
+lint_tics: 0
+words: 6324
+watchlist_hits: 0
