@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish-2
+why: "At Nugito's direction: preamble trim, frequency softened, 'Since this recording' section"
+when: 2026-12-05 06:33 UTC
+files: [edits.md, notes.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-12-05/0622_claude_companion-polish
+lint_tics: 0
+words: 5103
+watchlist_hits: 0

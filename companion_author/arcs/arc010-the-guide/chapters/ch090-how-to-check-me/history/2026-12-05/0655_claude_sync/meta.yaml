@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Sync ch090 (recording, Nugito's two reads, 5 Nugito notes, 'Since this recording')"
+when: 2026-12-05 06:55 UTC
+files: [draft.md, edits.md, notes.md]
+pipeline_version: n/a
+skills_git: decdfdc2
+parent: 2026-12-05/0654_nugito_nugito-markup
+lint_tics: 0
+words: 5615
+watchlist_hits: 0

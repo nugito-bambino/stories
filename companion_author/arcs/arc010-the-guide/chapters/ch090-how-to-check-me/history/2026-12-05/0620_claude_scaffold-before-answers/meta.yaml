@@ -1,0 +1,11 @@
+who: claude
+what: scaffold-before-answers
+why: 'Scaffold before slotting answers'
+when: 2026-12-05 06:20 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-12-05/0620_voice_voice-raw
+lint_tics: 0
+words: 1129
+watchlist_hits: 0
