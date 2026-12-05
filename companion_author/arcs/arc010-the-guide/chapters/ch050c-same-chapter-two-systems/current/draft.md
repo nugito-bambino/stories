@@ -8,7 +8,7 @@ It's Thanksgiving weekend, and I'm looking at my travel plans for this month. I'
 
 So here's what we're going to do. I'm going to put my laptop somewhere on my kitchen counter, and I'm going to start packing things away for my utterly genius new meal plan. No, don't ask my family or my friends, or even Delta, if my meal plan is genius. Not yet. Allow me to prove it. And don't ask about the chili, or the burritos, or the freezer plans. Some of those eggs didn't really reheat all that well. Don't ask about *any* of that.
 
-This *can* be genius. And one day, if we're all lucky and this is wildly successful, you'll read Nugito Bambino's *How to Get Ripped, Arc 10: Meal Planning*. It's going to be legendary.
+This *can* be genius. And one day, if we're all lucky and this is wildly successful, you'll read Nugito Bambino's *How to Get Ripped, Arc 010: Meal Planning*. It's going to be legendary.
 
 But let's get into it. We're on chapter 5c in my notes, "Same Chapter, Two Systems." A quick disclaimer, in case I didn't add it already. I was recording this about half a week ago. Then the holiday started and things came up. So let me get into it before I start folding laundry and cleaning the countertops.
 
@@ -38,7 +38,7 @@ But because of that, I wanted to be even more sure I was getting her right. I'm 
 
 AI's general path on almost any task (I think we even went over it in the companion guide last week) is that it picks the average option. In writing, in decision-making, it picks some sort of estimated average of what a bunch of people might consider. What makes that challenging is that Tanya's *super* distinctive. You really have to handle her with care, in fiction in general and in my fic in particular, because I'm taking her in a direction that's not against canon, in my opinion, but is outside the normal range of her character.
 
-Canon's pretty broad there. *Youjo Senki*, or *Saga of Tanya the Evil*, has basically three canon materials, and they each write the character ever so slightly differently. There's the anime, which some people might know. It has some sick fight scenes. There's a manga, which people like a lot. And there's the light novel, which takes another direction again. It's almost three similar characters, all tilted slightly differently. Which is another reason she works well in fanfiction: there are already three canonical Tanya fanfictions, in one way of looking at it.
+Canon's pretty broad there. *Youjo Senki*, or *Saga of Tanya the Evil*, has basically three canon materials, and they each write the character ever so slightly differently. There's the anime, which some people in the Western Hemisphere might be more familiar with. It has some sick fight scenes. There's a manga, which a dedicated fanbase like a lot. And there's the light novel, which takes another direction again. It's almost three similar characters, all tilted slightly differently. Which is another reason she works well in fanfiction: there are already three canonical Tanya fanfictions, in one way of looking at it.
 
 > **Delta:** Two checks on this stretch, both from model memory (not looked up). *Youjo Senki* started as Carlo Zen's light novels (from 2013), then got a manga adaptation and the 2017 anime, so "three canons" holds. And "picks the average option" is a fair simplification: a language model predicts likely next words, so without steering, its choices drift toward the common ones.
 
@@ -46,11 +46,11 @@ Anyway, that's not the actual question. That's preparatory work. We'll see what 
 
 #### On the numbers
 
-So, "The Compass." This story is going to be one of my first posts. I just decided that today, because I have the nice backlog for it, and it came to fruition under our current system. Here's the setup: "After Naboo, eight-year-old Tanya writes an after-action review of her own conduct, sleeps through a Force session on her father's knee, and follows his compass to Iego, where Max proposes to a healer on the spot." That's always been my favorite pairing. I love Max (an OC), and I love Fay (a criminally underutilized canon character).
+So, "The Compass." The story this chapter is in is going to be one of my first posts. I just decided that today, because I have the nice backlog for it, and it came to fruition under our current system. Here's the setup: "After Naboo, biologically eight-year-old Tanya writes an after-action review of her own conduct, sleeps through a Force session on her father's knee, and follows his compass to Iego, where Max proposes to a healer on the spot." That's always been my favorite pairing. I love Max (an OC), and I love Fay (a criminally underutilized canon character).
 
 On the numbers: calling them run one and run two is a bit of a misnomer. "Run one" is run one *plus* my additions, and the snapshot runs get integrated with Delta's. So those numbers can be thrown off. The rebuild on November 19th had six fresh passes, and I think we used the old version as a feeder, which is why it gets counted differently. And it came in one word shy of 7,500, for a target of 6,900 to 7,400. Sure.
 
-The counts on this page are a little weird in general, honestly. The current system is more *interactive*, but that doesn't mean I'm putting more into it. Those original passes were bigger changes, at least in the general spirit of things, from what I remember. Now a smaller change gets its own snapshot. It's still helpful, because Delta is capable of rolling a design decision through a whole chapter at once. You do have to catch those, though.
+The counts on this page are a little weird in general, honestly. The current system is more *interactive*, but that doesn't mean I'm putting more into it. Those original passes were bigger changes, at least in the general spirit of things, from what I remember. Now a smaller change gets its own snapshot. It's still helpful, because Delta is capable of rolling a design decision through a whole chapter at once. You do have to account for those, though.
 
 > **Delta asked:** Five things changed in the system between the runs. Which one mattered most, and why?
 >
@@ -89,6 +89,8 @@ So of these, I'd say one or two. The planning audit is just *really* helpful for
 
 But to get multi-beat, long-form chapters across, which I use for the authorial chapters, it's pretty big. If I cut it, I'd be doing way more work, and I wouldn't like it as much. Wants are probably the next biggest thing. Three and four are roughly even. And length? I don't care about length *at all*. But you sort of need to check it if you want the best out of your AI.
 
+*Written later:* Interesting that I said I could drop it, and it's also the most important for the beats, and the first one. That's still correct on reread, even though it's contradictory. It's the one I *could* figure out a workaround for, but losing it would annoy me the most, relative to the others, at any given time.
+
 ## Passage 1: The compass
 
 > **Run 1 (11 November): there is no compass.**
@@ -113,9 +115,11 @@ The first one just felt *bland*. What is he doing? He's sitting down there. Why 
 
 What we're using that sentence for is to introduce the compass. What we want that compass to do is explain something about Max, and preferably explain why Max fits so well with Tanya.
 
-This is the chapter where we learn how Tanya even gets into the Star Wars universe, and part of it has to do with him. A big thing for Tanya is that she runs computational orbs and is a firm believer in logic. She's also pretty traumatized. Rationality is sort of her keyword. I don't think she even uses it correctly all the time, but it's a big and important thing to her.
+This is the chapter where we learn how Tanya even gets into the Star Wars universe, and part of it has to do with him. A big thing for all canon Tanya is that she runs computational orbs and is a firm believer in logic. She's also pretty traumatized. Rationality is sort of her keyword. I don't think she even uses it correctly all the time, but it's a big and important thing to her.
 
-An engineer's mindset, which is what Max has, is really helpful to her. So measuring is a character trait that tells you about him. He's the guy who measures the things that others in the setting describe as feeling, or the will of the Force, or anything else. Max would never settle for such loose terminology. There's real lore behind why their way of looking at the Force works in this setting, and I explore that in other places, like arc three. But he doesn't approach it that way, almost at all, for a variety of character and lore reasons.
+An engineer's mindset, which is what Max has, is really helpful to her to trust somebody. So measuring is a character trait that tells you about him. He's the guy who measures the things that others in the setting describe as feeling, or the will of the Force, or anything else. Max would never settle for such loose terminology.
+
+There's real lore behind why their way of looking at the Force works in this setting, and I explore that in other places, like arc three. But he doesn't approach it that loose way, almost at all, for a variety of character and lore reasons.
 
 And it's important that Tanya is someone who'd comment on that. She'd find it very soothing and very helpful. We're explicitly stating in this chapter that she has the biological brain of an eight-year-old. She has the memories and the mind of both her past lives, but the brain of an eight-year-old. So there's a lot of interplay in how she'd read the situation, with the emotions going on. I think she'd draw attention to that and focus on it.
 
@@ -125,7 +129,7 @@ I wanted to add that part about Max's character, but I also wanted more descript
 
 So: the first one isn't enough. It's way too bland. The second added some spikes in character depth, but it didn't take into account Tanya, who's the one doing the observing and the thinking. The third marries those two, but might have left a little too much off.
 
-And how do I feel about it using my words? I think it keeps things *coherent*. Sometimes you can get a better outcome if you let it run crazy, but you don't get a consistent outcome you can work with. If you make sure it keeps your lines, it usually does that. Later pipelines allow a light flex on what it can do with words I added, and I'll often change those myself later on anyway.
+And how do I feel about it using my words? I think it keeps things *coherent*. Sometimes you can get a better outcome if you let it run crazy, but you don't get a consistent output you can work with. If you make sure it keeps your lines, it usually does that. Later pipelines allow a light flex on what it can do with words I added, and I'll often change those myself later on anyway.
 
 It's like a construction trick: you need an anchor point. The stud holds up everything around it, and you put the drywall on the stud. Delta's job is putting up a lot of drywall, and more than that. But the framing needs to be checked over by me, Nugito. This is part of doing that.
 
@@ -201,7 +205,7 @@ Software is numbered that way to make it easier to track. That's the core of why
 
 But in the new agentic space, you're doing weirder stuff with it. You could imagine someone using it to track a cookbook and experimental ideas for cooking. It takes longer to get feedback, because you have to cook each individual thing. But then they adjust a word, or exactly how they write out their next recipes. It's the same kind of thing: version control.
 
-The only stuff that's *finished* is what's logged in public. And even that might get revised, in a way I'm not entirely sure how I'll handle inside my system yet, as reader feedback comes through. Say I did OG content. I only have a few folders on that right now, and a longer list of ideas, but nothing completed with a proper arc. Once it got packaged, it would have to be finalized. There needs to be a final thing where I stamp it and say, okay, go, send. Same as the smaller things with posting.
+The only stuff that's *finished* is what's logged in public. And even that might get revised, in a way I'm not entirely sure how I'll handle inside my system yet, as reader feedback comes through. Say I did OG content. I only have a few folders on that right now, and a longer list of ideas, but nothing completed with a proper arc. Once it got packaged, it would have to be finalized. There needs to be a final thing where I stamp it and say, 'okay, go, send.' Same as the smaller things with posting.
 
 But on the internal side? No. No, no, no. They'll just keep getting numbered forever, until I'm forced to stop for some packaging reason, which is unlikely, or so far away it's not a serious concern.
 
@@ -223,3 +227,5 @@ The chapter's history backs up most of what Nugito said, and complicates one par
 
 ## Delta's edit log
 Scaffold: Delta, 7 questions, built 2026-11-22 from the chapter's history (kit in `notes.md`, quotes checked against the snapshots). Answers: Nugito, from dictation (2026-11-28, "Companion 5c.m4a", 26 minutes): slotted under the questions, trimmed spoken "and"s and repeats, fixed 15 mishearings (names, "Force," "canon," "Naboo," "Iego," "Chekhov's gun"), moved 2 asides to Delta out, cut one time-of-day mention. The opener disclosure is his own spoken version. Delta notes: 8 (1 fun fact). One question skipped. Nugito's passes: 1 (2026-11-28: countertops, Tanya "outside the normal range of her character," Max as an OC and Fay as a criminally underutilized canon character, the English-class outline; polished for spelling only). Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Raw transcript: `history/2026-11-28/0201_voice_voice-raw/transcript.md`.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("Arc 010," "biologically eight-year-old," "in the Western Hemisphere," "helpful to her to trust somebody," "output"). One typed addition, marked "*Written later*" (the contradiction about the planning audit).
