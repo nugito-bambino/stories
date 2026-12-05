@@ -2,7 +2,7 @@
 
 > **Delta:** Partly scaffolded. The questions under each passage are Delta's, and Nugito's answers sit beneath them. The welcome-dinner intro is from his first walk; the rest is a second recording.
 
-Hello again, everyone. Welcome back, readers. I'm still warming up here. I'm about to crash, so I wanted to get one more recording in before I go to bed. (Delta, scratch the exact hour from the record. Our precious readers don't need to know my bedtime.)
+Hello again, everyone! Welcome back, dear readers! I'm still warming up here. I'm about to crash, so I wanted to get one more recording in before I go to bed. (Delta, scratch the exact hour from the record. Our precious readers don't need to know my bedtime.)
 
 For anybody who has been following the saga of the bagels: I did get the bagels, and they were *incredible*. You know how it is with your favorite place. You go every few weeks, it's something you look forward to, and sometimes the food isn't their best. It's still better than anything around it, but you're kind of bummed out. And sometimes they knock it out of the park.
 
@@ -34,6 +34,8 @@ If you're doing voice tracks while you walk around, there's background noise, an
 
 > **Delta:** From model memory (not looked up). Whisper's habit of inventing text during silence or noise is well documented. A 2024 study of its transcripts found some of these hallucinations were whole made-up sentences. Talking through the gaps is a real workaround, not a superstition.
 
+*Written later:* What's interesting is that this is *terrible oratory*. Usually you want to cut filler words out *hard* when you're giving a presentation or a speech. Not for transcriptions, though. For those, you want to ABC: Always Be Chattering.
+
 But the interesting part isn't that first conversion, because that's really consistent. This is a pretty good example of what the first pass looks like: fluffy, bad, not even capturing my words properly. Then Delta, or any LLM you want to use, does a very nice job of solving for what you were trying to say. I'm sure OpenAI's own Whisper at the other end could do a very nice job too, if you were willing to send it off your machine. But if you want to do it in house, you absolutely can, in two steps you trust.
 
 #### What the scene was for
@@ -50,7 +52,9 @@ Remember, too: an LLM should *not* be your primary tool for any medical diagnosi
 
 So the first version was all about Maekar: just Lin describing the king's son to him.
 
-Then you start asking: we want to flesh out Lin, we want her to be more interesting, we want Yi Ti to be more interesting. It's a really rich space in real history, and in George R. R. Martin's world it's tossed out and not really explored. That gives a fanfic writer like me a lot to work with. As long as you're not breaking the setting and you have some rationale, you can backfill it. So I did, with things I knew about ancient Chinese and Japanese traditions, shogunates and dynasties and the ways those would work. Filial piety, which comes from Confucianism, shows up later.
+Then you start asking: we want to flesh out Lin, we want her to be more interesting, we want Yi Ti to be more interesting. It's a really rich space in real history, and in George R. R. Martin's world it's tossed out and not really explored. That gives a fanfic writer like me a lot to work with.
+
+As long as you're not breaking the setting and you have some rationale, you can backfill it. So I did, with things I knew about ancient Chinese and Japanese traditions, shogunates and dynasties and the ways those would work. Filial piety, which comes from Confucianism, shows up later.
 
 It's her POV, but I didn't want her to focus on herself. I wanted her to come across as a distinct character, and to give Viserys something to react to, while we keep the core content about Maekar. He's the key connection between them: her fiancé, and his son.
 
@@ -66,13 +70,13 @@ It's her POV, but I didn't want her to focus on herself. I wanted her to come ac
 
 #### Line by line
 
-First, we just sharpen it. "Maekar is Maekar. He is as the dragon." That would appeal, *viscerally*, to any Targaryen. They have this deep draconic pride they model themselves on, and in this period they're still dragon riders. So it's a good opener, and it grabs the reader too. It's a very declarative statement. She's pushing it out into the world, and there's not an ounce of hedge.
+First, we just sharpen it. "Maekar is Maekar. He is as the dragon." That would appeal, *viscerally*, to any Targaryen father. They have this deep draconic pride they model themselves on, and in this period they're still dragon riders. So it's a good opener, and it grabs the reader too. It's a very declarative statement. She's pushing it out into the world, and there's not an ounce of hedge.
 
 "She watched the king brighten at hearing the language of his ancient people..." She knows what she's doing. In the sentences just before this, she was trying to earn some brownie points with the king, and her payoff works. You don't quite see it in this clip, but we just paid off a small gamble that shows she really is good at court politicking, even when she's being kind about it.
 
-Her mother trained her. For as long as she can remember, she's been doing these calculations, and we see it pay off in one of her first action scenes. She chooses to switch into Valyrian. She doesn't say it in Common, and she doesn't ask her translator. She knows *his* language.
+Her mother trained her. For as long as she can remember, she's been doing these calculations, and we see it pay off in one of her first action scenes. She chooses to switch into Valyrian. She doesn't say it in Common, and she doesn't ask her translator. She didn't even bring one with her. She knows *his* language.
 
-Then she goes on, and this is hype. She's glazing a bit. But of course you'd glaze your fiancé, whom you love, who is also the king's son. It's a justified glaze, and everyone loves a justified glaze. Also, the guy's got a dragon. That's pretty cool.
+Then she goes on, and this is hype. She's glazing a bit. But of course you'd glaze your fiancé, whom you love, who is also the king's son. It's a justified glaze, and everyone loves a justified glaze. Also, the son's got a dragon. That's pretty cool.
 
 We use good rhetorical tools here to tighten it. "A cunning and a speed and a fierceness": that's a three-beat, and it's totally fine, because all three actually describe him. "Persistent, relentless, and untiring": another triple, to drive the point home.
 
@@ -132,13 +136,13 @@ Then I say "No, scratch that," and that was never going in the draft. That was m
 
 #### The silence
 
-Long and short is a very classic way of writing: you draw the reader in, then pop them back out so they remember what was actually happening. The long part is descriptive. His covered hand on the cane, because he's sick. He looks up toward the darkening sky, where a small, fast, grumpy dragon is roosting. He's reflective, considering everything that's going on. Maybe he's counting years, or letters.
+Long and short is a very classic way of writing: you draw the reader in, then pop them back out so they remember what was actually happening. The long part is descriptive. "His covered hand on the cane," because he's sick. He looks up "toward the walls and the darkening sky," where "a small, fast, grumpy dragon" is roosting. He's reflective, considering everything that's going on. Maybe he's counting: "Years, perhaps. Or letters."
 
 This bit is a little confusing coming out of the last scene, and I don't know how much I want to say, because it's in the content. But it's all arc one stuff, so I'll just tell you: the gift being alluded to is *medicine*. What exactly he got, and why, was something I researched pretty deeply. It inspired a whole other fic, too, but that's for a different companion.
 
 > **Delta:** Nugito went off on a ramble about the research behind the medicine, and the fic it spun off. Not pertinent here; parked for the Dragonwood companion.
 
-So there's this long stretch where he's reflective, and sick, and touched. "When he finally spoke, his voice was rough." There's emotion in it. "A more frustrating, faithful son you will not find." You can't hear it over my voice, but try saying it out loud. There's a slow depth to it: the frustration he has, but also that he's *really* touched. Maekar went out of his way, after a whole bunch of fights, to find medicine for him. That's a big deal.
+So there's this long stretch where he's reflective, and sick, and touched. "When he finally spoke, his voice was rough." There's emotion in it. "A more frustrating, faithful son you will not find." You can't hear it over my voice, but try saying it out loud. There's a slow depth to it: the frustration he has, but also that he's *really* touched. Maekar went out of his way, after a whole bunch of interpersonal fights, to find medicine for him. That's a big deal.
 
 "Lin said nothing. There was nothing she could have added that would have been truer." "Truer" might need adjusting. Not here, obviously, since we're showing you quotes, but this is how things shift as I read: it sounds a little off. "There was nothing she could have added that would have been more true." Yeah, I think "more true." You can see the pipeline in action.
 
@@ -152,13 +156,15 @@ She ended up becoming one of my favorite characters. It's not written yet, but s
 
 > **Delta asked:** Read Delta's section below first. Then: did you write the 4 November lines? That's "Maekar the Dragon-Searcher," the Go game, the "lazy" bards, "It was mostly the dragon, really," and "The idea. Was. Insane." What was the process like a month ago, and what made you build the history scheme on 7 November? End with the hand-off to Part C: "So I built a system. Then I rebuilt the system."
 
-Oh. Okay, this is the one that created the first scheme. This is a really interesting point, and it'll come up again in the next chapter.
+Oh. Okay, this is the one that created the first schema. This is a really interesting point, and it'll come up again in the next chapter.
 
 To be totally honest, the clarity I have on the decision points, on when I started the pipeline, is kind of small. The thing that kicked it off is sort of small. I remember a deep focus on a pain point somewhere, something that frustrated me one time too many. Then I had to look into it: ask Delta what's causing this, get an explanation, and realize it's a *web*, a web of problems all leading back to one thing. Then you make decisions on that web, fix them, and test them again.
 
 For the pipeline proper, I think this is when I came up with the metaphor of the sun and the planet you're building, which we talked about in earlier chapters.
 
-What really stood out to me was how *flat* Lin was. When I first sent it, Maekar was the point. I was writing about Maekar, and that was the only thing on my mind, because I was trying to get to dragons. But reading it over, there was enough there to imply several things that could have fleshed out their story even more. That's also one of the weak points, and it gets to the rewrite later: we did flesh it out, but it ended up one-dimensional and flat, repeating rarer but still annoying literary tropes that LLMs use to hit some sort of word count.
+What really stood out to me was how *flat* Lin was. When I first sent it, Maekar was the point. I was writing about Maekar, and that was the only thing on my mind, because I was trying to get to dragons. But reading it over, there was enough there to imply several things that could have fleshed out their story even more.
+
+That's also one of the weak points, and it gets to the rewrite later: we did flesh it out, but it ended up one-dimensional and flat, repeating rarer but still annoying literary tropes that LLMs use to hit some sort of word count.
 
 > **Delta:** Two checks on this stretch, both against the records (the repo's git history), and a ramble. The pipeline started on 3 November, the day before this scene's last prose change. The planet metaphor arrived on 7 November, in pipeline 1.4, the same day as the history scheme, so his memory pairs them correctly. Characters' "wants" came later than he places them: 19 November, in pipeline 1.13. He still hasn't said whether he wrote the 4 November lines. Then he went off on a ramble about why models lean on em-dashes; not pertinent here, parked for "How Models Write."
 
@@ -208,3 +214,5 @@ Counted from the chapter's history and git on 22 November 2026. The unit is `ff_
 
 ## Delta's edit log
 Cleaned from dictation: the welcome-dinner intro from the first walk (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a"), everything else from the re-record ("companion 5b.m4a"). Restructured on Nugito's call: the first take's "Why Lin" section read like the Dragonwood story companion, so it's parked in `notes.md`, and the wine-bet passage was swapped for two garden-walk passages. Delta added the headings, the excerpt boxes (quoted from the chapter's history), and the italics for spoken stress. It trimmed spoken "and"s and repeats, and fixed Whisper mishearings ("Maker" → Maekar, "valerian" → Valyrian, "Lind" and "Lyn" → Lin, "a navito bambino" → Nugito Bambino). It cut the bedtime hour and the first walk's golden-retriever opener (parked in `notes.md`), relabeled the "before" boxes as raw transcripts after he found them confusing, and left his live "truer → more true" edit as spoken. The "What the logs show" section is Delta's. Scaffold: Delta, 3 questions. Delta notes: 4 (one fun fact, a grouped check that carries a ramble marker, and one ramble marker). Nugito's passes: 1 (2026-11-29: "fascinating" → "faceting," a math-kid aside, "father upon his request," and the Dragonwood source paths updated for the book folders; polished for punctuation only). Raw transcripts: ch050a's `history/2026-11-22/` and this unit's `history/2026-11-23/` voice-raw snapshots.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("Targaryen father," "didn't even bring one with her," "the son's got a dragon," "schema"). One typed addition, marked "*Written later*" (ABC: Always Be Chattering). At his request, his walk-through of the silence paragraph now quotes the scene's own words.
