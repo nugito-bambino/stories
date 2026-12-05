@@ -1,16 +1,18 @@
 # Chapter 3: Sanding It Down
 
-So what am I doing? I just told you: I don't go straight from the voice draft to what I tend to call the 'polish step'.
+So what am I doing? 
+
+I just told you: I don't go straight from the voice draft to what I tend to call the 'polish step'.
 
 Polishing takes something raw and rough, then smooths it over into something grammatically correct and tighter. Really, though, it's more like sanding by that point. Any woodworkers out there know what I mean. You start at the lower grit, 100, then 200, then 300. You have to go up and up, ratcheting it up. Until you're wondering where the fuck the past two days just went and why this classical tobacco pipe you cut by hand has its stem broken. It's like that.
 
 So what happens? You take this content: either the kind of poor first draft from generation, or the better voice draft, which really increases your odds again (results can be pretty good). Then you toss it at about eight steps.
 
-They change. I add and remove steps. I keep renaming and renumbering them. I'm not going to upload all of my content, or exactly which LLM I'm using at any given time. But I will give you the general scope.
+They change. I add and remove steps. I keep renaming and renumbering them. I'm not going to upload all of my instructional content, or exactly which LLM I'm using at any given time. But I will give you the general scope.
 
 First is a gatekeeping check, to make sure the characters and everyone else are in line, and that things have been created for them.
 
-Characters get their own pages, as separate notes, with links between them so the context can be loaded intelligently. For anyone who's up on the AI community, that's a retrieval step, which is pretty native to an agentic code editor already. Technically it's closer to graph retrieval, because it steps along the map based on where those links are. That's why I use a Zettelkasten style rather than just broad retrieval. Total aside. Don't worry about it.
+Characters get their own pages, as separate notes, with links between them so the context can be loaded intelligently. For anyone who's up on the AI community, that's a retrieval step, which is pretty native to an agentic code editor already. Technically it's closer to graph retrieval (GraphRAG!), because it steps along the map based on where those links are. That's why I use a Zettelkasten style on context notes rather than just broad retrieval from a general note structure. Total aside. Don't worry about it.
 
 The point is, there's a step that gatekeeps and stops everything unless the right info is in place. There's a way to shut it off, but the standard is that it's on.
 
@@ -50,17 +52,17 @@ What you might call the first task: you take some kind of input, run it through 
 
 The earlier steps are like cutting and shaping. Now the sanding metaphor really applies, because you're rubbing it down segment by segment. The AI is your power sander instead of your hand sander, which saves a lot of time. That's why I can write a fair bit.
 
-But you still need to read it, reread it, and read the changes. That's another reason I use a code editor: I can see the *exact* changes it made, on which line. So I'm pointing at lines and saying "this whole section is trash," instead of sitting there trying to figure out why it's trash. I have it list the reasons it could be trash, then figure out which one was actually bugging me so much.
+But you still need to read it, reread it, and read the changes. That's another reason I use a code editor: I can see the *exact* changes it made, on which line. So I'm pointing at lines and saying "this whole section is trash." Instead of sitting there trying to figure out why it's trash, I have it list the reasons it could be trash, then figure out which one was actually bugging me so much and making it trash.
 
 It gets fixed, and we go back and forth until it settles. Once it settles, whatever the lesson was gets logged, so hopefully it happens less often.
 
-Those things still come up halfway through. You've got to catch them anyway. They get buried in these long context files, so you have to be vigilant, but it's doable.
+Those things still come up again a little while later and halfway through. You've got to catch them repeatedly. They get buried in these long context files, so you have to be vigilant, but it's doable.
 
 ## Is that what gets posted?
 
 Now you might be thinking, "So this is what you post?"
 
-My God, I *wish* that was what got posted. Oh, I wish. But no, that's not what I'm actually posting.
+My God, I *wish* that was what got posted. Oh, how I wish. But no, that's not what I'm actually posting.
 
 That's mostly what I'd call step one, and it doesn't move the chapter onto the "done" checklist. For a snippet to become a story, it needs at least one arc that clears its checklist. And an arc needs *more* than any of its chapters do on their own.
 
@@ -76,7 +78,7 @@ It's a lot. It's a *lot*.
 
 When all that's done, you make sure the arc level gets the same level of review, so that after all the chapters were reviewed, nothing got broken. Then you give it the stamp of approval.
 
-That means you also run the pictures, from the prompts you're all seeing in the other companions, and the song selections, which I've listened to myself while reading that chapter.
+That means you also run the pictures, from the prompts you're all seeing in the other companions, and the song selections, which I've listened to myself while reading that chapter. More than once, most likely.
 
 All of that bundles up. Once one arc is complete, the whole story gets picked up and moved into the stories folder, and it's eligible for posting.
 
@@ -104,3 +106,5 @@ So thank you. Thank you for reading, and have a nice day.
 
 ## Delta's edit log
 Cleaned from dictation (2026-11-22, second half of "Companion 2 - intake and process.m4a", split from chapter 2). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, split three long sentences, and fixed Whisper mishearings (e.g. "a weak he's Apple style" → a Zettelkasten style, "the sun is all of those settles" → the zettels, "arch" → arc, "cell agent" → subagent). Delta notes: 2 (three checks), against the repo's own records and the pipeline's documentation. Nugito's passes: 2, with his additions (the pipe stem, the token count, the em-dash serenade). Raw transcript: chapter 2's `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
+
+- **Nugito's read-through (December 2026):** his wording changes stay ("instructional content," GraphRAG, "Zettelkasten style on context notes," "More than once, most likely."), with a capital fixed.
