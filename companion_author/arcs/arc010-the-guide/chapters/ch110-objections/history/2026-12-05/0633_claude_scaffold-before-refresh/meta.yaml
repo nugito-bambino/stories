@@ -1,0 +1,11 @@
+who: claude
+what: scaffold-before-refresh
+why: 'Scaffold as built 28 Nov, before the refresh'
+when: 2026-12-05 06:33 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: c5042d30
+parent: 2026-11-28/0556_claude_scaffold
+lint_tics: 0
+words: 1239
+watchlist_hits: 0
