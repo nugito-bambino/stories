@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Sync ch110 (recording, tightens, Nugito's read and four additions)"
+when: 2026-12-05 08:17 UTC
+files: [draft.md, edits.md, notes.md]
+pipeline_version: n/a
+skills_git: 6bca3e0f
+parent: 2026-12-05/0816_nugito_nugito-markup
+lint_tics: 0
+words: 6485
+watchlist_hits: 0

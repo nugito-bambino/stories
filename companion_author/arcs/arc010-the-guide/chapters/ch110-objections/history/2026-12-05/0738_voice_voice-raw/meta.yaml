@@ -1,0 +1,11 @@
+who: voice
+what: voice-raw
+why: 'Whisper raw of Companion 11.m4a'
+when: 2026-12-05 07:38 UTC
+files: [transcript.md]
+pipeline_version: n/a
+skills_git: decdfdc2
+parent: 2026-12-05/0633_claude_scaffold-refresh
+lint_tics: 0
+words: 5305
+watchlist_hits: 5

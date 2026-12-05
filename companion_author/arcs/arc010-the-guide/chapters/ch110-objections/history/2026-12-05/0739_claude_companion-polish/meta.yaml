@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish
+why: 'Answers slotted from Companion 11.m4a; 9 Delta notes'
+when: 2026-12-05 07:39 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: decdfdc2
+parent: 2026-12-05/0738_voice_voice-raw
+lint_tics: 0
+words: 6151
+watchlist_hits: 0

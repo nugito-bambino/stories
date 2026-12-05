@@ -1,0 +1,11 @@
+who: claude
+what: companion-polish-2
+why: "Nugito's asks: energy trimmed, CLI tangent tightened, two Papin callbacks cut, percentages corrected"
+when: 2026-12-05 07:47 UTC
+files: [edits.md, notes.md]
+pipeline_version: n/a
+skills_git: 6bca3e0f
+parent: 2026-12-05/0739_claude_companion-polish
+lint_tics: 0
+words: 5835
+watchlist_hits: 0
