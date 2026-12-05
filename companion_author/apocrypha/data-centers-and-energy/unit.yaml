@@ -1,6 +1,6 @@
 chapter: null   # scene: a later reference piece, no slot yet
 title: "The Energy Question"
-arc: arc020-further-reading
+arc: arc010-the-guide   # apocrypha: posts with arc one, after ch110 (nugito, 2026-12-05, decision #49)
 when: "dictated 2026-11-22 (Comp - thoughts on data and energy.m4a)"
 summary: |
   A short manifesto on data centers and energy, recorded on the walk to the bagel place. Consumer
