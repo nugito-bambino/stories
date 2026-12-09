@@ -1,0 +1,11 @@
+who: claude
+what: sync-lookups
+why: 'Sync: lookup relabel only (nugito, 8 Dec: label-only changes can sync)'
+when: 2026-12-09 03:45 UTC
+files: [draft.md]
+pipeline_version: n/a
+skills_git: 69974a38
+parent: 2026-12-09/0341_claude_lookups
+lint_tics: 0
+words: 1107
+watchlist_hits: 0

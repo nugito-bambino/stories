@@ -26,7 +26,7 @@ One is the uncanny valley, where two faces look similar but one is just a little
 
 You get the beats every time, with a lot of the wording handled, and you're not typing any of it. But the key decisions, the hidden ones, need you to be a lot more on the ball, because by then you're sculpting the face. Maybe I'm not a good enough writer or reader to fully capture that difference, but that's loosely how I see it.
 
-> **Delta:** Fun fact, from model memory. The uncanny valley comes from a 1970 essay by the Japanese roboticist Masahiro Mori, about robots and prosthetic hands. It was about faces and bodies long before anyone applied it to prose.
+> **Delta:** Fun fact, looked up (8 December: IEEE Spectrum's authorized translation of the essay). The uncanny valley comes from a 1970 essay by the Japanese roboticist Masahiro Mori, about robots and prosthetic hands. It was about faces and bodies long before anyone applied it to prose.
 
 The other is genetics, which is a bit more scientific. It only takes a small fraction of genes going wrong for an organism to go off the rails, and the genetic code is the blueprint for building a whole body. Yes, I know genes have a lot of self-correcting features, and they do better than you'd expect; a massive amount of DNA can get wrecked with everything still working fine.
 
@@ -50,3 +50,5 @@ Anyway, that's my response to Delta's numbers. If anything in there points to an
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 1–112), recorded after he read Part A's numbers. Split out of chapter 4 as its own continuation. Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, and split long paragraphs. Delta notes: 2 (one fun fact; one check, the data point he invited). Nugito's passes: 1 (2026-11-29: "a single word" → "a thousand words" in the picture comparison, plus "Relatively."; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
 
 - **Nugito's read-through (December 2026):** one word changed ("uncomfortably small").
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
