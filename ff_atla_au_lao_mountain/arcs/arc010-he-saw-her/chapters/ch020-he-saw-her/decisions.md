@@ -28,7 +28,7 @@ All three are unverified until you listen. Swap freely.
 
 **Q:** No new beats, and add these three cue spots (picks are yours to swap)? y / n / change which.
 
-**nugito:** 
+**nugito:** one summer's day we're using elsewhere. also idk if these pics are using the new process for music selection. run it through that and we'll see how it goes.
 
 ### Decision points
 
@@ -43,7 +43,7 @@ The dare is a good instinct: Toph knows he's powerful and goes at him anyway. Bu
 
 **Q:** 1 or 2?
 
-**nugito:** 
+**nugito:** 1. agreed.
 
 #### 2. "Before she found the right cavern"
 > "You sat down on the floor of that cave and laughed until you got the hiccups before she found the right cavern." (L223, your 11-08 addition)
@@ -56,7 +56,7 @@ The dare is a good instinct: Toph knows he's powerful and goes at him anyway. Bu
 
 **Q:** 1, 2 or 3?
 
-**nugito:** 
+**nugito:**  1.
 
 #### 3. "Why didn't you stop me?" gets a travel answer
 > "So why didn't you *stop* me?" Toph said. "If you feel everything."
@@ -69,7 +69,7 @@ The recentering joke is good, and Sokka's whisper caps it. But as written, Lao's
 
 **Q:** 1 or 2?
 
-**nugito:** 
+**nugito:** 1ish. really lao would have had the talk in town with her mother is the vibe. so he would have let her go, but like, another more family dinner they ran early would have been his ask if he was nearby to do so. 
 
 #### 4. "What Lao thought he'd done" is planted and never picked up
 > "Katara wondered what Lao thought he'd done." (L57)
@@ -82,7 +82,7 @@ L57 is a sharp read: the bath and the flue apology are a guilty man's overdoing 
 
 **Q:** 1 or 2?
 
-**nugito:** 
+**nugito:** Yeah i think 1 is fine. There's a touch of 'this is just how he is', but it's also a bit of an easing of the guilt. Like teh fact he *built* it would have happened either way, that he fiddled enough to apologize for anything is more comign from this, imo.
 
 ### Will do unless you say no
 *Small fixes, applied to `edits.md` only. Some reshape your lines, as noted.*
@@ -99,4 +99,4 @@ L57 is a sharp read: the bath and the flue apology are a guilty man's overdoing 
 
 **Q:** Any of these you want left alone? Name them, or "all y".
 
-**nugito:** 
+**nugito:** all y i think

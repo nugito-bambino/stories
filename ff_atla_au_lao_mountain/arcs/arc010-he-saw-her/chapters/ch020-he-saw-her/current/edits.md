@@ -164,7 +164,7 @@ That stopped her. Katara looked at him, this soft-spoken man in his good robes, 
 
 "You *told* him to?"
 
-"Every earthbender has a style, Toph, and mine is a very old one. Some people would know it. If not from personal experience, then from legends and old scrolls. Nobody actually uses it these days, you see, but among a particular group of very frightened people, it is known.
+"Every earthbender has a style, Toph, and mine is a very old one. Some people would know it. If not from personal experience, then from legends and forgotten scrolls. Nobody actually uses it these days, you see, but among a particular group of very frightened people, it is known.
 
 "If they saw it in you, they would come asking where you learned it, and the answer would put you in danger." His voice warmed. "And now nobody fights like you. Nobody *could*. You learned from the first earthbenders there were, in the dark, and made it your own. I could not have taught you that. I would have only gotten in the way."
 
@@ -192,7 +192,7 @@ Toph's hand had gone flat on the ground beside her, so she wouldn't miss a word.
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
-"I was having dinner with the people of the governor. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
+"I was indeed having dinner with the people of the governor. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
 
 "See? You weren't *there*."
 
