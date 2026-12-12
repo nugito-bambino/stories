@@ -174,9 +174,9 @@ Zuko was dangerous the way a wildfire was dangerous. He was skilled, and fast, a
 
 Whatever Iroh had read just now, lying there with the lightning still in him, it had been enough. He hadn't looked away from Lao since.
 
-He looked at Lao again, properly this time, and did the math of a warrior his father had trained him to do before he left. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe a little younger, but standing straight. Manners like he imagined he'd find in a palace.
+Sokka looked at Lao again, properly this time, and did the math of a warrior his father had trained him to do before he left. Fine robes. Clean shoes, which was weird, considering he'd walked here through all that dust. Soft hands. No weapon. No armor. No guards. Old enough to be his dad, maybe a little younger, but standing straight. Manners like he imagined he'd find in a palace.
 
-He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes still said harmless rich man, the kind you could outrun, out-talk, or just leave behind at a dinner table. If this guy started a fight, Sokka's warrior brain almost dismissed him. For a moment it suggested that you could hit him once and he'd fall over and cry for his servants.
+He'd watched this man walk up a staircase of rock not ten minutes ago. His eyes still said harmless rich man, the kind you could out-run, out-talk, or just leave behind at a dinner table. If this guy started a fight, Sokka's warrior brain was ready to dismiss him. For a moment it suggested that you could hit him once and he'd fall over and cry for his servants.
 
 And under all that, in the part of him that ran on instinct, the part that had kept him alive all these months at the Avatar's side, something had gone very quiet and very polite.
 
@@ -184,7 +184,7 @@ It was like the ice shelves back home in spring. You'd be out on the floe with y
 
 That didn't mean it wouldn't.
 
-That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to notice he was doing it. Every bit of common sense he had said *rich guy*. Every bit of warrior in him screamed *run*. In fifteen years those two had never disagreed before. Usually they agreed on *harmless*, and usually they were right.
+That was what standing in front of Lao Beifong felt like. Sokka couldn't have said why. The stairs were part of it, but lots of people could earthbend. Lao hadn't seemed to even notice he was doing it. Every bit of common sense he had said *rich guy*. Every bit of warrior in him now screamed *run*. In fifteen years those two had never disagreed before. Usually they agreed on *harmless*, and usually they were right.
 
 He took his hand off his boomerang. Very slowly. It seemed polite.
 
@@ -206,7 +206,7 @@ Lao looked at the four of them, and at Appa, and at Momo, who chittered at him. 
 
 "He does that," Toph said from the saddle. It came out a little thin. "Snoozles."
 
-"Ah," said Lao, and looked as if he'd been handed something precious. "Snoozles."
+"Ah," said Lao, and looked as if he'd been handed something precious. "Master Snoozles, then."
 
 "Oh, come *on*." Sokka decided he was going to die out here, in this street, of being ganged up on by Beifongs.
 

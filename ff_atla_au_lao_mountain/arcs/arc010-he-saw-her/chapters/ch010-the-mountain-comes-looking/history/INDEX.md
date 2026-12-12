@@ -33,3 +33,4 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-26 04:44 · claude · pre-music-pool · 4787w · Before the cross-model music pool pass (cue swaps only) · `2026-11-26/0444_claude_pre-music-pool`
 - 2026-11-26 05:13 · claude · sync-music-pool · 4787w · Sync: 3 soundtrack cue(s) re-picked through the cross-model pool; sidecar updated · `2026-11-26/0513_claude_sync-music-pool`
 - 2026-11-28 00:07 · claude · pre-music-pool · 4787w · `2026-11-28/0007_claude_pre-music-pool`
+- 2026-12-12 06:41 · nugito · arc1-reread-markup · 4793w · nugito's arc 1 reread markup and decision answers, before Delta applies them · `2026-12-12/0641_nugito_arc1-reread-markup`
