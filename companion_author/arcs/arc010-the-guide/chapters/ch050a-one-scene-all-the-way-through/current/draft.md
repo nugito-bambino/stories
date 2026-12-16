@@ -74,7 +74,7 @@ Oh, I remember this one. I remember this a lot. I remember the confusion I had.
 
 I'm not going to go into my super long... no, yes I am. I'm going into my super long dive on this, at least part of the way. Epithets are a classical oratory tool. They helped the bards of ancient times pass stories on, one to another. The absolute bog-standard classic, from the *Odyssey*, is grey-eyed Athena.
 
-> **Delta:** Fun fact, from model memory. Homer's word for Athena is *glaukopis*, usually translated "grey-eyed" or "bright-eyed," and sometimes "owl-eyed." The owl is her bird, so the classic epithet he reached for is, fittingly, about an owl. (He then went off on a ramble about recent casting and the epithets it ignored. Not pertinent; parked.)
+> **Delta:** Fun fact, looked up (8 December: the Cambridge Greek Lexicon). Homer's word for Athena is *glaukopis*, usually translated "grey-eyed" or "bright-eyed," and sometimes "owl-eyed." The owl is her bird, so the classic epithet he reached for may, fittingly, be about an owl. ("Owl-eyed" is the minority reading; scholars still argue it.) (He then went off on a ramble about recent casting and the epithets it ignored. Not pertinent; parked.)
 >
 > > **Nugito notes:** 'Percy Jackson can be Dominican!' Delta drags me off the stage while I scream incoherently.
 
@@ -134,3 +134,5 @@ Counted from the chapter's history on 22 November 2026. The unit is `ff_atla_au_
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 1 (2026-11-29: a line on Toph's feigned cool, and "the right to both" → "new books," which answers `decisions.md` #17; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("this!", "the local crazy," "but it's descriptive"). One Nugito note, threaded under the Athena note (his last word, no reply).
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
