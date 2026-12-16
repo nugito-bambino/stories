@@ -1,10 +1,10 @@
 # Sidecar: ch010-the-mountain-comes-looking (The Mountain Comes Looking)
-<!-- Outside the text. Music: 2026-11-25 pool pass (three cues); the opening re-pooled as a mood cue 2026-12-12. Images: added 2026-12-12 (atla-lao-010-1 to 3, from the round 1 review). Reruns compare it with the current prose. Status: proposed unless marked. -->
+<!-- Outside the text. Music: 2026-11-25 pool pass (three cues); the opening re-pooled as a mood cue 2026-12-12. Images: added 2026-12-12 (atla-lao-img-010 to -030, from the round 1 review). Reruns compare it with the current prose. Status: proposed unless marked. -->
 
 ## Images
 
 ### 1. The staircase
-ID: atla-lao-010-1
+ID: atla-lao-img-010
 > Then Lao Beifong put his arms around his daughter.
 
 Subjects: [lao: man who looks about thirty, black hair tied up neat, grey-brown eyes, layered green-and-gold Earth Kingdom silk robes with a high collar, flying boar stitched on the sleeve, silk slippers | +standing on a column of street rock risen to saddle height, arms around his daughter, eyes closed] [toph: blind girl of twelve, small, black hair in a bun with a headband, bangs over pale green eyes, green-and-yellow clothes, barefoot and dirty | +in Appa's saddle, stiff as a board in the hug, hands up and not hugging back, mouth open] [appa: huge white six-legged sky bison, brown arrow on his head, saddle on his back | +groaning, one eye rolled back toward the column] [ghost-town: a dead Earth Kingdom town, boarded windows, a sign hanging by one nail, dust a hand deep on hardpack]
@@ -12,7 +12,7 @@ Scene: Early evening in the ghost-town street, dust still hanging gold in the ai
 Status: proposed
 
 ### 2. Riding the ground
-ID: atla-lao-010-2
+ID: atla-lao-img-020
 > The ground was carrying him, a long smooth swell of it rolling across the plain the way a wave rolls under a canoe. He rode on the front of it like it was nothing.
 
 Subjects: [lao: man who looks about thirty, black hair tied up neat, grey-brown eyes, layered green-and-gold Earth Kingdom silk robes with a high collar, flying boar stitched on the sleeve, silk slippers | +standing perfectly upright, hands folded in front of him, not looking up, robes barely moving] [appa: huge white six-legged sky bison, brown arrow on his head, saddle on his back | +flying low and steady, seen from below and behind] [sokka: Water Tribe boy of fifteen, wolf tail, shaved sides, blue tunic, boomerang on his back | +leaning over the saddle's edge, looking down; Toph's fist in his sleeve]
@@ -20,7 +20,7 @@ Scene: Evening over long brown country going gold, road and ridges in the distan
 Status: proposed
 
 ### 3. The still shape on the rock
-ID: atla-lao-010-3
+ID: atla-lao-img-030
 > He lay there with his eyes open, looking at the still shape on the rock against the stars, and it slowly sank in what that meant.
 
 Subjects: [lao: man who looks about thirty, black hair tied up neat, layered green-and-gold silk robes with a high collar | +cross-legged on a big flat rock, hands in his lap, eyes half closed, utterly still] [sokka: Water Tribe boy of fifteen, wolf tail, shaved sides, blue tunic | +lying on his back in the foreground, eyes wide open] [appa: huge white six-legged sky bison | +lying where he landed, asleep, Aang curled against his side with Momo on his chest] [katara: Water Tribe girl of fourteen, brown skin, long dark-brown hair with hair loops, blue clothes | +asleep sitting against the half-unbuckled saddle] [toph: blind girl of twelve, small, black hair in a bun | +asleep on the bare ground, her back to the rock]
