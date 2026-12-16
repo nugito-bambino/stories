@@ -1,6 +1,7 @@
 scene: ch020-he-saw-her
 title: "He Saw Her the Whole Time"
 episode_slot: after the sleep following 2x08, before 2x09 "Bitter Work" proper
+when: "the morning after \"The Chase\""   # reader-facing, for the post block (16 Dec)
 pov: Katara, close third, past
 pov_zettel: zettelkasten/char-004-katara.md
 present: [char-001-lao, char-002-toph, char-005-sokka, char-006-aang]  # plus Appa, Momo
