@@ -18,7 +18,7 @@ I'm going to go find it, because I even have the book. Then everyone can be like
 
 Okay, hold on, I'm looking. *Don't Shoot the Dog.* That's an incredible book, by the way. You should read it, for its far-reaching implications. If you're someone who says, "Humans aren't animals, you can't apply that to people," well, it's obviously more complex than with dogs, but yes, you can. I'm going to take the hard line here. I'm a behaviorist. A *hardcore* behaviorist.
 
-> **Delta:** Fun fact, from model memory (not looked up): *Don't Shoot the Dog* (1984) is by Karen Pryor, who started out training dolphins and went on to popularize clicker training.
+> **Delta:** Fun fact, looked up (8 December: her biography): *Don't Shoot the Dog* (1984) is by Karen Pryor, who started out training dolphins and went on to popularize clicker training.
 
 *Principles of Biostatistics*, a lot of old biostats. My school of public health is the greatest school in the world. The rivals can jump off a cliff. They don't know what they're talking about. *Thinking, Fast and Slow*, really good. Neil Gaiman's *Norse Mythology*. My boys in college got that for me. Love that book, both as a book and for the memories. It's like a meal, you know? It's about more than any one thing in it.
 
@@ -102,7 +102,7 @@ We've talked about how models take the path of least resistance. Models aren't r
 
 And the judge I agree with is the one who isn't focused on market dilution. I think that's a pretty weak argument legally. I think it's a better argument for Congress. It's an argument for a new law, not an argument for a judge to rule on under existing law. Those are very different things.
 
-> **Delta:** From model memory (not looked up): the Copyright Office's Part 3 report leans partly the other way. It treats dilution, a flood of similar AI work, as a harm that can count under existing fair-use law, not only a matter for new law. The courts haven't settled it.
+> **Delta:** Looked up (8 December: the report itself, and law-firm summaries): the Copyright Office's Part 3 report leans partly the other way. It treats dilution, a flood of similar AI work, as a harm that can count under existing fair-use law, not only a matter for new law. The courts haven't settled it, and the report is still officially a pre-publication draft.
 
 > **Delta asked** (this one cuts against you): by Chhabria's argument, every AI-assisted chapter you post is part of the flood. Are you diluting the market for human fanfic writers, and does it matter that fanfic isn't sold?
 >
@@ -176,7 +176,7 @@ Then he'd try to mimic the writing itself. When he got the beats right, he'd try
 
 Wait. Doesn't that sound familiar? Yeah, yeah it does. Ben Franklin trained himself *almost indistinguishably* from how a large language model teaches itself to write. Well, isn't *that* interesting? (I'm making some vocal intonations to draw out my point here. That often doesn't come across in the transcript, but that's what I'm doing.)
 
-> **Delta:** Three checks, from model memory (not looked up). The writing exercise is right: Franklin's *Autobiography* describes taking essays from *The Spectator*, jotting short hints of each sentence's sense, jumbling them, rewriting from the hints days later, then comparing with the original. The *Autobiography* is one book, begun as a letter to his son William and continued later for the public. And Franklin did hold office: the Pennsylvania Assembly, envoy to France, and president of Pennsylvania's executive council. He just never ran for president.
+> **Delta:** Three checks, looked up (8 December: the *Autobiography* itself, and the Park Service). The writing exercise is right: Franklin's *Autobiography* describes taking essays from *The Spectator*, jotting short hints of each sentence's sense, jumbling them, rewriting from the hints days later, then comparing with the original. The *Autobiography* is one book, begun as a letter to his son William and continued later for the public. And Franklin did hold office: the Pennsylvania Assembly, envoy to France, and president of Pennsylvania's executive council. He just never ran for president.
 
 #### The chain
 
@@ -210,7 +210,7 @@ One time, almost a decade ago, we were hauling a brass or copper tub *up* some s
 >
 > > **Nugito notes:** It was a ditch, not a hole. And it was over two hours, and legendary. That's all I feel the need to say on the topic. Foremen everywhere, in small crews: bring back water for your workers faster, please.
 > >
-> > **Delta:** Noted: a ditch. From model memory (not looked up): OSHA's heat advice is "water, rest, shade," about a cup of water every 15 to 20 minutes in the heat. There's no federal heat rule yet; one was proposed in 2024.
+> > **Delta:** Noted: a ditch. Looked up (8 December: OSHA, and a Congressional Research Service update): OSHA's heat advice is "water, rest, shade," with at least a cup of water every 20 minutes in the heat. There's no federal heat rule yet. One was proposed in 2024 and still isn't final.
 
 Anyway, why was I talking about construction? Oh, the textiles. The point is, this is market movement. It's definitely not illegal to outcompete other people with machines. To the best of my understanding, the law doesn't cover you inventing a robot to build a thing so you don't need to hire factory workers. That's basically the core of the market-dilution argument here. The only exception is where the data comes from in the first place. Like how you can't just steal the metal to build your robot.
 
@@ -218,7 +218,7 @@ You might think that's unfair and harsh. I don't fully disagree. But my answer i
 
 For the girls moving into textiles, a better path would have been a transition period: sensible tariffs, maybe, but targeted at the new money those machines made, sent toward the people they replaced. That's kind of hard to do in this case, so it makes less sense. Or hiring them preferentially. There are ways to do it in a time-bounded way. This is a job for the government: handling externalities from the invisible hand of the market.
 
-> **Delta:** From model memory (not looked up), one correction to the history: hand-spinning was mostly women's work at home, and the spinning jenny and water frame (1760s) did wipe it out. But hand-loom *weaving* was mostly men's work, and it collapsed a few decades later with the power loom; that's where the Luddites (1811–16) came from. The mill girls finding better pay is the Lowell story in New England, and it held, for a while.
+> **Delta:** Looked up (8 December: a history encyclopedia and the Park Service), one correction to the history: hand-spinning was mostly women's work at home, and the spinning jenny and water frame (1760s) did wipe it out. But hand-loom *weaving* was mostly men's work, and it collapsed a few decades later with the power loom. Those weavers were part of the Luddite risings (1811–16), alongside stocking knitters and cloth finishers. The mill girls finding better pay is the Lowell story in New England, and it held, for a while.
 
 There's real precedent for this kind of thing, for these kinds of movements. But it doesn't live at the judicial level. It's a congressional question: okay, wait, you might ask. What's the law for how this stuff should work, Nugito?
 
@@ -226,7 +226,7 @@ There's real precedent for this kind of thing, for these kinds of movements. But
 
 My personal answer is that you should basically be allowed to flag your new outgoing work as off-limits for machines. Yeah, I think that's it. There should be tags, and it should be illegal to use data carrying those tags to build datasets. I think that makes sense for the unique problem we're facing now. But we don't have that.
 
-> **Delta:** From model memory (not looked up): something close exists. The EU's 2019 copyright directive lets rights holders opt out of text-and-data mining with a machine-readable reservation, and the EU AI Act points model makers at it. The US has nothing like it in law; there, robots.txt and site tags are requests, not rules.
+> **Delta:** Looked up (8 December: the directive, the AI Act and law-firm updates): something close exists. The EU's 2019 copyright directive lets rights holders opt out of text-and-data mining with a machine-readable reservation, and the EU AI Act points model makers at it (enforceable since August 2026). The US has nothing like it in law; there, robots.txt and site tags are requests, not rules.
 
 So I don't think that anything where the data is acquired legally is illegal. And I don't think it's that crazy, because almost every human writer everywhere has learned from existing human work. So why wouldn't the machine also learn from human work? Except that we feel it's unfair, because of market dilution. Which is a real concern, but not a judicial one, because it's capital and market forces interacting with writers at that level.
 
@@ -259,7 +259,7 @@ Okay, so what's going on with chapter 10? Fanfic's own ground. (I clicked chapte
 > **Material** (looked up, plus your own words):
 > - Looked up (the Organization for Transformative Works' legal pages and Wikipedia's "Legal issues with fan fiction," checked 28 November 2026): the OTW, which runs AO3, holds that fanworks are transformative and prime examples of fair use, with noncommercial work on the strongest footing. No court case has squarely decided fanfiction and fair use, so that's a stated position, not settled law.
 > - Your answer on posting (#3, 22 November): "my understanding is in fanfic you need to eventually post it for free or your leaning on the law."
-> - Delta's note on #15, from model memory (not looked up): the usual fan norm is that paid access is *early* access to work that later goes free; charging for the fic itself is the gray part.
+> - Delta's note on #15, looked up (8 December: Fanlore and AO3's own rules): the usual fan norm is that paid access is *early* access to work that later goes free; charging for the fic itself is the gray part. AO3 goes further: it counts even a Patreon or early-access mention as commercial promotion, which isn't allowed on the archive.
 > - The plan: "The model is early access only: everything goes free eventually."
 
 "Is it fair to lean on the first and worry about the second?" Oh, now that's interesting.
@@ -308,7 +308,7 @@ So the real question, then: does George R. R. Martin hate OSHA??
 
 Take me to court, George.
 
-> **Delta:** From model memory (not looked up): on Star Wars, the licensed Expanded Universe went through Lucasfilm's approval for decades, until Disney relabeled it "Legends" in April 2014.
+> **Delta:** Looked up (8 December: StarWars.com and Wookieepedia): on Star Wars, the licensed Expanded Universe went through Lucasfilm's approval for decades, until Disney relabeled it "Legends" in April 2014.
 
 > **Delta asked:** Fan writers' own work has been scraped for training. You're about to post AI co-written work into the same archive. What do you say to an AO3 writer who locked their works after the scrape?
 >
@@ -333,7 +333,7 @@ But I have to say this. If you're taking such deep inspiration from other works 
 
 I don't have moral outrage in either direction: at the original scraping of AO3, or at somebody who locks a page. I think both of those are basically fair game. The biggest misstep was AO3 itself, not giving people the option to lock the page sooner, if it didn't. And if it did, well, you're playing a game. Sometimes you lose, sometimes you win. You just go along and live your life.
 
-> **Delta:** Checked against the records (the material above, looked up 28 November 2026), plus model memory: AO3 blocked Common Crawl in December 2022, before the 2025 scrape. Its option to show a work to logged-in users only is much older (from model memory, not looked up), and that's the lock many writers used afterward. Neither one stops a scraper that ignores the rules.
+> **Delta:** Checked against the records (the material above, looked up 28 November 2026), plus a lookup (8 December: the OTW's own post): AO3 blocked Common Crawl in December 2022, before the 2025 scrape. Its option to show a work to logged-in users only is much older (from model memory, not looked up), and that's the lock many writers used afterward. Neither one stops a scraper that ignores the rules.
 
 ## Your writing as training data
 
@@ -350,7 +350,7 @@ Anything that goes public on GitHub is recorded forever and will be used in trai
 
 I think it's kind of an inevitable flood. We said it before: a flood's not illegal. The water comes in. It's a disaster, there are a lot of liabilities involved, but the rain pouring down is just a thing that happens in nature. In this case, the nature of people, and the nature of the economics involved. For me, it's more about learning to ride those waves. Work with it. Build a boat. Whatever metaphor you want to take.
 
-> **Delta:** From model memory (not looked up): "recorded forever" is close. Public GitHub repos get copied by archive projects (Software Heritage, the GitHub Arctic vault) and by the crawls that feed training sets, so deleting a repo later doesn't pull those copies back.
+> **Delta:** Looked up (8 December: GitHub's Archive Program): "recorded forever" is close. Public GitHub repos get copied by archive projects (Software Heritage crawls GitHub regularly, and GitHub froze a snapshot in its Arctic vault in 2020), and likely by the crawls that feed training sets (that part from model memory), so deleting a repo later doesn't pull those copies back.
 
 #### Where I land
 
@@ -384,3 +384,5 @@ Yeah. Thank you, dear readers. I hope this helped, and I hope you enjoyed it. Se
 **Delta notes:** 15 (11 checks, 1 fun fact, 3 markers). Nugito notes: 1.
 
 **Raw transcripts:** `history/2026-11-28/0434_voice_voice-raw/transcript.md` and `0524_voice_voice-raw-part-two/transcript.md`.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*

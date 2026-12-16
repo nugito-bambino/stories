@@ -23,3 +23,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-30 01:02 · nugito · markup · 8970w · Nugito's markup, before the companion polish and sync (2026-11-29) · `2026-11-30/0102_nugito_markup`
 - 2026-11-30 01:16 · claude · companion-polish · 9032w · Companion polish of Nugito's markup (2026-11-29) · `2026-11-30/0116_claude_companion-polish`
 - 2026-11-30 01:16 · claude · sync · 9032w · Synced after Nugito's markup and the companion polish · `2026-11-30/0116_claude_sync`
+- 2026-12-09 03:41 · claude · lookups · 9129w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
+- 2026-12-16 09:28 · nugito · companion-sync · 9128w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`
