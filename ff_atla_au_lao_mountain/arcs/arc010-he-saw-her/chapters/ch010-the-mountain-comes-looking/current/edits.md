@@ -4,7 +4,7 @@
 
 ---
 
-*[After the Chase: "Last Agni Kai," Jeremy Zuckerman]*
+*[After the Chase: "Abandon Window," Jon Hopkins]*
 
 Azula had them. Sokka kept coming back to that afterward. For about three heartbeats, the six of them had her backed against the wall of a dead town, with nowhere to go. She had known it.
 

@@ -8,6 +8,8 @@
 - 2026-11-22 · #3 thesis closer: "Usually they agreed on *harmless*, and usually they were right." (Claude's take on nugito's note: agreeing on no-danger is the common case; the pop is that this time it isn't) (round 1)
 - 2026-11-22 · #4 "Sokka recognized him after a moment" cut (round 1)
 - 2026-11-22 · Will-do all applied; sidecar items wait for pass 7 (round 1)
+- 2026-12-12 · Arc reread: nugito's markup only (four line edits, incl. "Master Snoozles, then."), no new round; no continuity-audit fixes in this chapter
+- 2026-12-12 · Round 1 sidecar will-do: image moments added as atla-lao-010-1 (the staircase), -2 (riding the ground), -3 (the still shape on the rock); opening cue re-pooled as a mood cue: "Abandon Window," Jon Hopkins replaces "Last Agni Kai" (unverified)
 
 ## Round 1 · 2026-11-22 · review (closed 2026-11-22, applied to edits.md)
 Answer on the **nugito:** lines, in any order. Shorthand is fine: y, n, 2, skip, or prose. Say "answered" in the terminal when done.
