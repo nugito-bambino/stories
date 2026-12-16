@@ -54,7 +54,7 @@ I also know some weird facts about talking. One is that the average speaking spe
 
 Speakers can get faster too. You can talk much faster than 150 words per minute. Fast talkers like me might be going at 200 to 250, because we're rude like that. (You should really slow down and breathe more.) And people who do debate can go *crazy* fast. I forget the upper limits, but I know it gets close to the thousand mark, and some of the world champions might even breach it.
 
-> **Delta:** Fact check, from model memory (not looked up, so treat the exact numbers loosely). The fastest speakers on record top out around 600–650 words per minute, and competitive debate "spreading" runs roughly 300–500. Nobody's near a thousand. The average typist is usually put nearer 40 wpm than 50, which only helps his point.
+> **Delta:** Fact check, looked up (8 December: Guinness, the Harvard Gazette, and a 2018 Cambridge and Aalto typing study). The fastest speakers on record top out around 640–655 words per minute, and competitive debate "spreading" runs roughly 300–400, with the fastest past 500. Nobody's near a thousand. Typing averages depend on who's counting: typing-test sites say about 40 wpm, and the biggest study (about 168,000 typists) found 52. Either way, talking wins.
 
 What this tells you? If you want a lot of words quickly, and you don't like sitting in front of a page typing slowly (like me), it's actually easier to just talk your chapter out loud.
 
@@ -68,7 +68,7 @@ So here's the thing. I've tried speech-to-text, all the way back in college, to 
 
 Even today, with Whisper, the one I'm using to transcribe all of this into a log file, it's still not the best. That's because I use a local Whisper. I don't want to send everyone my data all the time. I send all my data to a few people and no data to anyone else, as much as I can get away with. That's how I deal with how integrated we all are in society today. (So, Google, please don't toss it into the wind. Love you, Big G.)
 
-> **Delta:** Fun fact, from model memory. Whisper is a speech-recognition model that OpenAI released as open source in September 2022. That's why it can run on his own machine, with the audio never leaving it.
+> **Delta:** Fun fact, looked up (8 December: OpenAI's announcement). Whisper is a speech-recognition model that OpenAI released as open source in September 2022. That's why it can run on his own machine, with the audio never leaving it.
 
 So what was the trick for me? What actually changed, given that I'm obviously voice drafting now?
 
@@ -106,3 +106,5 @@ Okay, but voice drafting. We were talking about voice drafting, weren't we? Can 
 Cleaned from dictation (2026-11-22, first half of "Companion 2 - intake and process.m4a"; the second half is chapter 3). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Toolman" → Toulmin, "Ecos" → ethos), split one long sentence, and moved asides meant for Delta out of the text. "Redwall, anyone?" is Nugito's fix for a line Whisper lost. Delta notes: 2. Nugito's passes: 2. Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("storyline," "memories of childhood," "my headphones"). One typed addition, marked "*Written later*" (Patreon posts are arcs too), with a Delta note checking it against the plan.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
