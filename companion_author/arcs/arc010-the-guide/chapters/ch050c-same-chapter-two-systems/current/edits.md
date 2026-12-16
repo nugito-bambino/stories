@@ -40,7 +40,7 @@ AI's general path on almost any task (I think we even went over it in the compan
 
 Canon's pretty broad there. *Youjo Senki*, or *Saga of Tanya the Evil*, has basically three canon materials, and they each write the character ever so slightly differently. There's the anime, which some people in the Western Hemisphere might be more familiar with. It has some sick fight scenes. There's a manga, which a dedicated fanbase like a lot. And there's the light novel, which takes another direction again. It's almost three similar characters, all tilted slightly differently. Which is another reason she works well in fanfiction: there are already three canonical Tanya fanfictions, in one way of looking at it.
 
-> **Delta:** Two checks on this stretch, both from model memory (not looked up). *Youjo Senki* started as Carlo Zen's light novels (from 2013), then got a manga adaptation and the 2017 anime, so "three canons" holds. And "picks the average option" is a fair simplification: a language model predicts likely next words, so without steering, its choices drift toward the common ones.
+> **Delta:** Two checks on this stretch, looked up (8 December: the series' publication history) and from model memory. *Youjo Senki* started as Carlo Zen's web novel (online from 2010), became light novels in 2013, then got a manga adaptation and the 2017 anime, so "three canons" holds. And "picks the average option" is a fair simplification: a language model predicts likely next words, so without steering, its choices drift toward the common ones.
 
 Anyway, that's not the actual question. That's preparatory work. We'll see what Delta cuts out of that.
 
@@ -79,7 +79,7 @@ Could I live without the planning audit? Yes, I think. It helps for the longer c
 
 Character wants? It'll all come out so *flat* without them. Maybe you could live without it if you're adding it yourself, or being declarative about it, but it'd be a lot to track for side characters. You could cut your total cast down, though. Frank Herbert reminds me of this. If I remember correctly, he almost never wrote action scenes. It's all character dialogue, used as lore in place of action. Which is really interesting, but it always cut down on the number of characters speaking at any given time. It's been forever since I read him, though.
 
-> **Delta:** From model memory (not looked up): *Dune* does have fights (Paul and Jamis, Paul and Feyd-Rautha), but they're short, and most of the book's weight runs through dialogue and inner thought. "Almost never" is an exaggeration; "rarely lingers" is fair.
+> **Delta:** Looked up (8 December: plot summaries): *Dune* does have fights (Paul and Jamis, Paul and Feyd-Rautha), but they're short, and most of the book's weight runs through dialogue and inner thought. "Almost never" is an exaggeration; "rarely lingers" is fair.
 
 Your own lines getting carried is *key*. I wouldn't say it's critical, but it's helpful. We've talked before about how important samples are, and this creates something firm. I've set a line, and Delta can conform to it and draw around it. All of a sudden there's a dimension to the shape of what it needs to do.
 
@@ -125,7 +125,7 @@ And it's important that Tanya is someone who'd comment on that. She'd find it ve
 
 I wanted to add that part about Max's character, but I also wanted more description. "The needle" was way too vague. What needle? Like a compass? No, it's a free-standing ball. It's closer to a galvanometer, but in three-dimensional space. It's closer to the compass you see on the dash of little prop planes. It's been forever since I flew a prop plane. Those things are so fucking cool.
 
-> **Delta:** Fun fact, from model memory (not looked up): the compass on a light plane's dash is often called a "whiskey compass." The card floats in liquid to damp the swing, and early ones used alcohol.
+> **Delta:** Fun fact, looked up (8 December: two aviation magazines): the compass on a light plane's dash is often called a "whiskey compass." The card floats in liquid to damp the swing. Some say the name comes from the alcohol once used in them, others from "wet compass" (W is "whiskey" in the pilots' alphabet). Nobody's settled it.
 
 So: the first one isn't enough. It's way too bland. The second added some spikes in character depth, but it didn't take into account Tanya, who's the one doing the observing and the thinking. The third marries those two, but might have left a little too much off.
 
@@ -197,7 +197,7 @@ I mean, no. My stuff isn't as good as proper software, and I'm not going to clai
 
 Before, it was a single-page markdown file telling your AI how to understand one step of the process. Maybe I'm wrong about this, and it got more involved, but the lines got really blurry.
 
-> **Delta:** From model memory (not looked up): "prompt engineering" is the name. By 2025 people had started saying "context engineering" for the bigger version, which is closer to this system: whole folders of rules, notes and history, not one clever prompt.
+> **Delta:** Looked up (8 December: Simon Willison's blog): "prompt engineering" is the name. By mid-2025 people had started saying "context engineering" for the bigger version, which is closer to this system: whole folders of rules, notes and history, not one clever prompt.
 
 In my case, it really does run like software. It's just that the code editor and the command line are doing all the work, so there's no wrapper that makes it a nice screen. I find a weak spot. I comment on it. Delta gives me a report, I choose from the list of options, I have them rolled out, I test it, and it gets a new version. Every future edition works the same way.
 
@@ -229,3 +229,5 @@ The chapter's history backs up most of what Nugito said, and complicates one par
 Scaffold: Delta, 7 questions, built 2026-11-22 from the chapter's history (kit in `notes.md`, quotes checked against the snapshots). Answers: Nugito, from dictation (2026-11-28, "Companion 5c.m4a", 26 minutes): slotted under the questions, trimmed spoken "and"s and repeats, fixed 15 mishearings (names, "Force," "canon," "Naboo," "Iego," "Chekhov's gun"), moved 2 asides to Delta out, cut one time-of-day mention. The opener disclosure is his own spoken version. Delta notes: 8 (1 fun fact). One question skipped. Nugito's passes: 1 (2026-11-28: countertops, Tanya "outside the normal range of her character," Max as an OC and Fay as a criminally underutilized canon character, the English-class outline; polished for spelling only). Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Raw transcript: `history/2026-11-28/0201_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("Arc 010," "biologically eight-year-old," "in the Western Hemisphere," "helpful to her to trust somebody," "output"). One typed addition, marked "*Written later*" (the contradiction about the planning audit).
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
