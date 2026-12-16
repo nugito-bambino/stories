@@ -1,0 +1,11 @@
+who: nugito
+what: companion-sync
+why: 'Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16)'
+when: 2026-12-16 09:28 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: b80ed95c
+parent: 2026-12-09/0341_claude_lookups
+lint_tics: 0
+words: 4906
+watchlist_hits: 1
