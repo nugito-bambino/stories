@@ -4,7 +4,7 @@
 ## Images
 
 ### 1. One boot on
-ID: atla-lao-020-1
+ID: atla-lao-img-040
 > He stood when he saw her, and bowed. It was a proper bow, the kind the servants in his house had given. And he did it to a fourteen-year-old girl with bed hair and one boot on.
 
 Subjects: [lao: man who looks about thirty, black hair worn neatly up, grey-brown eyes, formal Earth Kingdom noble robes in deep green *(invented color)*, unnaturally still, hands folded in his sleeves | +up all night, not a crease on him] [katara: Water Tribe girl, 14, brown skin, long dark-brown hair with two looped strands by her face, blue tunic, blue betrothal necklace | +bed hair, one boot on, the other in her hand] [stream-cottage: a low round stone dome by a stream, seamless, smoothed like a boulder by hand, two doors, a stone flue] [appa: huge white six-legged sky bison, brown arrow on his head | +lying in the sun grooming a foreleg]
@@ -12,7 +12,7 @@ Scene: A small valley at bright, cold morning. Lao rising from a big flat rock a
 Status: proposed
 
 ### 2. Third row, by the post
-ID: atla-lao-020-2
+ID: atla-lao-img-050
 > "Third row," Toph said slowly. "By the post. The couple." Her voice climbed. "The lady who yelled *break his nose, sweetie*!"
 
 Subjects: [lao: man who looks about thirty, black hair, grey-brown eyes | +disguised: a truly terrible hat *(invented: wide, floppy, wrong colors)*, plain clothes, a shuffling walk] [poppy: Lady Poppy Beifong, black hair, refined and poised by habit | +disguised: a terrible hat with stones sewn into it, standing up on the bench, shouting with both fists up] [toph: blind girl, 12, small, pale seafoam-green eyes, black hair in a bun with a green headband, bangs over her eyes, green-and-yellow Earth Rumble outfit, barefoot | +in the ring, small in the distance, a big earthbender flying out of it]
@@ -20,7 +20,7 @@ Scene: Flashback, the Earth Rumble arena under Gaoling: torchlight, a clay ring,
 Status: proposed
 
 ### 3. The jade letter
-ID: atla-lao-020-3
+ID: atla-lao-img-060
 > He was watching Toph's fingers move across the jade, and he looked like a man watching his daughter win the Earth Rumble all over again.
 
 Subjects: [toph: blind girl, 12, small, pale seafoam-green eyes, black hair in a bun with a headband, bangs, green-and-yellow outfit, barefoot | +fingertips reading a palm-sized jade tablet, lips moving] [lao: man who looks about thirty, black hair, grey-brown eyes, formal green robes *(invented color)*, on a low stone seat | +one finger lifted to his lips, a wink] [katara: Water Tribe girl, 14, brown skin, looped hair, blue clothes, betrothal necklace | +wide-eyed, caught, hand at her necklace] [jade-letter: a flat piece of polished green jade the size of a palm, raised rounded characters standing up from it in columns, a square of silk folded back]
@@ -28,7 +28,7 @@ Scene: Night, a campfire in the stream valley. Close on Toph's fingers moving do
 Status: proposed
 
 ### 4. He didn't move
-ID: atla-lao-020-4
+ID: atla-lao-img-070
 > And then, very slowly, she leaned. It wasn't much.
 
 Subjects: [toph: blind girl, 12, small, black hair in a bun with a headband, bangs, green-and-yellow outfit, barefoot | +sitting on the ground, arms around her knees, shoulder just touching her father's side, face toward the flames] [lao: man who looks about thirty, black hair, formal green robes *(invented color)*, on a low stone seat | +absolutely still, not looking down, not putting an arm around her] [aang: bald boy, 12, blue arrow tattoos, orange and yellow robes | +lying back on a rock watching the stars, Momo on his chest] [momo: small flying lemur, white and grey, huge ears, green eyes]
