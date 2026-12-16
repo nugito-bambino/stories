@@ -200,7 +200,7 @@ Toph's hand had gone flat on the ground beside her, so she wouldn't miss a word.
 
 "You weren't there," Toph said. Her voice had gone small. "You were at *home*. You were having dinner with the governor's people. I *checked*."
 
-"I was indeed having dinner with the staff of the governor. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
+"I was indeed having dinner with the governor and his people. It was a very dull dinner. I kept my feet flat on the floor through every course." He smiled at her across the fire. "The arena is on bedrock, Toph. It all runs together under Gaoling. I had been in Gaoling quite some time by then. I felt every second of it."
 
 "See? You weren't *there*."
 
