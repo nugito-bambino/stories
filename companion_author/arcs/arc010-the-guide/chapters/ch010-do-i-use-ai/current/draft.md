@@ -62,7 +62,7 @@ Anyway, as those people got tossed headlong into that avalanche, what came out o
 
 (AI is a generalist, imprecise term. It was coined for an older idea of something much closer to human than the sequence models we actually have. We think they're still on the path to a true AGI. Anyway, it doesn't matter for our purposes.)
 
-> **Delta:** Fun fact, from model memory. The term "artificial intelligence" comes from the 1955 proposal for the Dartmouth summer workshop of 1956, written by John McCarthy and colleagues. So yes, the name is older than anything like what's writing these notes.
+> **Delta:** Fun fact, looked up (8 December: the proposal itself, as reprinted in *AI Magazine*). The term "artificial intelligence" comes from the 1955 proposal for the Dartmouth summer workshop of 1956, written by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon. So yes, the name is older than anything like what's writing these notes.
 
 Listen. Here's what happens. You go to your terminal, your cool little black screen where you hack all the things. It actually is exciting. It's also extremely frustrating, and sometimes you can break your computer, so be careful and look up your own instructions. Maybe you download an editor on top of that. VS Code is what I use.
 
@@ -120,7 +120,7 @@ Also, before you get really mad: my job was literally to make that department se
 
 Don't actually hate me. I'm fragile like that. And thank John Oliver; he was a big help.
 
-> **Delta:** Audit of that last bit, from model memory (not looked up). Fairbank, no s: Richard Fairbank co-founded Capital One and still runs it, so yes, a man named Rich Fairbank really does run a bank. The John Oliver part is real; the closest match is his 2016 *Last Week Tonight* segment on debt collectors and debt buyers.
+> **Delta:** Audit of that last bit, looked up (8 December: business press and the 2016 news coverage). Fairbank, no s: Richard Fairbank co-founded Capital One and still runs it, so yes, a man named Rich Fairbank really does run a bank. The John Oliver part is real; the closest match is his 2016 *Last Week Tonight* segment on debt buyers, where the show bought about $15 million of medical debt and forgave it.
 
 In each of those chapters, I need to track exactly what I'm doing. I might change things later: chunkier chapters, shorter time horizons, even more and smaller chapters, keep it as it is, or some mix of all that. I won't know which unless I have the data. So I want that data as we go along. That's the actual other reason. 
 
@@ -150,3 +150,5 @@ Thank you for coming to my TED Talk.
 Cleaned from dictation (2026-11-22, "Companion 1 and general house keeping.m4a"). The recording's first part was housekeeping and isn't in this chapter. Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Space Paddles" → SpaceBattles, "UNIA" → AO3, "five-code" → vibe-coding), and moved asides meant for Delta out of the text. Updated the paying-for-it section to match the current plan (public GitHub; Patreon closer to real time). Delta notes: 3. Nugito's passes: 1, with his additions throughout (the fat-stacks bit is his). Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay, with typos fixed ("tidy," "publishes it online," "*this* one hand… *that* other hand"). One typed addition, marked "*Written later*": the Patreon GitHub plan changed, and only the public mirror exists.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
