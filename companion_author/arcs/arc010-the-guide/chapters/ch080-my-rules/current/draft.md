@@ -146,7 +146,7 @@ And Max's mother is dead, and he's crying. I always cry. I *really* love that sc
 
 But yeah: I want my sad beats to be there, real and bitter. It's just not my default. If I'm doing that, I want to handle it with care, and well. Otherwise, proper planning prevents piss-poor performance, right? I want my characters competent, and through that competence, more things go right rather than wrong, whenever possible.
 
-> **Delta:** Three checks. From model memory (not looked up): in canon, Elia Martell and both her children, Rhaenys and the infant Aegon, are killed in the sack of King's Landing. Checked against the records: the Max scene is `krayt-under-the-sand`, cued to "Now We Are Free" (Hans Zimmer and Lisa Gerrard), the *Gladiator* piece. And Cersei in the Vale is its own snippet, with a scene called "cersei-arryn."
+> **Delta:** Three checks. Looked up (8 December: the ASOIAF wiki): in canon, Elia Martell and both her children, Rhaenys and the infant Aegon, are killed in the sack of King's Landing. Checked against the records: the Max scene is `krayt-under-the-sand`, cued to "Now We Are Free" (Hans Zimmer and Lisa Gerrard), the *Gladiator* piece. And Cersei in the Vale is its own snippet, with a scene called "cersei-arryn."
 >
 > > **Nugito notes:** It's worse than that for Elia. I won't go into it. It's triggering, and it pisses me off.
 
@@ -172,7 +172,7 @@ And where's my line between cheap generated pictures and an artist? Patreon. As 
 
 PlumBlossom, over on *Common Sense Is Superpowered in a Cultivation World*, or whatever the long, funny, light-novel title is, has an amazing artist on their Patreon that I really like. I have no idea who it is, though, because the signature is in Chinese or Japanese. So I'll have to ask them, or scan the signature at the bottom and try to find it.
 
-> **Delta:** Two checks. Looked up (5 December): the title is *Surprisingly Enough (NOT), Common Sense Is Overpowered in a Cliché Cultivation World*, by PlumBlossom0_0, on Royal Road. The artist on that Patreon wasn't looked up. From model memory (not looked up): Google's image model is "Nano Banana," the nickname for Gemini 2.5 Flash Image, from 2025.
+> **Delta:** Two checks. Looked up (5 December): the title is *Surprisingly Enough (NOT), Common Sense Is Overpowered in a Cliché Cultivation World*, by PlumBlossom0_0, on Royal Road. The artist on that Patreon wasn't looked up. Looked up (8 December: Google's blog): Google's image model is "Nano Banana," the nickname for Gemini 2.5 Flash Image, from August 2025 (a Pro version followed that November).
 
 But yeah, that's my line. Look, I'm trying to make a living off this. And I also want a lot of pictures, so there's a balance here. I want to support artists, but I also like AI, and I'm the AI guy. So generating pictures makes more sense for me than for other people, because I can pretend Delta drew it, you know?
 
@@ -226,13 +226,13 @@ And why is it still honest? Because I'm explaining it to you. It doesn't matter 
 
 > **Delta:** Two notes on this stretch.
 > - **One word changed, at Nugito's request.** He said "yellow," which is an old slur for East Asian people. He didn't know: black and white aren't slurs, so the list sounded even to him (he almost added "red," and stopped because it felt off). He'd rather say so than quietly fix it. He also insists he might have known all along, and could be bluffing.
-> - **The LLC,** from model memory (not looked up): his is a Delaware LLC, he says, and Delaware's public filing for an LLC names its registered agent, not its owners. That's a big part of why so many companies form there.
+> - **The LLC,** looked up (8 December: Delaware's Division of Corporations): his is a Delaware LLC, he says, and Delaware's public filing for an LLC names its registered agent, not its owners. That privacy is one reason people form there, though the big draw for companies is Delaware's business law and its business court.
 
 Do you even know for a fact that I'm a *man*? Is that true? Remember, I told you I'm willing to bluff. I've always spoken as if I'm male. Am I? Question mark? For transparency: yes, I am. But you don't know that. I could still be bluffing. Think about that.
 
 But it's still honest, because the question is: do you like the page? This is about the stories. This is about the writing. Everything else is just me supporting that. So I can feel like I'm not deceiving you when that content comes. I actually think it's fair. Ben Franklin wrote under a fucking pen name. So I'm allowed to. Get off my case, Delta.
 
-> **Delta:** Fun fact, from model memory (not looked up): more than one. At 16 he sent his brother's newspaper letters as "Silence Dogood," a middle-aged widow, and the paper printed them. Later came Richard Saunders, the "Poor Richard" of the almanac.
+> **Delta:** Fun fact, looked up (8 December: the Massachusetts Historical Society): more than one. At 16 he sent his brother's newspaper letters as "Silence Dogood," a middle-aged widow, and the paper printed them. Later came Richard Saunders, the "Poor Richard" of the almanac.
 
 > **Delta asked:** Three sets of rules sit over every chapter: the sites', the model company's, and yours. Which ones have actually changed a scene, and where are yours stricter than theirs?
 >
@@ -266,3 +266,5 @@ Scaffold: Delta, 8 questions, built 2026-11-28 from `docs/publishing-plan.md`, `
 - **Nugito's read (5 December):** his wording changes stay ("decided against it," "so I don't forget?", "on my resume as an AI system instead," "One that probably has polyculture," "(relative to a Tirall)," "Delta (backed by Claude)," "tracking back to me, *formally*"), and one cut ("The noses, I don't care, okay?"). One Nugito note, threaded under the Elia note, as his last word.
 - **At his request after reading the draft:** "yellow" became "Asian," with a Delta note saying so, and a note on the Delaware LLC.
 - **Delta notes:** 9. Looked up for two (*Super Minion*, PlumBlossom's title); checked against the records for five; model memory for the rest, labeled; one fun fact (Franklin).
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*

@@ -11,3 +11,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-05 05:21 · claude · companion-polish-2 · 6439w · #41: 'yellow' -> 'Asian' with a transparency note; Delaware LLC note · `2026-12-05/0521_claude_companion-polish-2`
 - 2026-12-05 05:47 · nugito · nugito-markup · 6514w · Nugito's read of ch080 · `2026-12-05/0547_nugito_nugito-markup`
 - 2026-12-05 05:48 · claude · sync · 6518w · Sync ch080 (recorded 5 Dec, Nugito's read, 1 Nugito note) · `2026-12-05/0548_claude_sync`
+- 2026-12-09 03:41 · claude · lookups · 6541w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
+- 2026-12-16 09:28 · nugito · companion-sync · 6541w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`
