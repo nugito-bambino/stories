@@ -1,6 +1,7 @@
 scene: ch010-the-mountain-comes-looking
 title: "The Mountain Comes Looking"
 episode_slot: end of 2x08 "The Chase", straight into the night after
+when: "the end of \"The Chase\" (2x08), and the night after"   # reader-facing, for the post block (16 Dec)
 pov: Sokka, close third, past
 pov_zettel: zettelkasten/char-005-sokka.md
 present: [char-001-lao, char-002-toph, char-004-katara, char-006-aang]  # plus Zuko, Iroh (canon, brief), Appa, Momo
