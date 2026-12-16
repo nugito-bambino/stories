@@ -89,7 +89,7 @@ If you don't like it, don't pay me for it. The Patreon's only for chapters ahead
 > **Material** (from the repo, plus the looked-up cases from ch100):
 > - Your words, ch010: "(I understand I'm supposed to support artists... If you want me to support artists, help me reach my Patreon goals or whatever, and I'll send them money too.)"
 > - Your rule (18 November): images stay in each chapter's sidecar, outside the story; reader opinion on AI art "isn't a blocker."
-> - The plan since 29 November: a post carries only a pointer (`[Image atla-lao-070-1: Sitting on nothing]`) and the full description in its end notes, for readers to picture or generate themselves. Pictures get added under the same ID later, labeled AI render or human commission.
+> - The plan since 29 November: a post carries only a pointer (`*[Image 270: Sitting on nothing, see notes]*`) and the full description in its end notes, for readers to picture or generate themselves. Pictures get added under the same ID later, labeled AI render or human commission.
 > - Your answer in ch080: as Patreon goals hit, set aside a share of the money, let patrons vote on which pictures to commission, and pick the artists yourself. "Supporting artists is a different problem from making sure my work has consistent art." Counted 5 December: still no image made.
 > - Looked up (court filings and law-firm summaries, checked 28 November 2026): the artists' own case, *Andersen v. Stability AI*, is still in pre-trial. In the UK, Getty's case against the same company mostly failed on copyright in November 2025.
 

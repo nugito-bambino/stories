@@ -1,0 +1,11 @@
+who: claude
+what: label-update
+why: 'Image pointer example updated to the work-wide numbering (decision #17); label only'
+when: 2026-12-16 20:27 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: b80ed95c
+parent: 2026-12-16/0928_nugito_companion-sync
+lint_tics: 0
+words: 6664
+watchlist_hits: 0

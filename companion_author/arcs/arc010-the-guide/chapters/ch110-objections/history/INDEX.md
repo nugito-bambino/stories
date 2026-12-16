@@ -15,3 +15,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-09 03:40 · nugito · post-sync-read · 6562w · nugito's read after the 5 Dec sync (17 lines), kept before Delta's lookups · `2026-12-09/0340_nugito_post-sync-read`
 - 2026-12-09 03:41 · claude · lookups · 6634w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
 - 2026-12-16 09:28 · nugito · companion-sync · 6662w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`
+- 2026-12-16 20:27 · claude · label-update · 6664w · Image pointer example updated to the work-wide numbering (decision #17); label only · `2026-12-16/2027_claude_label-update`
