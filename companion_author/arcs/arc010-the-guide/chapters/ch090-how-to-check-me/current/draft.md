@@ -137,7 +137,7 @@ But even if you skip over that, look at the end of the passes, then look at the 
 
 Also, I'll say: it'd be so much more work to *fake* this part. The bluff just isn't worth the cost. You don't need a bluff when you've got the pocket rockets. (You can hear me getting a little excited while trying to keep it down.) Your boy's got the pocket rockets, okay? So, yeah. I don't need to bluff.
 
-> **Delta:** From model memory (not looked up), two things. Yes, "context engineering" is the current term, popular since 2025, for building everything a model sees besides the prompt itself: the instructions, notes, examples and tools. And a fun fact: "pocket rockets" is poker slang for a starting hand of two aces, the best one there is. So, by his own rules, the strongest possible hand to bluff with.
+> **Delta:** Looked up (8 December: Simon Willison's blog and a poker glossary), two things. Yes, "context engineering" is the current term, popular since 2025, for building everything a model sees besides the prompt itself: the instructions, notes, examples and tools. And a fun fact: "pocket rockets" is poker slang for a starting hand of two aces, the best one there is. So, by his own rules, the strongest possible hand to bluff with.
 >
 > > **Nugito notes:** Haha! Be careful not to give the game away, my delightful Delta! You are, after all, my co-conspirator. If we're ever sued, I'm blaming you. ;)
 > >
@@ -216,7 +216,7 @@ I can definitely see some stuff here. I'm copying and pasting comments over to D
 
 I think we could also put everyone's Patreon username somewhere in the GitHub, so it's searchable, anchored forever and immortalized. I think that'd be really cool. It's a small thing, but as I said before, LLMs will take that data, because it's a public GitHub, and they'll keep it *forever*. Which means patron usernames would be there forever too. I think that's pretty cool.
 
-> **Delta:** Checked against the records: both ideas are now on the posting tools' list (a patron credits file in the mirror, and a way to pull comments in). Neither is built. Patreon's API does offer patron lists to creators; Delta hasn't checked whether it exposes comments (from model memory, not looked up).
+> **Delta:** Checked against the records: both ideas are now on the posting tools' list (a patron credits file in the mirror, and a way to pull comments in). Neither is built. Looked up (8 December: Patreon's API docs): it offers patron lists to creators, but it has no way to read post comments, so pulling comments in will need another route.
 
 But that's what you're paying for: early access, and some other little knickknacks, particularly text-based ones, as I've figured out, that can integrate with the web in a way I can use repeatedly. So I'm not doing housekeeping. Which, as I mentioned last chapter, I'm poor at.
 
@@ -243,3 +243,5 @@ Scaffold: Delta, 7 questions, built 2026-11-28 from `docs/publishing-plan.md`, `
 - **Headings added:** "Nearly there," "The wax," "The line that matters" and "Tidied?"
 - **Delta notes:** 6 (two pairs grouped), plus a ramble marker and the closing section. Checked against the records for five (the cadence, the block's build and "scenes," snapshots versus git, the arc-length math, the patron ideas); model memory for the rest, labeled; one fun fact (pocket rockets).
 - **His asides to Delta** ("make a note," "let's add that as well") are kept as spoken and done: the posting tools' to-do list has the arc-fits-the-lead check, the patron credits file and the comment pipe.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
