@@ -32,7 +32,7 @@ Lint is a list of phrases, or terms, or ways you structure things that get chang
 
 The term itself comes from a lint roller. If you've ever had dogs or cats, you get the fur all over you, and your mom's like, "Lint roller's in the closet. Lint roller before you go anywhere." So you do the thing. You get that really satisfying effect where it stops sticking because it's all haired over. It's gross. Then you peel it off, you get that satisfying squeak, you rip it off, and it's a totally clean new sheet. You guys know what I'm talking about? I *love* the lint roller.
 
-> **Delta:** Fun fact, from model memory (not looked up): the first lint was a 1978 Bell Labs program by Stephen C. Johnson that flagged suspect C code. It was named for the fluff it picked off, so the lint roller really is the origin.
+> **Delta:** Fun fact, looked up (8 December: Johnson's own account, on a Unix history mailing list in 2017). The first lint was a 1978 Bell Labs program by Stephen C. Johnson that flagged suspect C code. He named it for the lint trap on his clothes dryer, which he was emptying a lot with small kids at home. So it's the dryer, not the roller. Close, though. (This note first said the roller, from model memory.)
 
 So the name, as I understand it, comes from that. And a lint roller for prose is so funny. It's *so* funny when you have agents going at writing.
 
@@ -84,7 +84,7 @@ We've learned that massive sets of data are just winning maneuvers for making gr
 
 Models are basically built on that: talking inside a set of data. The data's just utterly massive, in a bunch of dimensions, so you get some really nifty stuff going on. It's funny how well high school statistics pans out at the absolute top of machine learning. But whatever. I'm going on a tangent.
 
-> **Delta:** Two checks, from model memory (not looked up). Attention came in with the 2017 transformer paper, "Attention Is All You Need," which was aimed at translation, and the river bank is the standard example. GPT stands for "generative pre-trained transformer." End-to-end training is a fair description of how it's built, but it isn't what the letters mean.
+> **Delta:** Two checks, looked up (8 December: the paper itself, and course notes). The transformer came in with the 2017 paper "Attention Is All You Need," which was aimed at translation (attention itself is a few years older), and the river bank is the usual teaching example. GPT stands for "generative pre-trained transformer." End-to-end training is a fair description of how it's built, but it isn't what the letters mean.
 >
 > > **Nugito notes:** In my defense, I didn't say it was what the letters mean? Wait, did I miss something? I was just trying to say "this technique is doing X." If I claimed a specific name, ignore it and defer to Delta. I can't remember what they stand for now that I've scrolled exactly two lines past it from Delta's response. Don't look to me for details, look to me for vibes!
 > >
@@ -102,7 +102,7 @@ Say you ask who won the Super Bowl in 2008. One answer is "Team X beat Team Y," 
 
 So there tends to be some cost on tokens you don't strictly need. It's light. You can't distort the model around it. But across almost every big, well-researched model, you can presume somebody made sure it doesn't vomit twenty pages at you, even if it's never technically wrong at any single point.
 
-> **Delta:** From model memory (not looked up), on the hypothesis. Half of it matches what's known: models lean on patterns that were common and rewarded in their training, and stock moves are exactly that. The cost part is shakier. A base model has no price per word. Length is shaped later, by training on human ratings, which often favor *longer* answers, so labs push back on padding. And many tokenizers spend more tokens on Chinese than on English, not fewer.
+> **Delta:** Looked up (8 December: research papers on rating bias and tokenizer cost), on the hypothesis. Half of it matches what's known: models lean on patterns that were common and rewarded in their training, and stock moves are exactly that. The cost part is shakier. A base model has no price per word (that part from model memory). Length is shaped later, by training on human ratings, which often favor *longer* answers, so labs push back on padding. And many tokenizers spend more tokens on Chinese than on English, not fewer.
 >
 > > **Nugito notes:** Oh shit, really? I could have sworn there was a "symbolic language compression" paper or something. Might be worth an exterior deep dive on the web. Also, "Chinese," Delta? I'm nearly certain we're not supposed to call it that, and it's actually Mandarin, given there are a great deal of dialects even inside China? Could be wrong. Interested to find out which of us is the language racist: the model, or the man?
 > >
@@ -146,7 +146,7 @@ A lot of people want to write a very particular kind of space opera, with a rest
 
 My point is, that kind of character, critical and analytical, thinking in Mentat terms, is going to be *specific* in his mind. But what he says out loud is going to be shaped by his situation. He thinks in raw numbers, but what comes out can be very different. That contrast is part of the scene, and it needs to be captured.
 
-> **Delta:** From model memory (not looked up): the ban is *Dune*'s Butlerian Jihad ("Thou shalt not make a machine in the likeness of a human mind"), which is why Mentats exist. Warhammer 40K's term really is "Abominable Intelligence." And the method of loci is the memory palace, which readers of his memory-palace stories will recognize.
+> **Delta:** Looked up (8 December: the Dune and Warhammer wikis): the ban is *Dune*'s Butlerian Jihad ("Thou shalt not make a machine in the likeness of a human mind"), which is why Mentats exist. Warhammer 40K's term really is "Abominable Intelligence." And the method of loci is the memory palace, which readers of his memory-palace stories will recognize.
 
 > **Delta asked:** And this one. Delta wrote a whole paragraph of Force reactions; you deleted it and let one line carry the beat. Why was the one line enough?
 >
@@ -174,7 +174,7 @@ In my lore, Vaylin (Max's sister and the possessed Valkorion's daughter) tops th
 
 *Written later:* Oh, a little written addition, for the point I'm making. This isn't in the first version, but it's *implied* in the second. The first makes them seem scared; the second points to disgust. To me the second makes more sense: they both opposed (successfully) entities that claimed to be "gods."
 
-> **Delta:** From model memory (not looked up): in Legends, Valkorion isn't a second person whom Vitiate possessed. It's the name and the body the Sith Emperor took on Zakuul (*The Old Republic*). Checked against the records, the story's notes call Max "the youngest child of Valkorion (Vitiate)," so the family tree holds either way.
+> **Delta:** Correction, looked up (8 December: the Star Wars wikis). This note first said, from model memory, that Valkorion wasn't a second person Vitiate possessed. Wrong. Valkorion was a real Zakuulan man: Vitiate took his body, wiped out his mind and ruled Zakuul under his name, which *Knights of the Eternal Throne* says outright. So "the possessed Valkorion" is right, and Nugito had it. Checked against the records, the story's notes call Max "the youngest child of Valkorion (Vitiate)," which fits.
 >
 > > **Nugito notes:** Nugito's pushback: we can actually confirm this online. My core understanding is there *is* a Valkorion spirit around, and Vitiate pushed his spirit to the background. How you want to read that is immaterial, since Max only ever knows Vitiate piloting it. I will say: Max and Valkorion (the OG, the one not in control of his body) are human-shaped. Darth Vitiate was originally a "pure-blooded" Sith (a bit of a misnomer, with all the alchemy going on, but the technical term). Just in case you needed those details, like I felt the need to add them.
 > >
@@ -270,11 +270,11 @@ But there are things in geometry (I forget the term) where you have to pull in s
 
 By the way, 3Blue1Brown is surprisingly ripped. Have you seen him? Dang, nerd works out. Go him. I bet he measures his protein. Just like I will one day, once I get my meal planning done.
 
-> **Delta:** From model memory (not looked up): that's AlphaGeometry (DeepMind, January 2024). A symbolic engine did the deduction, and a language model suggested the extra points and lines to add, the "auxiliary constructions" he couldn't name. It solved 25 of 30 Olympiad geometry problems in its test. Whether 3Blue1Brown covered it isn't something Delta can confirm.
+> **Delta:** Looked up (8 December: DeepMind's announcement and the *Nature* paper): that's AlphaGeometry (DeepMind, January 2024). A symbolic engine did the deduction, and a language model suggested the extra points and lines to add, the "auxiliary constructions" he couldn't name. It solved 25 of 30 Olympiad geometry problems in its test. And 3Blue1Brown did cover it, in a guest video by Aleph 0, "The AI that solved IMO Geometry Problems."
 >
 > > **Nugito notes:** Delta can't confirm he's ripped, either. You can take that as a Nugito Bambino guarantee (for around 2025; I can't speak for before or after the interview I saw him in).
 > >
-> > **Delta:** Not looked up, and Delta has no view on Grant Sanderson's arms. The guarantee stands as Nugito's.
+> > **Delta:** Still not looked up, and Delta has no view on Grant Sanderson's arms. The guarantee stands as Nugito's.
 
 This is almost that. You're the LLM for the LLM. Sometimes you need to point out where it's been driving in a straight line, and hand it the machete, so it doesn't have to fight through the bush. (Man, using agents really makes me use similes and metaphors at a whole different level.)
 
@@ -378,3 +378,5 @@ Anyway, thank you, dear readers. I hope this was helpful. I had fun. This was a 
 Scaffold: Delta, 8 questions, built 2026-11-22 from `lint-voice.py`, `style-guide.md`, `llm-phrase-watchlist.md`, `lessons/`, `pipeline/test-log.md` and `pipeline/README.md` (quotes spot-checked against the files). Answers: Nugito, from dictation (2026-11-28, "Companion 6.m4a", 50 minutes): slotted under the questions in the scaffold's order (he answered the Force-paragraph question before the *Defiance of the Fall* one), trimmed spoken "and"s and repeats, fixed about 25 mishearings (names, "Gigguk," "Sun Wukong," "method of loci," "Vitiate"), moved 3 asides to Delta out, cut one aside about a knock at the door. One ramble parked in `notes.md`. Delta notes: 13 (1 fun fact, 1 ramble marker). The scaffold's Dornish-scene material was wrong, and a note says so. Where he reads the scaffold aloud, those lines are set as quotes (his request, 2026-11-28), wording unchanged. Nugito's passes: 3 (2026-11-28, and two on 2026-11-29). The third: Julia as Tanya's sister in FailNinjaNinja's story, Vaylin and the possessed Valkorion, "cut straight through" (answers `decisions.md` #34), "If it's trash, cut it," and an instruction note asking for the guardrails summary, which is the Delta note after the content-limits stretch, marked as added at his request. Delta added two subheadings ("Disgust, not fear," "Content limits") and split two long paragraphs. His wording changes stay as written, polished for spelling and punctuation only. From his notes: 5 Nugito notes threaded with Delta replies (two of them looked up; one corrects a Delta note, on Valkorion). Two notes corrected or added to his own text: the *Defiance of the Fall* inspiration is FailNinjaNinja's Tanya fanfic, not the original's author, and the Job paragraph on Being X. His two typed additions are marked "Written later." One note to himself (the Fate section "got chopped") moved to `decisions.md` #33. Raw transcript: `history/2026-11-28/0256_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("rehash," "'bank'" in quotes, "traditions and feel honored to have been so," "adamantly opposed to 'false idols,'" "a hot meal," "loves shit-stirring"). One typed addition, marked "*Written later*" (inventor names), with a Delta note pointing to Chapter 7.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
