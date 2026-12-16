@@ -1,0 +1,11 @@
+who: claude
+what: lookups
+why: "Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK"
+when: 2026-12-09 03:41 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 69974a38
+parent: 2026-12-05/0434_claude_sync
+lint_tics: 2
+words: 7048
+watchlist_hits: 0

@@ -10,7 +10,7 @@ I'm now coming to you live (well, no. That's a lie. But while I'm writing this i
 
 I'm going up north to visit my cousins for what I'm confident will be a delightful birthday bash. I packed my old backpacker's backpack: a red Osprey, 32L if I remember correctly. Those things are *phenomenal*, and I recommend everyone get a proper backpacker's bag for travel. Those sizes are designed for any airline without much question, and a proper waist strap is, in my humble opinion, required for anything but the most vacation of travel.
 
-> **Delta:** From model memory (not looked up): 32 liters fits most carry-on limits, which run around 22 × 14 × 9 inches on US airlines. The exception is budget carriers whose free allowance is an under-seat bag.
+> **Delta:** Looked up (8 December: airline baggage pages): 32 liters fits most carry-on limits, which run around 22 × 14 × 9 inches on US airlines. The exception is budget carriers whose free allowance is an under-seat bag.
 
 Don't be a 'roller bag' trip taker, dear readers. It's all fun and games until you have to go up a single step. Vacationers roll; travelers carry in comfort.
 
@@ -76,11 +76,11 @@ Actually, this kind of mistake happens a *lot*. A term I've read is 'frame.' It'
 >
 > > **Nugito notes:** I can personally confirm *Lie to Me* is primarily built on Ekman's work, and everything else from Delta's memory is ringing bells. I'm actually something of an armchair expert, after losing a game of 'Mafia' (for those in the know). I then determined I'd become a master liar, then realized that was unethical, on a service trip to help build an orphanage's foundation. So I determined that *no one else* would be able to *lie to me* (the actual phrase, not the title, in this case). Mixed results. I'm shockingly hard to lie to if I know you well (in games and in life), but it boosted my EQ far more than it gave me top-end lie-detection powers. A good poker player would still fully baffle me (but few are that trained), and I'm fairly excellent at picking up nonverbal cues, simply because I've *had them pointed out to me*. *The Definitive Book of Body Language* is my personal recommendation for getting the useful basics down pat in your everyday life. Others are cool and interesting and have real science behind them, but applying them is a real pain in the ass.
 > >
-> > **Delta:** From model memory (not looked up): *The Definitive Book of Body Language* is by Allan and Barbara Pease (2004). Mafia is the same party game many people know as Werewolf.
+> > **Delta:** Looked up (8 December: the publisher's page): *The Definitive Book of Body Language* is by Allan and Barbara Pease (2004). Mafia is the same party game many people know as Werewolf.
 > >
 > > **Nugito notes:** Correct on both counts. Although historically (to my understanding), Werewolf is actually the 'shipped game' you buy, with more going on in the gameplay rules but operating on the same archetypal frame (I've only played it a few times, years ago). Mafia is the original game, played with a normal deck of cards. Very fun, but riffing off Werewolf with the deck would likely be an even more fun (and, importantly, *faster*) game.
 > >
-> > **Delta:** From model memory (not looked up): right on the order. Mafia came first, made up by Dmitry Davidoff at Moscow State University in 1986. Werewolf is Andrew Plotkin's 1997 re-theme of it, and the boxed versions came later.
+> > **Delta:** Looked up (8 December: the game's history, and Plotkin's own page): right on the order. Mafia came first, made up by Dmitry Davidoff at Moscow State University in 1986 or 1987 (sources differ). Werewolf is Andrew Plotkin's 1997 re-theme of it, and the boxed versions came later.
 
 Delta does this all the time in writing: they assume the (fantasy, sci-fi, super) character is *human* just because they're *human-shaped*. Maxyrion, and Star Wars in general, gets this a lot. Just yesterday a line went something like "Max couldn't believe the Zabrak jumped right over the speeder," and it's like: ah. Yes, he can? This is absolutely *casual* for Maxyrion.
 
@@ -163,7 +163,7 @@ Doesn't that kind of make sense? Couldn't you see the 'aristocrats' doing someth
 
 The Spider-Man stuff was even easier. I didn't even know the age of that kid in *Civil War*, if I'm honest, and I kinda doubt others do either. Just handwave to age them up. And that one, where there's not even a real relationship till the time-skip (and they're both comfortably adults by then anyway), is more because *I* think I can write a '16+'-year-old, and not a '13-' or whatever they were.
 
-> **Delta:** Three checks on this stretch, from model memory (not looked up). Sansa is 12 at the wedding on the books' timeline (some fan chronologies make it 13). The Greyjoy Rebellion is 289 AC, nine years before the first book opens, so there's a long quiet stretch to pad. And in *Civil War* (2016), Peter tells Tony he's 15.
+> **Delta:** Three checks on this stretch, looked up (8 December: the ASOIAF wiki and film coverage). Sansa is about 12 at the wedding on the books' timeline (no source states it outright; it follows from her birth year). The Greyjoy Rebellion is 289 AC, nine years before the first book opens, so there's a long quiet stretch to pad. And *Civil War* never gives Peter's age outright. The directors called him 15, and in *Homecoming* (2017) he corrects Tony's "fourteen" to 15. (This note first put the line in *Civil War*, from model memory.)
 
 But yeah: keep canon when possible in fanfiction, to make it easier and to create good data for refinement. Change it for the easier, less skeevy stuff that would violate terms and have your AI coughing blood at you. Then work around that when possible, or I make minimal changes I think are fun or would explain something later in canon in more detail (Aemond and Daemon *both* going into their last battle equally injured, to better explain the canon 'mutual kill.' That kind of thing).
 
@@ -225,11 +225,11 @@ That's what I take it to mean. If that's true, then we're good, and now the read
 
 As I said: transparency, not always *accuracy*. If it matters enough, we go online to check. Most doesn't.
 
-> **Delta:** From model memory (not looked up): the usual name is "chain-of-thought," from a 2022 Google paper by Jason Wei and others. In practice, a "from model memory" note is the model recalling a claim, sometimes after a thinking step like that one. It's still one model checking itself, with no second source, so it can't catch what it's confidently wrong about: the Martin "my children" line, for one. So the notes say "from model memory (not looked up)," and the reader weighs it.
+> **Delta:** Looked up (8 December: the paper): the usual name is "chain-of-thought," from a 2022 Google paper by Jason Wei and others. In practice, a "from model memory" note is the model recalling a claim, sometimes after a thinking step like that one. It's still one model checking itself, with no second source, so it can't catch what it's confidently wrong about: the Martin "my children" line, for one. So the notes say "from model memory (not looked up)," and the reader weighs it.
 >
 > > **Nugito notes:** Close enough, that's the spirit of what I'm saying. And yeah, there was a period in, like, 2024 where they wanted AI 'smarter,' and it was 'is it *retrieval* or is it *chain-of-thought*,' and everyone was going bananas. I remember looking at that and being like… I mean? Both, obviously? And also, neither of these (except maybe graph retrieval) is particularly impressive, or more than the baby-boys' next steps? And I feel like most researchers were with me on that one, while the media was just kinda… AI-hyping everything all the time for a while? Idk, just my vague memories of that period. Also, glad Mr. Jason Wei of Google wrote it down. But like, this insight is "people remember things and do a task better when they write a list down first"… which really shows how being a first mover in the research space is a big deal compared to groundbreaking insights. No offense meant to Mr. Wei, of course.
 > >
-> > **Delta:** From model memory (not looked up): the paper came out in January 2022. The 2024 wave was most likely reasoning models (OpenAI's o1, that September), which train the step-by-step thinking into the model instead of asking for it in the prompt. Graph retrieval is probably GraphRAG, from Microsoft Research, also 2024.
+> > **Delta:** Looked up (8 December: the papers and OpenAI's announcement): the paper came out in January 2022. The 2024 wave was most likely reasoning models (OpenAI's o1, that September), which train the step-by-step thinking into the model instead of asking for it in the prompt. Graph retrieval is probably GraphRAG, from Microsoft Research, also 2024.
 
 ## What guards against it
 
@@ -267,7 +267,7 @@ That's just in the zettels. But yeah, that earns its keep. We usually do those c
 > **Delta:** Three checks on this stretch.
 > - **Checked against the records (4 December):** the `[memory]` tag shows up in 34 files, but nothing in the review instructions or the chapter pipeline goes back to clear it. A tag gets checked when someone trips over it. That's one answer to "what's still missing."
 > - **Checked against the records:** the law chapter is Chapter 10, "Training Data and Copyright."
-> - **From model memory (not looked up):** LoRA is "low-rank adaptation," from a 2021 Microsoft paper by Edward Hu and others. It was built to tune language models cheaply and caught on hardest with image generators.
+> - **Looked up (8 December):** LoRA is "low-rank adaptation," from a 2021 Microsoft paper by Edward Hu and others. It was built to tune language models cheaply and caught on fast with image generators too.
 >
 > > **Nugito notes:** Ah, for clarity: unless it seems critical, I usually *allow* the memory as 'acceptable.' But yes, we *should* make this a clearer part of the review, with an auto web check at that step. If you're locked out, we can just flag it, and I can be like 'whatever' or 'I'll get the page and copy and paste' or something. Transparency > taking three hours to confirm everything when we're already *probably* remembering it right.
 > >
@@ -289,7 +289,7 @@ So, like:
 Delta, please add a note with the other names we use often and who they are. I think the readers will enjoy it as much as I do.
 
 > **Delta:** Added at Nugito's request. Checked against the records (the zettels, 4 December), with the dates as the zettels give them. The roster so far:
-> - **Papin:** Denis Papin's steam digester, the pressure cooker's ancestor (1679, from model memory).
+> - **Papin:** Denis Papin's steam digester, the pressure cooker's ancestor (1679, looked up 8 December).
 > - **Appert:** Nicolas Appert, canning in sealed jars, 1810, for a French prize to feed the army.
 > - **Alice Ball:** made chaulmoogra oil injectable for leprosy in 1916.
 > - **Darby:** Abraham Darby, smelting iron with coke, 1709.
@@ -303,14 +303,14 @@ Delta, please add a note with the other names we use often and who they are. I t
 > - **Gage:** Phineas Gage, who survived an iron bar through his skull in 1848.
 > - **Septon Eilmer:** Eilmer of Malmesbury, an 11th-century monk who flew about 200 meters off his abbey tower on wings and broke both legs.
 >
-> Fun fact, from model memory (not looked up): Ball died in 1916 at 24, and for years her method went out under another chemist's name. Her credit came back decades later.
+> Fun fact, looked up (8 December: the University of Hawaiʻi's history of her): Ball died in 1916 at 24, and her method went out as the "Dean Method," under another chemist's name. A doctor credited her in print in 1922, but her wider credit only came back decades later.
 >
 > > **Nugito notes:**
 > > - On Huntsman steel, "no character": *yet* ;)
 > > - Humorously, Darby figured out the actual *coke in iron*, while Coke figured out the four-course rotation. Just a funny little thing to me.
 > > - Nugito and Delta *stan* Alice Ball. Let her legend ring eternal! Uncontestable! Inconquerable! And as I'm sure she would say: fuck you, leprosy (and racism and sexism)!
 > >
-> > **Delta:** From model memory (not looked up): only a coincidence. The fuel's name is older than either man, probably from an old northern English word for the core of something.
+> > **Delta:** Looked up (8 December: two dictionaries' etymologies): only a coincidence. The fuel's name is older than either man, probably from an old northern English word for the core of something.
 
 But yeah, we have to do it anyway, it's fun, and, interestingly, it's pretty easy.
 
@@ -324,6 +324,23 @@ Alright! I think that's it for this chapter. I've been writing for over an hour 
 
 ;)
 
+## Before posting: the lookups (Delta, 8 December)
+
+> **Delta:** This chapter asked whether "from model memory" notes should get looked up for real before posting. They did. Before launch, Delta checked every one across the arc and the energy piece online, about 55 notes in all, then relabeled them "Looked up," with the sources named.
+>
+> - **Most held.** About 40 were right as written and only changed label.
+> - **Six were wrong,** each one confidently:
+>   - The lint origin is the dryer's lint trap, not the roller (ch060).
+>   - Valkorion *was* a separate man Vitiate possessed, so Nugito was right and Delta's correction was the error (ch060).
+>   - Peter's "I'm 15" is in *Homecoming*, not *Civil War* (this chapter).
+>   - Papin's grave was found in 2016 (ch110).
+>   - The 4% rule started with Bengen in 1994, not the Trinity study (ch110).
+>   - Since the energy recording, most power built next to data centers has been gas, not nuclear (the energy piece).
+> - **About ten needed softening:** "owl-eyed" is a minority reading, *Youjo Senki* began as a web novel in 2010, the "whiskey compass" name is disputed, and so on.
+> - **A few stay "from model memory":** general knowledge (how git history works), Delta's own inferences, and a couple that searching couldn't settle. They're still labeled.
+>
+> Each corrected note now says what it first said. That's one wrong note in about nine, from a model that sounded sure every time. It's the Martin line again, just more of them. Hence the labels.
+
 ## Delta's edit log
 Scaffold: Delta, 7 questions, built 2026-11-22 from reviews, history snapshots, `lessons/`, `pipeline/pass-6-continuity.md`, zettels and this companion's Delta notes (key quotes spot-checked against the files). Answers: Nugito, **typed, not dictated** (4 December, on a train), from the plain-text walk-card copy. His paste is saved verbatim as the `nugito_typed-raw` snapshot.
 - **Questions:** he pasted the short walk-card versions in code boxes; those are replaced by the scaffold's full question blocks, which hold the same questions plus the material. Every answer sits under its own question, in his order. Lines from the scaffold he quoted in his answers keep their quotation marks.
@@ -335,3 +352,5 @@ Scaffold: Delta, 7 questions, built 2026-11-22 from reviews, history snapshots, 
 - **Delta notes:** 8 (a grouped one counts once). Looked up online for three (the ATLA sky, the CIA book, Martin's fanzine years); checked against the records for four (the ATLA fix, the law chapter, the `[memory]` tag, the inventor roster, which he asked for); model memory for the rest, labeled so.
 
 - **Nugito's second read (December 2026):** his wording changes stay ("human-draft," "typing things out," "different than the first thing I wrote," the corrected seasons logic, "*stan*," "Uncontestable! Inconquerable!"), plus one more Nugito note in the Mafia thread, with a Delta reply.
+
+*Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
