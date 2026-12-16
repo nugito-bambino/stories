@@ -12,3 +12,6 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-05 07:47 · claude · companion-polish-2 · 5835w · Nugito's asks: energy trimmed, CLI tangent tightened, two Papin callbacks cut, percentages corrected · `2026-12-05/0747_claude_companion-polish-2`
 - 2026-12-05 08:16 · nugito · nugito-markup · 6443w · Nugito's read of ch110 (artists line) · `2026-12-05/0816_nugito_nugito-markup`
 - 2026-12-05 08:17 · claude · sync · 6485w · Sync ch110 (recording, tightens, Nugito's read and four additions) · `2026-12-05/0817_claude_sync`
+- 2026-12-09 03:40 · nugito · post-sync-read · 6562w · nugito's read after the 5 Dec sync (17 lines), kept before Delta's lookups · `2026-12-09/0340_nugito_post-sync-read`
+- 2026-12-09 03:41 · claude · lookups · 6634w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
+- 2026-12-16 09:28 · nugito · companion-sync · 6662w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`

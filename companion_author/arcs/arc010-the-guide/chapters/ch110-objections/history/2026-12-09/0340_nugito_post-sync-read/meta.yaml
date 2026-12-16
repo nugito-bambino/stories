@@ -1,0 +1,11 @@
+who: nugito
+what: post-sync-read
+why: "nugito's read after the 5 Dec sync (17 lines), kept before Delta's lookups"
+when: 2026-12-09 03:40 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: 69974a38
+parent: 2026-12-05/0817_claude_sync
+lint_tics: 0
+words: 6562
+watchlist_hits: 0
