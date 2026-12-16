@@ -12,3 +12,5 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-05 04:32 · nugito · nugito-markup · 1883w · Nugito's read-through, ch010-ch070 (Dec 2026) · `2026-12-05/0432_nugito_nugito-markup`
 - 2026-12-05 04:34 · claude · sync · 1984w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
 - 2026-12-05 04:39 · claude · sync · 2133w · Nugito's queue point clarified from the terminal; looked-up Delta reply · `2026-12-05/0439_claude_sync`
+- 2026-12-09 03:41 · claude · lookups · 2214w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
+- 2026-12-16 09:28 · nugito · companion-sync · 2214w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`
