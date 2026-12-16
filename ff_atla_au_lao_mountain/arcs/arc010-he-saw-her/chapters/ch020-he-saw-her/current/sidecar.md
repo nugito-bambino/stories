@@ -1,5 +1,5 @@
 # Sidecar: ch020-he-saw-her (He Saw Her the Whole Time)
-<!-- Outside the text. Pass 7 first run, 2026-11-28. Reruns compare it with the current prose. Status: proposed unless marked. -->
+<!-- Outside the text. Pass 7 first run 2026-11-28; music rerun through the pool and cues placed 2026-12-12. Reruns compare it with the current prose. Status: proposed unless marked. -->
 
 ## Images
 
@@ -37,57 +37,53 @@ Status: proposed
 
 ## Music
 
-*Running score: no cues in the prose yet. Four proposed (6,333 words, about one per 1,600). Longest stretch without a cue: about 2,050 words (the jade letter to the end). Descriptors: `tools/music-selector/scenes/ff_atla_au_lao_mountain/ch020-he-saw-her--*.txt`.*
+*Running score (2026-12-12 rerun, after nugito's review answer): four cues, all in the text. One opening mood cue (the zero), then three turns over 6,450 words, about one per 1,600 to 2,100. Longest stretch: the jade letter to the end, about 2,100 words. Pool rerun fresh with nugito's 12-12 note (vocals fine if they don't take over the scene); the 11-28 answers are kept as alternatives below. Descriptors: `tools/music-selector/scenes/ff_atla_au_lao_mountain/ch020-he-saw-her--*.txt` ("the-stone-house" is the retired 11-28 opener).*
 
-### The stone house: "Aria Math," C418
+### Woke up warm: "A Warm Place," Nine Inch Nails
 > Katara woke up warm, which was the first strange thing.
 
-In text: proposed (opening cue, on its own line above the first sentence)
-Cue line: `*[The stone house: "Aria Math," C418]*`
-Recording: *Minecraft Volume Beta*, 2013, 5:10
-Why: a whole house raised out of the ground overnight, with no chisel marks, from the soundtrack of the game where you raise houses out of blocks of ground. Buoyant synth chords and a steady pulse are there from the first second, warm and a little uncanny, which is Katara's read exactly: generous, odd, a little much. Modern and electronic, not sleepy. It runs about as long as the morning (about 1,550 words, to the evening fire).
-Pool: Claude, Codex, Gemini · picked from Codex (2026-11-28 pass 7)
-Alternatives: "Perpetuum Mobile," Penguin Cafe Orchestra (Codex and Gemini: clockwork plucked strings, "somebody built a whole cottage while we slept"; claimed by ch110 "As far as the water"); "See You Tomorrow," John Powell (Gemini: bouncing marimbas, whimsical warmth); "Merry-Go-Round of Life," Joe Hisaishi (Claude and Codex: the magic-house waltz, more fairy tale); "Spring (It's A Big World Outside)," ConcernedApe (Codex: sunny acoustic chores music)
-Reuse: not placed elsewhere (docs/music-ledger.md); listed as an alternative in ch110-lovely-boomerang
-Status: proposed · verified: no
+In text: yes (opening mood cue, on its own line above the first sentence)
+Recording: *The Downward Spiral*, 1994, 3:22
+Why: the opening mood cue, named for the thing: the chapter starts on "woke up warm" and ends on Toph's "You're warm." A slow, glowing synth wash with a little unease under it, which is Katara's read of the house exactly: generous, odd, a little much. Ambient and modern, no vocals. Replaces the 11-28 opener ("Aria Math," C418), which predates the mood-cue rule.
+Pool: Claude, Codex, Gemini · picked from Claude and Gemini (2026-12-12 rerun)
+Alternatives: "Aqua," Ryuichi Sakamoto (Codex and Gemini: named for water, warm solo piano; the waterbender's version); "Morning Passages," Philip Glass (Claude and Codex: a morning in a house, rippling piano, busier); "To Know, Water," Austin Wintory (Codex: hushed choral glow, 1:58, short); "Aria Math," C418 (Codex, 11-28: a house raised out of blocks of ground; not a mood cue)
+Reuse: not placed elsewhere (docs/music-ledger.md)
+Status: verified (nugito listened, 2026-12-15)
 
-### The fight that doesn't come: "Untravel," Rival Consoles
+### The fight that doesn't come: "I Know You Are but What Am I?," Mogwai
 > The sun went down. The valley went blue, then black.
 
-In text: proposed (on its own line above this paragraph, where Katara thinks *here it comes*)
-Cue line: `*[The fight that doesn't come: "Untravel," Rival Consoles]*`
-Recording: *Persona*, 2018, 5:52
-Why: a gritty oscillating synth loop that starts at once and simply holds its ground at a steady tempo, never breaking. Toph comes out swinging and there's nothing to hit; this is the sound of a stalemate with an immovable, pleasant man, through "You're an earthbender," "A rather old one," and the badgermoles he hoped she'd find. Modern electronic, braced, no melodrama. About 1,100 words.
-Pool: Claude, Codex, Gemini · picked from Gemini (2026-11-28 pass 7)
-Alternatives: "The Border," Jóhann Jóhannsson (Codex: low patient menace, "someone quietly saying no and meaning it forever"; an alternative in ch010); "Wanna Fight," Cliff Martinez (Gemini: rigid analog synth, braced for a fight that doesn't come); "Paul's Dream," Hans Zimmer (Claude: the *Dune* palette nugito named for Lao, a parent's secret; 7:03, longer than the stretch); "Hand Covers Bruise," Trent Reznor and Atticus Ross (Gemini: drone plus a stark piano, the best fit, but claimed by ch090 "Grandmaster")
-Reuse: not placed elsewhere (docs/music-ledger.md)
-Status: proposed · verified: no
+In text: yes (on its own line above this paragraph, where Katara thinks *here it comes*)
+Recording: *Happy Songs for Happy People*, 2003, 5:17
+Why: a stark piano phrase and a steady drum loop from the first second, repeating without ever breaking. Toph comes out swinging and there's nothing to hit; this is a pleasant, immovable man saying "No. I cannot." The title is the playground comeback Toph is one step from ("That's not fair"). Stays under the dialogue, through "You're an earthbender," "A rather old one," and the badgermoles he hoped she'd find. About 1,150 words.
+Pool: Claude, Codex, Gemini · picked from Gemini (2026-12-12 rerun)
+Alternatives: "Untravel," Rival Consoles (Claude; Gemini's 11-28 pick: a gritty synth loop that holds its ground, colder); "In the House - In a Heartbeat," John Murphy (Codex: braced ostinato with ache under it; very famous); "2049," Hans Zimmer & Benjamin Wallfisch (Codex: huge immovable synth weight, may take over); "Wizard Motor," Mogwai (Gemini: thick synth, patient pacing)
+Reuse: not placed elsewhere (docs/music-ledger.md); an alternative in ch040 and Youjo ch060
+Status: verified (nugito listened, 2026-12-15)
 
 ### Third row, by the post: "Summit (feat. Ellie Goulding)," Skrillex
 > "Your first match," he said. "You went in by the side door, behind the noodle seller."
 
-In text: proposed (on its own line above this line, after the section break)
-Cue line: `*[Third row, by the post: "Summit (feat. Ellie Goulding)," Skrillex]*`
+In text: yes (on its own line above this line, after the section break)
 Recording: *Bangarang* EP, 2011, 6:13
-Why: Toph's favorite artist (`setting-bible-appendix-singing-stones.md`), on his euphoric, melodic side: a soaring vocal over a build that breaks into a wall of synth. A victory lap for a kid who finds out she was never alone in the stands, and a quiet setup for "Scary Monsters" in ch050. Covers the match retold, the hats, the blush, the badgermole night and Katara's ache (about 1,500 words).
-Pool: Claude, Codex, Gemini · picked from Gemini (conductor's dedupe, 2026-11-28: "Outro," M83 moved to ch100, where "tempests of dust" is literal)
-Alternatives: "Outro," M83 (Codex and Gemini: the first pick, now in ch100); "Divinity," Porter Robinson (Gemini: crunchy synths that hit like bedrock, tender melody); "Language," Porter Robinson (Codex: ecstatic, tear-bright); "Late Night," ODESZA (Codex: nostalgic victory motion)
+Why: Toph's favorite artist (`setting-bible-appendix-singing-stones.md`) on his euphoric, melodic side: a pitched vocal loop and a driving beat from the start, building to a wall of synth. A victory lap for a kid who finds out she was never alone in the stands, and a quiet setup for "Scary Monsters" in ch050. The vocal is mostly wordless texture, so it stays under the scene. Covers the match retold, the hats, the blush, the badgermole night and Katara's ache (about 1,600 words).
+Pool: Claude, Codex, Gemini · picked from Claude and Gemini (2026-12-12 rerun; Gemini's pick on 11-28 too)
+Alternatives: "Fortune Days," The Glitch Mob (Codex and Gemini: gritty beat under sweeping strings, instrumental; take it if the drop takes over); "We Own the Sky," M83 (Gemini: hazy adolescent-victory rush); "Scattered and Lost," Lena Raine (Codex: Celeste, bright and tear-bright); "Divinity," Porter Robinson (Claude and Gemini: crunchy synths, tender melody)
 Reuse: not placed elsewhere (docs/music-ledger.md); same artist as ch050's "Scary Monsters and Nice Sprites," on purpose (Toph's favorite)
-Status: proposed · verified: no
+Status: verified (nugito listened, 2026-12-15)
 
-### Toph dear: "One Day You Will Teach Me to Let Go of My Fears," sleepmakeswaves
+### Toph dear: "Porz Goret," Yann Tiersen
 > It was a flat piece of green stone, about the size of his palm, wrapped in a square of silk.
 
-In text: proposed (on its own line above this paragraph)
-Cue line: `*[Toph dear: "One Day You Will Teach Me to Let Go of My Fears," sleepmakeswaves]*`
-Recording: *...and so we destroyed everything*, 2011, 6:21 *(album from memory)*
-Why: instrumental post-rock that launches straight in on ringing guitars and a forward groove, then lifts. The title is the stretch: the letter ("Be safe. Have fun."), a father who hid from her sense every day and is delighted she kept catching up, and the lean he won't move for. Warm and moving rather than a funeral, and it punches. About 2,050 words to the end, so it runs out a little before the last lines; the quiet close can play in silence.
-Pool: Claude, Codex, Gemini · picked from Codex (2026-11-28 pass 7)
-Alternatives: "Catastrophe and the Cure," Explosions in the Sky (Codex: ache to release, 7:56, the right length); "Light of Nibel," Gareth Coker (Claude and Codex: a parent and a small one; proposed for ch040 "The comb" instead); "Prelude for Time Feelers," Eluvium (Gemini: cascading piano like fingertips on raised jade); "Avatar's Love," Jeremy Zuckerman (Claude: the canon tender theme; 2:38, short)
+In text: yes (on its own line above this paragraph)
+Recording: *EUSA*, 2016, 4:56
+Why: a cascading piano figure at full voice from the first second, like fingertips running down raised characters. Warm and a little aching, never a funeral, and it stays under the scene: the letter ("Be safe. Have fun."), the plaques and the wink, "my little badgermole," Aang refused, the lean. Picked over the 11-28 post-rock pick because the stretch is quiet talk by a fire and a crescendo would take it over (nugito, 12-12). About 2,100 words; the close can run on after it ends.
+Pool: Claude, Codex, Gemini · picked from Gemini (2026-12-12 rerun)
+Alternatives: "One Day You Will Teach Me to Let Go of My Fears," sleepmakeswaves (Claude; Codex's 11-28 pick: ringing post-rock that lifts and punches, louder); "Mt. Grace," Christian Löffler (Gemini: a warm, thumping electronic pulse, like a seismic sense; more modern); "Bound Together," Darren Korb (Gemini: *Pyre*, campfire acoustic guitar, found family); "Catastrophe and the Cure," Explosions in the Sky (Claude and Codex 11-28: ache to release, 7:56)
 Reuse: not placed elsewhere (docs/music-ledger.md)
-Status: proposed · verified: no
+Status: verified (nugito listened, 2026-12-15)
 
-*Theme note (not proposed):* the hum Katara feels in the bench "steady as a heartbeat" is Lao's lattice. If nugito wants it scored, it's the obvious place for a reprise of Lao's theme ("1/1," Brian Eno, Continental Drift), but it's one paragraph mid-section, so no cue is proposed.
+*Theme note (not proposed):* the hum Katara remembers in the bench "steady as a heartbeat" is Lao's lattice. If nugito wants it scored, it's the obvious place for a reprise of Lao's theme ("1/1," Brian Eno, Continental Drift), but it's one paragraph mid-section, so no cue is proposed.
 
 ## Descriptions
 

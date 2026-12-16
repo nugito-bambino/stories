@@ -2,8 +2,15 @@
 
 ## Decision log
 <!-- One line per settled decision, newest last. Persists across rounds. -->
+- 2026-12-12 · Vibe: no new beats; cues re-run through the pool (Hisaishi dropped, used elsewhere), opening mood cue added under the 11-29 rule; four cues placed in edits.md, logged in sidecar.md (verified: no)
+- 2026-12-12 · #1 applied as option 1: "I don't care if you can make *stairs*."; "nobody had *said* it" now holds
+- 2026-12-12 · #2 applied as option 1 (the hiccups, then "until morning to find the right cavern home")
+- 2026-12-12 · #3 applied with nugito's nuance: Lao would not have stopped her; he and Poppy would have talked it over in town and let her go, and he'd only have asked for one more family dinner, run early ("so you would still have had the whole night to run in"); the "sitting out of town" joke and Sokka's whisper kept
+- 2026-12-12 · #4 applied with nugito's nuance: Katara's realization added after "He didn't try to soften it," noting he'd have built the house anyway (just how he is) but the bath, flue apology and cushions came from this; Lao's apology now its own paragraph ("Lao went on")
+- 2026-12-12 · Will-do list: all eight applied (L17 waterbender, L89 waiting, L91 dozing trigger, L95 split, L239 sideways, L251 "Nobody fears a girl like that", L317 "both completely ridiculous", L377 "didn't meet his eyes"); sidecar image moments already existed (IDs atla-lao-020-1..4 kept)
+- 2026-12-15 · nugito confirmed all four cues (sidecar: verified); his 12-15 markup polished (one Lao line: "to discuss it, because"); synced
 
-## Round 1 · 2026-11-22 · review (open)
+## Round 1 · 2026-11-22 · review (closed 2026-12-12, applied)
 Answer on the **nugito:** lines, in any order. Shorthand is fine: y, n, 2, skip, or prose. Say "answered" in the terminal when done.
 
 *Line numbers are from `current/edits.md` as of today (6,280 words, synced). Nothing here is applied until you answer, and then only to `edits.md`. Nothing syncs.*

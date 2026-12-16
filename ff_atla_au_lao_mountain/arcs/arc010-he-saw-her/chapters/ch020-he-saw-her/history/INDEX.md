@@ -30,3 +30,4 @@ Migrated entries (2026-11-07) are named from their old labels; `before-X` means 
 - 2026-11-23 00:15 · claude · pre-arc010-round1 · 6287w · before applying arc010 beat-audit round 1 answers · `2026-11-23/0015_claude_pre-arc010-round1`
 - 2026-11-23 00:38 · nugito · sync · 6280w · nugito approved arc010 round-1 edits + L191 rewrite; synced · `2026-11-23/0038_nugito_sync`
 - 2026-12-12 06:41 · nugito · arc1-reread-markup · 6281w · nugito's arc 1 reread markup and decision answers, before Delta applies them · `2026-12-12/0641_nugito_arc1-reread-markup`
+- 2026-12-16 00:01 · nugito · arc1-sync · 6444w · nugito's arc 1 reread and decisions applied, 12-15 markup polished, cues confirmed by nugito; synced on nugito's go (2026-12-15) · `2026-12-16/0001_nugito_arc1-sync`
