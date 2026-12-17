@@ -4,7 +4,7 @@ Now, on to chapter five.
 
 Its goal is a three-part set of examples showing how polishing actually gets done: how something goes from generic or untidy to a real storyline, or a real point. It's split into three because there are a few different kinds of changes, depending on where I need to step in. Was the chapter run through the proper pipeline? Did I generate it from a voice draft and need to adjust? Or was it something else entirely?
 
-I'm going to keep doing what I did last chapter: talk about what I actually remember, then have Delta run the checks. I know the overall scenes, but I didn't read too deeply into the befores and afters. I think that's slightly more interesting, and more importantly, it's faster for me. If I weren't a person who knows his efficiency, I wouldn't be the guy writing this extensively with AI.
+I'm going to keep doing what I did last chapter: talk about what I actually remember, then have Delta run the checks. I know the overall scenes, but I didn't read too deeply into the befores and afters. I think that's slightly more interesting, and more importantly: it's faster for me. If I weren't a person who knows his efficiency, I wouldn't be the guy writing this extensively with AI.
 
 ## ATLA, chapter 8: "I'll Be Fine, Dad"
 
@@ -134,5 +134,7 @@ Counted from the chapter's history on 22 November 2026. The unit is `ff_atla_au_
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 1 (2026-11-29: a line on Toph's feigned cool, and "the right to both" → "new books," which answers `decisions.md` #17; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("this!", "the local crazy," "but it's descriptive"). One Nugito note, threaded under the Athena note (his last word, no reply).
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his punctuation change stays.
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
