@@ -17,6 +17,8 @@ Stories go up free for everyone, and patrons read ahead on Patreon (where to rea
 - **Patreon**, to read ahead: https://www.patreon.com/cw/nugito_bambino
 - **AO3:** each arc, once it's fully posted
 
+**Just want to read?** Open a story's folder: its front page links a one-page copy of each finished arc. Everything below is for seeing how it was made.
+
 ## How to read a chapter's history
 
 Each chapter is a folder, `.../chapters/ch010-<name>/`:
