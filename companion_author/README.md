@@ -1,7 +1,5 @@
 # Nugito Bambino's Authorial Companion Guide: How I write fiction with an AI co-author, in my own words
 
-## Pitch
-
 The *Authorial Companion Guide* covers the high-level strategy and considerations behind how I work with AI for creative writing. Arc 1 is a set of chapters I voice-recorded or hand-typed (no generation; the few Delta-written bits are labeled), then cleaned up with human and LLM passes that keep my original voice. The goal is to be *as transparent as possible* about the process: when AI gets deployed, where the human comes in, and the why of it all. It also tackles the bigger questions about AI's use in creative writing today. Future arcs may go into more detail, but Arc 1 covers the essentials, so that you, the reader, can (hopefully) feel at ease reading work that openly uses an AI co-author.
 
 I work mostly in fanfiction for now (I'll be branching out this coming year), so my stories go up free for everyone after an early-access period on Patreon. This guide is different. It's free for every reader, everywhere, from day one, before my first chapter goes up anywhere. It will stay that way. As new arcs and one-off pieces go live, their companion material shows up here, without a single paywall. My goal is to be as transparent as is reasonable, and to help bring AI assistance out of the "used and hidden away" corner and into the light, where it can be properly discussed.
@@ -20,3 +18,9 @@ Regards,
 Nugito Bambino
 
 P.S. No, the companion guide doesn't include the writing pipeline. I classify that (transparently ;) ) as a trade secret.
+
+---
+
+**Read it, one page each:** [Arc 1 →](read-arc-1.md) · [Side pieces →](read-side-pieces.md)
+
+**[See how it was made →](arcs/)** Each chapter's folder has its plan, every draft, every round of markup, and the history.
