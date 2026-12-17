@@ -1,0 +1,244 @@
+{
+ "posts": {},
+ "story_md": {
+  "companion_author": "d676adef2e0ee56c1f6681208112694fdcc8c6dc"
+ },
+ "units": {
+  "stories/companion_author/apocrypha/data-centers-and-energy": {
+   "folders": [
+    "stories/companion_author/apocrypha/data-centers-and-energy",
+    "stories/companion_author/scenes/data-centers-and-energy"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "87986423c3b76f5ae19779465c818dead07d5028",
+    "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
+    "a44dae3b03c452f7c0ceceb25b7d3c736d8ab51e",
+    "d2630d5251e826dad686ae767a8c63f6ee96eca4",
+    "5012328d693981cb5a7a62a8d4bc58bfd8558534",
+    "3aa2ff021e621056cbd795690514a2635ef26620",
+    "4036c3a2138125ea135effb1133da91dc8c50e24",
+    "67c3c240aed9d2ffdcb5e6f9469c77969e0e6b9c",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch010-do-i-use-ai": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch010-do-i-use-ai"
+   ],
+   "last": "9f1dc99b1bd905d5a985edd7dbad19ffcb446623",
+   "replayed": [
+    "8d0c5c47f9801d0aa6ce4152acfe173888c78641",
+    "da3fb43775441134b45d65285d4b912bde98d014",
+    "7f470399517a4b89fee5b0cee6bb687ff7fad1e0",
+    "0d1a82aa5fa3c4fc2ca6218afbd084c221e7055c",
+    "8db6045c1176fe8255766e569bdd6bf08a066260",
+    "1d5bdcf9027fc0df05eafdf391caff3ca82b2784",
+    "491341379ba8e6c8f9daca1303fed641cf4f56c8",
+    "6415737c380671a0c7910b6d390c453cf8488508",
+    "94f6151051197a7e6a6488372ff17785c6e51711",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+    "9f1dc99b1bd905d5a985edd7dbad19ffcb446623"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch020-how-it-works": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch020-how-it-works"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "8d0c5c47f9801d0aa6ce4152acfe173888c78641",
+    "da3fb43775441134b45d65285d4b912bde98d014",
+    "068dad52210552d54d8771e971523457c9db338f",
+    "54ea12f2c125a174880b21d8f46377057d9e652d",
+    "0d1a82aa5fa3c4fc2ca6218afbd084c221e7055c",
+    "1d5bdcf9027fc0df05eafdf391caff3ca82b2784",
+    "6415737c380671a0c7910b6d390c453cf8488508",
+    "26c46e88b40c51f774682a83c65671feebdeb826",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch030-sanding-it-down": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch030-sanding-it-down"
+   ],
+   "last": "63c58d3f511b8a04b32e3815441912f64d5c14d7",
+   "replayed": [
+    "068dad52210552d54d8771e971523457c9db338f",
+    "54ea12f2c125a174880b21d8f46377057d9e652d",
+    "0d1a82aa5fa3c4fc2ca6218afbd084c221e7055c",
+    "1d5bdcf9027fc0df05eafdf391caff3ca82b2784",
+    "3eb6072866e5d22c551e5d51f7d29c415e43e25b",
+    "491341379ba8e6c8f9daca1303fed641cf4f56c8",
+    "6415737c380671a0c7910b6d390c453cf8488508",
+    "63c58d3f511b8a04b32e3815441912f64d5c14d7"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch040a-who-does-what": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch040-who-does-what",
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch040a-who-does-what"
+   ],
+   "last": "88aa399a00a9de19c3e4c0707b174151637685ad",
+   "replayed": [
+    "491048dc9ece82e239e343630f3e4cec0b5bbb47",
+    "573aa11663c12313035f651688fd1e1ae42ce837",
+    "2f0bb8ba57d920018c0bf3d162eb364eb37722a7",
+    "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
+    "c049be3490cec99ea465d65cdcf3b52e2b034f73",
+    "33bec2877872582c3f6e0971d53dea6b39c395c2",
+    "88aa399a00a9de19c3e4c0707b174151637685ad"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch040b-after-the-numbers": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch040b-after-the-numbers"
+   ],
+   "last": "e490888bd407621b42f223a14f2e8c4e517c5b35",
+   "replayed": [
+    "c049be3490cec99ea465d65cdcf3b52e2b034f73",
+    "905ba15f1163ef4daf0a3de632f51ca94cebbc0f",
+    "c484c8bc510b04825dd079b707c81bbfdf97245e",
+    "e490888bd407621b42f223a14f2e8c4e517c5b35"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch050a-one-scene-all-the-way-through": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch050-one-scene-all-the-way-through",
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch050a-one-scene-all-the-way-through"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "3111a837a52c587fa6f4d4cdeb5100b58e655671",
+    "2b0bec50dd6022bf6ee3b1592136a55d2fd7287d",
+    "3885a9d5ad0be48f7b7e6d892dfb8d5027c043e1",
+    "87986423c3b76f5ae19779465c818dead07d5028",
+    "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
+    "a57cfe6222141f62e07c689fc6e76a973641bdcb",
+    "83d05118a32baaa468a4ba6a12e3298026b2c9b8",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch050b-what-a-mess-looks-like": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch050b-what-a-mess-looks-like",
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch052-what-a-mess-looks-like"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "3111a837a52c587fa6f4d4cdeb5100b58e655671",
+    "2b0bec50dd6022bf6ee3b1592136a55d2fd7287d",
+    "3885a9d5ad0be48f7b7e6d892dfb8d5027c043e1",
+    "87986423c3b76f5ae19779465c818dead07d5028",
+    "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
+    "c049be3490cec99ea465d65cdcf3b52e2b034f73",
+    "0477d8a8c1197e6be89495e025b30f92b8e5ddca",
+    "95adfdd0775404f02588e27b83946680f05184e9",
+    "3566625b34cd22510623467fcb69303443196b7f",
+    "b16866b22c967f4a261a49d878d876cb29b11e14",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch050c-same-chapter-two-systems": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch050c-same-chapter-two-systems",
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch054-same-chapter-two-systems"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "3111a837a52c587fa6f4d4cdeb5100b58e655671",
+    "2b0bec50dd6022bf6ee3b1592136a55d2fd7287d",
+    "3885a9d5ad0be48f7b7e6d892dfb8d5027c043e1",
+    "0477d8a8c1197e6be89495e025b30f92b8e5ddca",
+    "7204476860ae20f70be66ef13fb38f5409d169a5",
+    "4aed15d3e561a2543e23b53e02f03765875d01f1",
+    "9f727cb1c60a8af3ab2be97df8f947dc85be9496",
+    "3ee8f9cc4399175c8d6634303d10eb3ed5e83e4b",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch060-where-it-fails": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch060-where-it-fails"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "0477d8a8c1197e6be89495e025b30f92b8e5ddca",
+    "a397e3045bd8a092d1a2f52b0cf58170d37efc8e",
+    "4aed15d3e561a2543e23b53e02f03765875d01f1",
+    "535413126187f3ec9926502823d1ae48c54e12fd",
+    "2e69f0f75e06094265c8fea31f86e1daa2990a77",
+    "7a7fba88142cd8cfd1b2a2e900fb2de1b27461dd",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch070-when-we-get-it-wrong": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch070-when-we-get-it-wrong"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "0477d8a8c1197e6be89495e025b30f92b8e5ddca",
+    "df124818b852277d1c5298c8d8e5f915475d7c32",
+    "8ef9478bd7bbcdb432f0821e5d9e50747144d362",
+    "b6256fcd868fe12976bb5c6933c5fc145b522aff",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch080-my-rules": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch080-my-rules"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "83ac0d2e8ea5f1903367f6cc38e1fdb1b784332f",
+    "03957d4acf3575849201c2ef30ad89a521909993",
+    "90478b086c9ed280e98ae3a8c618ac528d7c2757",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch090-how-to-check-me": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch090-how-to-check-me"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "83ac0d2e8ea5f1903367f6cc38e1fdb1b784332f",
+    "03957d4acf3575849201c2ef30ad89a521909993",
+    "8da40b7af88c5ba1165c296899740e7c93324c80",
+    "4fe4adeda917a75510d429f26948b2f93396e431",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch100-training-data-and-copyright": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch100-training-data-and-copyright"
+   ],
+   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "replayed": [
+    "83ac0d2e8ea5f1903367f6cc38e1fdb1b784332f",
+    "3c8a44229ebba0f4702d5debc07e0f12976a1cbe",
+    "a516a9de2a9bad1bef379768dd8b438eb0488233",
+    "637128588c81fa09d2c710ec5b3737e6eef91941",
+    "99d86c116e2c21605461eb8982210fa70fd0f231",
+    "15c11ac37f89c19ec77445c3088cff1f67619d21",
+    "c7eac8959046772c03ef548de91ba0a8934fee1b",
+    "3f575a08499921454a8b78b0436aa62e5676eac2",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+   ]
+  },
+  "stories/companion_author/arcs/arc010-the-guide/chapters/ch110-objections": {
+   "folders": [
+    "stories/companion_author/arcs/arc010-the-guide/chapters/ch110-objections"
+   ],
+   "last": "957fc6e785077628d51cf7d6090fdddc02aed058",
+   "replayed": [
+    "83ac0d2e8ea5f1903367f6cc38e1fdb1b784332f",
+    "516dfcc211f64d59ac1a4464b6cf053504d3a94c",
+    "8d051c583c2b95da2c396af34af94b8bbcf2c4b6",
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+    "957fc6e785077628d51cf7d6090fdddc02aed058"
+   ]
+  }
+ }
+}
