@@ -15,3 +15,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-09 03:41 · claude · lookups · 2642w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
 - 2026-12-16 09:28 · nugito · companion-sync · 2642w · Lookups approved, #29 school softened, correction tags; synced for launch (2026-12-16) · `2026-12-16/0928_nugito_companion-sync`
 - 2026-12-16 20:40 · nugito · privacy-cut · 2621w · Privacy cut (Nugito, 16 Dec); employer joke kept · `2026-12-16/2040_nugito_privacy-cut`
+- 2026-12-17 08:13 · nugito · reading-copy-markup · 2625w · Nugito's cleanup while reading the one-page copy (rolled in by compile.py) · `2026-12-17/0813_nugito_reading-copy-markup`

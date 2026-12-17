@@ -94,15 +94,15 @@ What I don't have is writing experience. Technical, grammatical writing experien
 
 The thing is, AI solves that problem for me, inside a code base.
 
-I never use Microsoft Word or anything like that. I don't use the little ChatGPT or Claude boxes either. No, no, no. That would take *way* too long: copy-pasting, working in their space where they keep all the files. I couldn't even spin up a quick word counter or a lint scan, or quickly flag and check the things I don't want, without burning through a whole bunch of time.
+I never use Microsoft Word or anything like that. I don't use the little ChatGPT or Claude boxes either. No, no, no. That would take *way* too long: copy-pasting, working in their space where they keep all the files. I couldn't even spin up a quick word counter or a lint scan, to flag and check the things I don't want, without burning through a whole bunch of time.
 
-Instead, I do it all directly from the code editor. I use that same code editor to manage all my novels. I write them directly into Markdown files, then stitch them back together into something I like. That covers initial scenes, chapters, checklists for each of them, and the various sidecar projects I'm pulling in. So you get music selections that I verify myself, and the pictures you see.
+Instead, I do it all straight in the code editor. I use that same code editor to manage all my novels. I write them directly as Markdown files, then stitch them back together into something I like. That covers initial scenes, chapters, checklists for each of them, and the various sidecar projects I'm pulling in. So you get music selections that I verify myself, and the pictures you will soon see.
 
 (I understand I'm supposed to support artists. Also, I have a lot of pictures I want. Also also, ya boi ain't made of fat stacks all the way down. If you want me to support artists, help me reach my Patreon goals or whatever, and I'll send them money too.)
 
-That's the difference I'm trying to capture: between AI slop as it's used today, and AI as I want to write with it.
+That's the difference I'm trying to capture: between AI slop as it's tossed out today, and AI as I want to write with it.
 
-For me, it isn't a hidden thing in the background. It's my co-op partner. It does the grunt work and the little writing tasks, adds the right apostrophes, and flags it when something goes off the rails. I'm the one with the actual story ideas coming in to kick it off, and then reviewing everything, many, *many* times, over the course of the day.
+For me, it isn't a hidden thing in the background. It's my co-op partner. It does the grunt work and the little writing tasks, adds the right apostrophes, and flags the problem when something goes off the rails. I'm the one with the actual story ideas coming in to kick it off, and then reviewing everything, many, *many* times, over the course of the day.
 
 ## How can you trust me?
 
@@ -112,7 +112,7 @@ It's a good question, because I *would* bluff. I won't lie to you: I'm a big pok
 
 The chapters you read, what I call postable segments, are *not* the chapters I actually write. Mine tend to be longer, and we'll get into how you can tell the difference in a second. (That's just old analyst instincts rising in me.)
 
-Everyone agrees that smaller, more frequent chapters are some of the best value a writer or serialist can get a return on. So that's what we're going with: they get split up.
+Everyone agrees that smaller, more frequent chapters are some of the best value a writer or serialist can get a return on. So that's what we're going with: long chapters get split up.
 
 Don't hate me for my desire for those fat stacks. Hate me because I used to be a credit card analyst. Yeah, I worked in Collections. Whatcha gonna do about it? :P (Love you, Big Daddy Fairbanks—shoutout to anyone who gets that reference. It's very niche.)
 
@@ -150,5 +150,7 @@ Thank you for coming to my TED Talk.
 Cleaned from dictation (2026-11-22, "Companion 1 and general house keeping.m4a"). The recording's first part was housekeeping and isn't in this chapter. Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Space Paddles" → SpaceBattles, "UNIA" → AO3, "five-code" → vibe-coding), and moved asides meant for Delta out of the text. Updated the paying-for-it section to match the current plan (public GitHub; Patreon closer to real time). Delta notes: 3. Nugito's passes: 1, with his additions throughout (the fat-stacks bit is his). Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay, with typos fixed ("tidy," "publishes it online," "*this* one hand… *that* other hand"). One typed addition, marked "*Written later*": the Patreon GitHub plan changed, and only the public mirror exists.
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording changes stay ("straight in the code editor," "tossed out," "long chapters get split up").
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
