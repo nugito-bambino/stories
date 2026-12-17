@@ -34,7 +34,7 @@ But if a high enough *fraction* is damaged, damage to the organism as a whole is
 
 ## A team of two
 
-I'm trying to capture the difference between those cases and what we have now, which is a working example. We used the dog example, and that's very much where it is.
+I'm trying to capture the difference between those cases and what we have now, which is a working example. We used the dog example earlier, and that's very much where it is.
 
 Think of hunting dogs. The dog is the one running into the bush, chasing down the rabbit, trained to hold the boar's leg or flush the ducks. All the human does is stand up and take the shot.
 
@@ -50,5 +50,7 @@ Anyway, that's my response to Delta's numbers. If anything in there points to an
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 1–112), recorded after he read Part A's numbers. Split out of chapter 4 as its own continuation. Delta added the headings and the italics for spoken stress, trimmed spoken "and"s and repeats, and split long paragraphs. Delta notes: 2 (one fun fact; one check, the data point he invited). Nugito's passes: 1 (2026-11-29: "a single word" → "a thousand words" in the picture comparison, plus "Relatively."; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
 
 - **Nugito's read-through (December 2026):** one word changed ("uncomfortably small").
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording change stays ("the dog example earlier").
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*

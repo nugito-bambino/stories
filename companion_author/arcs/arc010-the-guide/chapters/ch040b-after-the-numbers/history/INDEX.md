@@ -13,3 +13,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-12-05 04:34 · claude · sync · 1099w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
 - 2026-12-09 03:41 · claude · lookups · 1107w · Pre-launch lookups of model-memory notes (8 Dec), unsynced for nugito's OK · `2026-12-09/0341_claude_lookups`
 - 2026-12-09 03:45 · claude · sync-lookups · 1107w · Sync: lookup relabel only (nugito, 8 Dec: label-only changes can sync) · `2026-12-09/0345_claude_sync-lookups`
+- 2026-12-17 08:13 · nugito · reading-copy-markup · 1108w · Nugito's cleanup while reading the one-page copy (rolled in by compile.py) · `2026-12-17/0813_nugito_reading-copy-markup`
