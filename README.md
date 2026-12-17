@@ -13,7 +13,7 @@ Stories go up free for everyone, and patrons read ahead on Patreon (where to rea
 
 ## Where to read
 
-- **SpaceBattles:** *(thread link, day one)*
+- **SpaceBattles:** https://forums.spacebattles.com/threads/the-mountain-comes-looking-avatar-the-last-airbender.1353501/ (The Mountain Comes Looking)
 - **Patreon**, to read ahead: https://www.patreon.com/cw/nugito_bambino
 - **AO3:** each arc, once it's fully posted
 
