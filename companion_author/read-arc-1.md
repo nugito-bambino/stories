@@ -115,15 +115,15 @@ What I don't have is writing experience. Technical, grammatical writing experien
 
 The thing is, AI solves that problem for me, inside a code base.
 
-I never use Microsoft Word or anything like that. I don't use the little ChatGPT or Claude boxes either. No, no, no. That would take *way* too long: copy-pasting, working in their space where they keep all the files. I couldn't even spin up a quick word counter or a lint scan, or quickly flag and check the things I don't want, without burning through a whole bunch of time.
+I never use Microsoft Word or anything like that. I don't use the little ChatGPT or Claude boxes either. No, no, no. That would take *way* too long: copy-pasting, working in their space where they keep all the files. I couldn't even spin up a quick word counter or a lint scan, to flag and check the things I don't want, without burning through a whole bunch of time.
 
-Instead, I do it all directly from the code editor. I use that same code editor to manage all my novels. I write them directly into Markdown files, then stitch them back together into something I like. That covers initial scenes, chapters, checklists for each of them, and the various sidecar projects I'm pulling in. So you get music selections that I verify myself, and the pictures you see.
+Instead, I do it all straight in the code editor. I use that same code editor to manage all my novels. I write them directly as Markdown files, then stitch them back together into something I like. That covers initial scenes, chapters, checklists for each of them, and the various sidecar projects I'm pulling in. So you get music selections that I verify myself, and the pictures you will soon see.
 
 (I understand I'm supposed to support artists. Also, I have a lot of pictures I want. Also also, ya boi ain't made of fat stacks all the way down. If you want me to support artists, help me reach my Patreon goals or whatever, and I'll send them money too.)
 
-That's the difference I'm trying to capture: between AI slop as it's used today, and AI as I want to write with it.
+That's the difference I'm trying to capture: between AI slop as it's tossed out today, and AI as I want to write with it.
 
-For me, it isn't a hidden thing in the background. It's my co-op partner. It does the grunt work and the little writing tasks, adds the right apostrophes, and flags it when something goes off the rails. I'm the one with the actual story ideas coming in to kick it off, and then reviewing everything, many, *many* times, over the course of the day.
+For me, it isn't a hidden thing in the background. It's my co-op partner. It does the grunt work and the little writing tasks, adds the right apostrophes, and flags the problem when something goes off the rails. I'm the one with the actual story ideas coming in to kick it off, and then reviewing everything, many, *many* times, over the course of the day.
 
 ### How can you trust me?
 
@@ -133,7 +133,7 @@ It's a good question, because I *would* bluff. I won't lie to you: I'm a big pok
 
 The chapters you read, what I call postable segments, are *not* the chapters I actually write. Mine tend to be longer, and we'll get into how you can tell the difference in a second. (That's just old analyst instincts rising in me.)
 
-Everyone agrees that smaller, more frequent chapters are some of the best value a writer or serialist can get a return on. So that's what we're going with: they get split up.
+Everyone agrees that smaller, more frequent chapters are some of the best value a writer or serialist can get a return on. So that's what we're going with: long chapters get split up.
 
 Don't hate me for my desire for those fat stacks. Hate me because I used to be a credit card analyst. Yeah, I worked in Collections. Whatcha gonna do about it? :P (Love you, Big Daddy Fairbanks—shoutout to anyone who gets that reference. It's very niche.)
 
@@ -171,6 +171,8 @@ Thank you for coming to my TED Talk.
 Cleaned from dictation (2026-11-22, "Companion 1 and general house keeping.m4a"). The recording's first part was housekeeping and isn't in this chapter. Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Space Paddles" → SpaceBattles, "UNIA" → AO3, "five-code" → vibe-coding), and moved asides meant for Delta out of the text. Updated the paying-for-it section to match the current plan (public GitHub; Patreon closer to real time). Delta notes: 3. Nugito's passes: 1, with his additions throughout (the fat-stacks bit is his). Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay, with typos fixed ("tidy," "publishes it online," "*this* one hand… *that* other hand"). One typed addition, marked "*Written later*": the Patreon GitHub plan changed, and only the public mirror exists.
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording changes stay ("straight in the code editor," "tossed out," "long chapters get split up").
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
 
@@ -257,7 +259,7 @@ It's still not a fully polished chapter. There are lots of "and"s, things carrie
 
 It's really fun to see. You look at it and think, "Oh my gosh, now I can read it and edit it myself. That's mine." That's really cool. And that was the insight.
 
-Voice drafting, for me, is going on a walk, speaking into my headphones, and flicking it from my phone over to my computer. Then I toss in the command that says, "Okay, yeah, I know what you want already. Now I do." It runs a Python program, extracts the transcription, cleans it up and produces the chapter. It's what I'm doing literally right now. I'm folding laundry at the moment. Really nice.
+Voice drafting, for me, is going on a walk, speaking into my headphones, and flicking it from my phone over to my computer. Then I toss in the command that has a model say, "Okay, yeah, I know what you want already. Now I do." It runs a Python program, extracts the transcription, cleans it up and produces the chapter. It's what I'm doing literally right now. I'm folding laundry at the moment. Really nice.
 
 Do you need to do anything else? Is that where you stop?
 
@@ -285,6 +287,8 @@ Okay, but voice drafting. We were talking about voice drafting, weren't we? Can 
 Cleaned from dictation (2026-11-22, first half of "Companion 2 - intake and process.m4a"; the second half is chapter 3). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Toolman" → Toulmin, "Ecos" → ethos), split one long sentence, and moved asides meant for Delta out of the text. "Redwall, anyone?" is Nugito's fix for a line Whisper lost. Delta notes: 2. Nugito's passes: 2. Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("storyline," "memories of childhood," "my headphones"). One typed addition, marked "*Written later*" (Patreon posts are arcs too), with a Delta note checking it against the plan.
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording change stays ("has a model say").
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
 
@@ -325,7 +329,7 @@ That's one continuous step at the main level (when I say go: under the hood it's
 >
 > The runtime, checked against the records: across 63 pipeline runs in the repo's history, the stretch from the first pass finishing to the continuity pass finishing took 8 to 65 minutes, median 16. That leaves out the setup checks and the first pass itself, so "roughly 20 minutes" holds up. The 65 was probably a run with a break in the middle; the snapshots can't say.
 
-So you can imagine the sheer process going into that. And don't get me started on the whole data center energy debate. I have long thoughts. They start and end with solar, thank you. We won't dive into it here; that'll be another companion.
+So you can imagine the sheer process going into that. And don't get me started on the whole data center energy debate. I have long thoughts. They start and end with solar, thank you. We won't dive into it here; that'll be another companion chapter (edited later: it's in the apocrypha folder!).
 
 Anyway, the point is it runs for a real long time, uses a lot of tokens (like a *lot* of tokens. By quantity, I wouldn't be surprised if those ~5k words take a novel's length of processing), and then you get an output. It's a big step, and it creates the first polishable version of the chapter.
 
@@ -335,7 +339,7 @@ And then, oh God, the reading starts.
 
 The number of times you have to read a chapter before it's close to finished is kind of *crazy*. The early reads are back and forth. Is this segment right? Is that segment right? This line just doesn't make sense.
 
-The number of things an LLM will say that are textbook LLM is *staggering*. My list of lint checks, and the specific writing rules I've had to tell it to look out for or use in very specific ways, has gone crazy. It's super annoying, each telltale sign, and it takes a reader out of the story they're in. I know, because I've read a lot of them, and it drives me up a wall.
+The number of things an LLM will say that are textbook LLM is *staggering*. My list of lint checks, and the exact writing rules I've had to tell it to look out for or use in very specific ways, has gone crazy. It's super annoying, each telltale sign, and it takes a reader out of the story they're in. I know, because I've read a lot of them, and it drives me up a wall.
 
 ~~Hello, em-dash, my old friend. I've come to murder you again.~~
 
@@ -371,7 +375,7 @@ It's a lot. It's a *lot*.
 
 When all that's done, you make sure the arc level gets the same level of review, so that after all the chapters were reviewed, nothing got broken. Then you give it the stamp of approval.
 
-That means you also run the pictures, from the prompts you're all seeing in the other companions, and the song selections, which I've listened to myself while reading that chapter. More than once, most likely.
+That means you also run the picture inserts, from the prompts you're all seeing in the other companions, and the song selections, which I've listened to myself while reading that chapter. More than once, most likely.
 
 All of that bundles up. Once one arc is complete, the whole story gets picked up and moved into the stories folder, and it's eligible for posting.
 
@@ -389,9 +393,9 @@ I think it's what makes me confident enough to actually post, and to take the le
 
 It's a multi-step process. There's a lot of initial ideating, and a lot of early work building something that can handle all of that and produce an output. Then the work gets faster. It speeds up as you push toward more and more precise chapter outputs.
 
-But you *do* do it. You get faster, and your zettels grow inside a domain. That's also what makes fanfiction a bit faster overall: you don't need to create all the side characters or detailed analyses of them, because they already exist inside someone else's work.
+But you *do* do it. You get faster, and your zettels grow inside a domain. That's also what makes fanfiction a bit easier overall: you don't need to create all the side characters or detailed analyses of them, because they already exist inside someone else's work.
 
-It makes a really good testing ground. That, and the fact that I just like fanfiction, is why what I'm writing in this space is so heavy on it first.
+It makes a really good testing ground. That, and the fact that I just like fanfiction, is why I'm writing in this space so heavily before trying original fiction.
 
 That's the way it works. Feel free to dislike the content. But please, *please* don't say I'm deceiving anyone. That's my goal: to be as transparent as is reasonable for someone who's trying to do this for a living.
 
@@ -401,6 +405,7 @@ So thank you. Thank you for reading, and have a nice day.
 Cleaned from dictation (2026-11-22, second half of "Companion 2 - intake and process.m4a", split from chapter 2). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, split three long sentences, and fixed Whisper mishearings (e.g. "a weak he's Apple style" → a Zettelkasten style, "the sun is all of those settles" → the zettels, "arch" → arc, "cell agent" → subagent). Delta notes: 2 (three checks), against the repo's own records and the pipeline's documentation. Nugito's passes: 2, with his additions (the pipe stem, the token count, the em-dash serenade). Raw transcript: chapter 2's `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("instructional content," GraphRAG, "Zettelkasten style on context notes," "More than once, most likely."), with a capital fixed.
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording changes stay (the pointer to the energy piece, "exact" writing rules, "easier"), with typos fixed ("apocrypha," "picture inserts") and one sentence repaired ("is why I'm writing in this space so heavily").
 
 *[How this chapter was made →](arcs/arc010-the-guide/chapters/ch030-sanding-it-down/)*
 
@@ -411,7 +416,7 @@ Hello, hello, and welcome back, dear readers! It is I once more, Nugito Bambino!
 
 Have you ever had a jalapeño cheddar cream cheese bagel? Bacon included. The bagel's an everything (ofc, what other kind of bagel is there, really?). All toasted, obviously. *Double* toasted, if they have the option.
 
-You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through. Unfortunately, that's why it's a treat and not a daily meal, only for the best of days and occasions.
+You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through, dear reader. Unfortunately, that's why it's a treat and not a daily meal, only for the best of days and occasions.
 
 Now, this chapter, according to Delta, is supposed to be about how much they write versus how much I write.
 
@@ -507,11 +512,11 @@ But here's the real check: is the writing actually better than what people call 
 
 ### AIs are dogs
 
-I don't know if anybody had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
+I don't know if anybody else had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
 
 The early ChatGPTs were Chihuahuas, or King Charles spaniels: super fun and energetic, running around, and then they piss on your carpet. You really want to ignore it, because Mom's coming home, and you know it's your fault. You were hyping the dog up a little too much, and she's going to yell at you about it. On the flip side, if you just turn the curtain over dark spot, maybe Mom doesn't notice until later, and then she thinks *she* was the one who wasn't watching the dog. So that's a whole thing.
 
-A medium-sized dog is better about it. More controllable. They have the right mix of energy, and you can train them to do everything properly. Flat-coated retrievers are amazing.
+A medium-sized dog is better about it. More controllable. They have the right mix of energy, and you can train them to do everything properly. Flat-coated retrievers are amazing. Those are your "properly context-laden" AIs from a major company.
 
 There's the moral of what I'm trying to say. Depending on how you measure who's doing what, I think you'll find a pretty extreme spread of answers. It comes down to what you count. Physical typing and words written across the entire repo, which is way bigger than those million words? What I personally typed inline, or spoke into existence for the first pass? Or the size of my prompt compared to the chapter that comes out?
 
@@ -558,6 +563,7 @@ Before that, decisions happened inline: typed into the terminal, which the repo 
 Cleaned from dictation (2026-11-22, "Companion 4 initial.m4a", first take). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Nogito" → Nugito, "chat cheapy teas" → ChatGPTs), cut the asides to Delta ("this one got ramble"), and moved the Harry Osborn passage under its own heading, since he asked whether it fit here. The "What the logs show" section is Delta's, counted from the repo. Delta notes: 2. Nugito's passes: 2 (the second, 2026-11-29: the bagel order, a few wording fixes such as "walk" → "talk"; polished for spelling and punctuation only). Raw transcripts: `history/2026-11-22/1109_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("a treat and not a daily meal," "out loud, including dialoguing nearly the whole thing," "if the token wasn't text," "even if they're paused"), with typos fixed.
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording changes stay ("dear reader," "anybody else," his new line on the flat-coated retrievers), with its typing tidied ("context-laden," "AIs").
 
 *[How this chapter was made →](arcs/arc010-the-guide/chapters/ch040a-who-does-what/)*
 
@@ -598,7 +604,7 @@ But if a high enough *fraction* is damaged, damage to the organism as a whole is
 
 ### A team of two
 
-I'm trying to capture the difference between those cases and what we have now, which is a working example. We used the dog example, and that's very much where it is.
+I'm trying to capture the difference between those cases and what we have now, which is a working example. We used the dog example earlier, and that's very much where it is.
 
 Think of hunting dogs. The dog is the one running into the bush, chasing down the rabbit, trained to hold the boar's leg or flush the ducks. All the human does is stand up and take the shot.
 
@@ -615,6 +621,8 @@ Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", 
 
 - **Nugito's read-through (December 2026):** one word changed ("uncomfortably small").
 
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording change stays ("the dog example earlier").
+
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
 
 *[How this chapter was made →](arcs/arc010-the-guide/chapters/ch040b-after-the-numbers/)*
@@ -626,7 +634,7 @@ Now, on to chapter five.
 
 Its goal is a three-part set of examples showing how polishing actually gets done: how something goes from generic or untidy to a real storyline, or a real point. It's split into three because there are a few different kinds of changes, depending on where I need to step in. Was the chapter run through the proper pipeline? Did I generate it from a voice draft and need to adjust? Or was it something else entirely?
 
-I'm going to keep doing what I did last chapter: talk about what I actually remember, then have Delta run the checks. I know the overall scenes, but I didn't read too deeply into the befores and afters. I think that's slightly more interesting, and more importantly, it's faster for me. If I weren't a person who knows his efficiency, I wouldn't be the guy writing this extensively with AI.
+I'm going to keep doing what I did last chapter: talk about what I actually remember, then have Delta run the checks. I know the overall scenes, but I didn't read too deeply into the befores and afters. I think that's slightly more interesting, and more importantly: it's faster for me. If I weren't a person who knows his efficiency, I wouldn't be the guy writing this extensively with AI.
 
 ### ATLA, chapter 8: "I'll Be Fine, Dad"
 
@@ -756,6 +764,8 @@ Counted from the chapter's history on 22 November 2026. The unit is `ff_atla_au_
 Cleaned from dictation (2026-11-22, "Companion Chap 4 cont - chp5 attempt.m4a", lines 113–299), recorded on a walk while reading the walk cards. Delta added the headings, the excerpt boxes (quoted from the chapter's history, not rewritten), and the italics for spoken stress. It trimmed spoken "and"s and repeats, fixed Whisper mishearings ("commie" → kami, "zoo goes garden" → Zuko's garden), and cut the asides to Delta about the walk cards. Two rambles are parked in `notes.md`. The "What the logs show" section is Delta's. Delta notes: 2 (a fun fact that carries one ramble marker, and one ramble marker), plus the log section. Nugito's passes: 1 (2026-11-29: a line on Toph's feigned cool, and "the right to both" → "new books," which answers `decisions.md` #17; polished for punctuation only). Raw transcript: `history/2026-11-22/` voice-raw snapshot.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("this!", "the local crazy," "but it's descriptive"). One Nugito note, threaded under the Athena note (his last word, no reply).
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his punctuation change stays.
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
 

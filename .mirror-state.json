@@ -1,7 +1,7 @@
 {
  "posts": {},
  "story_md": {
-  "companion_author": "b573b28faa74c36f0b4294943ba8fd4e757d7adb"
+  "companion_author": "39176236d1684f63c7ac496808ce138b7e56b384"
  },
  "units": {
   "stories/companion_author/apocrypha/data-centers-and-energy": {
@@ -9,7 +9,7 @@
     "stories/companion_author/apocrypha/data-centers-and-energy",
     "stories/companion_author/scenes/data-centers-and-energy"
    ],
-   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "87986423c3b76f5ae19779465c818dead07d5028",
     "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
@@ -19,14 +19,16 @@
     "3aa2ff021e621056cbd795690514a2635ef26620",
     "4036c3a2138125ea135effb1133da91dc8c50e24",
     "67c3c240aed9d2ffdcb5e6f9469c77969e0e6b9c",
-    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch010-do-i-use-ai": {
    "folders": [
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch010-do-i-use-ai"
    ],
-   "last": "9f1dc99b1bd905d5a985edd7dbad19ffcb446623",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "8d0c5c47f9801d0aa6ce4152acfe173888c78641",
     "da3fb43775441134b45d65285d4b912bde98d014",
@@ -38,14 +40,16 @@
     "6415737c380671a0c7910b6d390c453cf8488508",
     "94f6151051197a7e6a6488372ff17785c6e51711",
     "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
-    "9f1dc99b1bd905d5a985edd7dbad19ffcb446623"
+    "9f1dc99b1bd905d5a985edd7dbad19ffcb446623",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch020-how-it-works": {
    "folders": [
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch020-how-it-works"
    ],
-   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "8d0c5c47f9801d0aa6ce4152acfe173888c78641",
     "da3fb43775441134b45d65285d4b912bde98d014",
@@ -55,14 +59,16 @@
     "1d5bdcf9027fc0df05eafdf391caff3ca82b2784",
     "6415737c380671a0c7910b6d390c453cf8488508",
     "26c46e88b40c51f774682a83c65671feebdeb826",
-    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch030-sanding-it-down": {
    "folders": [
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch030-sanding-it-down"
    ],
-   "last": "63c58d3f511b8a04b32e3815441912f64d5c14d7",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "068dad52210552d54d8771e971523457c9db338f",
     "54ea12f2c125a174880b21d8f46377057d9e652d",
@@ -71,7 +77,9 @@
     "3eb6072866e5d22c551e5d51f7d29c415e43e25b",
     "491341379ba8e6c8f9daca1303fed641cf4f56c8",
     "6415737c380671a0c7910b6d390c453cf8488508",
-    "63c58d3f511b8a04b32e3815441912f64d5c14d7"
+    "63c58d3f511b8a04b32e3815441912f64d5c14d7",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch040a-who-does-what": {
@@ -79,7 +87,7 @@
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch040-who-does-what",
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch040a-who-does-what"
    ],
-   "last": "88aa399a00a9de19c3e4c0707b174151637685ad",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "491048dc9ece82e239e343630f3e4cec0b5bbb47",
     "573aa11663c12313035f651688fd1e1ae42ce837",
@@ -87,19 +95,23 @@
     "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
     "c049be3490cec99ea465d65cdcf3b52e2b034f73",
     "33bec2877872582c3f6e0971d53dea6b39c395c2",
-    "88aa399a00a9de19c3e4c0707b174151637685ad"
+    "88aa399a00a9de19c3e4c0707b174151637685ad",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch040b-after-the-numbers": {
    "folders": [
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch040b-after-the-numbers"
    ],
-   "last": "e490888bd407621b42f223a14f2e8c4e517c5b35",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "c049be3490cec99ea465d65cdcf3b52e2b034f73",
     "905ba15f1163ef4daf0a3de632f51ca94cebbc0f",
     "c484c8bc510b04825dd079b707c81bbfdf97245e",
-    "e490888bd407621b42f223a14f2e8c4e517c5b35"
+    "e490888bd407621b42f223a14f2e8c4e517c5b35",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch050a-one-scene-all-the-way-through": {
@@ -107,7 +119,7 @@
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch050-one-scene-all-the-way-through",
     "stories/companion_author/arcs/arc010-the-guide/chapters/ch050a-one-scene-all-the-way-through"
    ],
-   "last": "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+   "last": "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6",
    "replayed": [
     "3111a837a52c587fa6f4d4cdeb5100b58e655671",
     "2b0bec50dd6022bf6ee3b1592136a55d2fd7287d",
@@ -116,7 +128,9 @@
     "8fa0dee2001a74e565d6bbb4d89fe99f0a113914",
     "a57cfe6222141f62e07c689fc6e76a973641bdcb",
     "83d05118a32baaa468a4ba6a12e3298026b2c9b8",
-    "01536b5ad31a164df774d08cfe7fbe29b0111d5e"
+    "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
+    "316cd3da6e679885331098f191b348acb8b357f3",
+    "8b07d2ef3846a9a07188c4b5c4d14f8e15fbc0d6"
    ]
   },
   "stories/companion_author/arcs/arc010-the-guide/chapters/ch050b-what-a-mess-looks-like": {
