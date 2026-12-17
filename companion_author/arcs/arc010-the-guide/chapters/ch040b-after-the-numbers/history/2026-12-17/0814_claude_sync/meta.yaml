@@ -1,0 +1,11 @@
+who: claude
+what: sync
+why: "Sync: Nugito's reading-copy pass, polished"
+when: 2026-12-17 08:14 UTC
+files: [edits.md]
+pipeline_version: n/a
+skills_git: e02299d7
+parent: 2026-12-17/0813_nugito_reading-copy-markup
+lint_tics: 0
+words: 1131
+watchlist_hits: 0
