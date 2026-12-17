@@ -78,7 +78,7 @@ It's still not a fully polished chapter. There are lots of "and"s, things carrie
 
 It's really fun to see. You look at it and think, "Oh my gosh, now I can read it and edit it myself. That's mine." That's really cool. And that was the insight.
 
-Voice drafting, for me, is going on a walk, speaking into my headphones, and flicking it from my phone over to my computer. Then I toss in the command that says, "Okay, yeah, I know what you want already. Now I do." It runs a Python program, extracts the transcription, cleans it up and produces the chapter. It's what I'm doing literally right now. I'm folding laundry at the moment. Really nice.
+Voice drafting, for me, is going on a walk, speaking into my headphones, and flicking it from my phone over to my computer. Then I toss in the command that has a model say, "Okay, yeah, I know what you want already. Now I do." It runs a Python program, extracts the transcription, cleans it up and produces the chapter. It's what I'm doing literally right now. I'm folding laundry at the moment. Really nice.
 
 Do you need to do anything else? Is that where you stop?
 
@@ -106,5 +106,7 @@ Okay, but voice drafting. We were talking about voice drafting, weren't we? Can 
 Cleaned from dictation (2026-11-22, first half of "Companion 2 - intake and process.m4a"; the second half is chapter 3). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Toolman" → Toulmin, "Ecos" → ethos), split one long sentence, and moved asides meant for Delta out of the text. "Redwall, anyone?" is Nugito's fix for a line Whisper lost. Delta notes: 2. Nugito's passes: 2. Raw transcript: `history/2026-11-22/0756_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("storyline," "memories of childhood," "my headphones"). One typed addition, marked "*Written later*" (Patreon posts are arcs too), with a Delta note checking it against the plan.
+
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording change stays ("has a model say").
 
 *Lookups before posting (8 December): every "from model memory" note was checked online and relabeled with its sources, and the wrong ones were corrected in place. The summary is in Chapter 7, "Before posting."*
