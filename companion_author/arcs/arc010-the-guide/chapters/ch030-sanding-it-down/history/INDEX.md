@@ -12,3 +12,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-22 15:35 · claude · sync · 1952w · nugito: sync (restored Delta notes, his check) · `2026-11-22/1535_claude_sync`
 - 2026-12-05 04:32 · nugito · nugito-markup · 1978w · Nugito's read-through, ch010-ch070 (Dec 2026) · `2026-12-05/0432_nugito_nugito-markup`
 - 2026-12-05 04:34 · claude · sync · 2004w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
+- 2026-12-17 08:13 · nugito · reading-copy-markup · 2012w · Nugito's cleanup while reading the one-page copy (rolled in by compile.py) · `2026-12-17/0813_nugito_reading-copy-markup`
