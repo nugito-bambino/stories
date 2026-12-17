@@ -1,7 +1,13 @@
 {
- "posts": {},
+ "posts": {
+  "ff_atla_au_lao_mountain/arc010-he-saw-her/1": "8da5ebedb362891e3ea71d6efe265290ef086ab1",
+  "ff_atla_au_lao_mountain/arc010-he-saw-her/2": "2998daa46643fce23faa009c02946b3aa34a70d3",
+  "ff_atla_au_lao_mountain/arc010-he-saw-her/3": "e5acdc84ecf790a843b04d4ac84b32f35c0ea112",
+  "ff_atla_au_lao_mountain/arc010-he-saw-her/4": "3ddaaf279d5ba26c77e893b1f2a901ddc13cb3dc"
+ },
  "story_md": {
-  "companion_author": "39176236d1684f63c7ac496808ce138b7e56b384"
+  "companion_author": "39176236d1684f63c7ac496808ce138b7e56b384",
+  "ff_atla_au_lao_mountain": "6d5b8ef1f97609dee17079af6a30ad5ffa585a5b"
  },
  "units": {
   "stories/companion_author/apocrypha/data-centers-and-energy": {
@@ -252,6 +258,96 @@
     "8d051c583c2b95da2c396af34af94b8bbcf2c4b6",
     "01536b5ad31a164df774d08cfe7fbe29b0111d5e",
     "957fc6e785077628d51cf7d6090fdddc02aed058"
+   ]
+  },
+  "stories/ff_atla_au_lao_mountain/arcs/arc010-he-saw-her/chapters/ch010-the-mountain-comes-looking": {
+   "folders": [
+    "snippets/atla-lao-beifong/scenes/ch01-the-mountain-comes-looking",
+    "stories/atla-lao-beifong/scenes/ch01-the-mountain-comes-looking",
+    "stories/ff_atla_au_lao_mountain/arcs/arc010-he-saw-her/chapters/ch010-the-mountain-comes-looking",
+    "stories/ff_atla_au_lao_mountain/scenes/ch01-the-mountain-comes-looking"
+   ],
+   "last": "3f79b0e2769783029fe8483e2add43aa50a1bddc",
+   "replayed": [
+    "ccf05a158564c03b409d1d5296d6badb00183171",
+    "dedb0311e5633d6e900e96f34ab074e3bcc184f1",
+    "7abd0901786d03a51ebef13a91543c6b5509be5c",
+    "eb22e3b43ca5b07d542a6f5fb963a0036d230e5e",
+    "f16704c96254c60cb07b58f57acd49eb708b65e4",
+    "316c7a94d913fc76918a06d90e691db9e26f14cd",
+    "0c005425466435fbde74db473b340b388369a132",
+    "4d9e45b25b23966602fd2bc175b24cb880287b13",
+    "f96ddb67fb82daec74167ad8677ccdde2a2e2593",
+    "71a5d1301766d3739325c1f93adc10dd0b4975e0",
+    "ee59261aedeead651bfad18344aa311793483d71",
+    "ad80968558c9bb6679ab3b60e9c0c694abdd51dc",
+    "cb830b4d679e147d3c5bbb9b05e91b40ee1fab51",
+    "c03b4302e2373d4ba167115778380698b4144c84",
+    "6e1a7c51a7eccd2f330527e99684220e09e45d58",
+    "4e02f92b1dad27da77821d1902657d3d31afe6ae",
+    "b2ed41734075503acce4fe110cf015278940d07e",
+    "494aa125e8de8e0c65837f58a82f87d773637ea6",
+    "f920fe6217253d5d0695207b6f7c3572e363497b",
+    "ba85c7ef8ffbea3cc681ad40082635495ed2ce72",
+    "aee81343e343a4a5021ed67adc03dcbf03bf9b09",
+    "02732baa0def15f457724f9e17aa645a7ec1e88b",
+    "ba66662fb9a8263d908c62daf4ee2e2f72bafb8b",
+    "fd5533de01ea2ecf91d526c7950d000b1f1dcab5",
+    "106e57534798f291ea943845234a6c568d03ea7b",
+    "19fed851d9dc14bbdc77338730ed493d8f53e203",
+    "c61970893e084f082a32d2df07f57986ee7102d5",
+    "76c0079478f62736fa4582e032cccbefa1341c27",
+    "e02179bc9e362e84c58faa4aaacac17ff6d31370",
+    "3e34292ab021f4a32bf00fca0465e05ccba1f89c",
+    "c5f76f09daf8fa3827f7cbc5257daf579425a41a",
+    "8764692429a3783196565ae723705636c0eb7d04",
+    "4ccf2227f673079db6957f65722490ebe8b8f78c",
+    "e3865e9b95daaa380a8f5cb6e2b8da9c3e623cf4",
+    "3f79b0e2769783029fe8483e2add43aa50a1bddc"
+   ]
+  },
+  "stories/ff_atla_au_lao_mountain/arcs/arc010-he-saw-her/chapters/ch020-he-saw-her": {
+   "folders": [
+    "snippets/atla-lao-beifong/scenes/ch02-he-saw-her",
+    "stories/atla-lao-beifong/scenes/ch02-he-saw-her",
+    "stories/ff_atla_au_lao_mountain/arcs/arc010-he-saw-her/chapters/ch020-he-saw-her",
+    "stories/ff_atla_au_lao_mountain/scenes/ch02-he-saw-her"
+   ],
+   "last": "3f79b0e2769783029fe8483e2add43aa50a1bddc",
+   "replayed": [
+    "ccf05a158564c03b409d1d5296d6badb00183171",
+    "dedb0311e5633d6e900e96f34ab074e3bcc184f1",
+    "6bc912c570f2a96d00a3d4f2cbc301496a0b3d84",
+    "eb22e3b43ca5b07d542a6f5fb963a0036d230e5e",
+    "316c7a94d913fc76918a06d90e691db9e26f14cd",
+    "0c005425466435fbde74db473b340b388369a132",
+    "f96ddb67fb82daec74167ad8677ccdde2a2e2593",
+    "4001fd1bfedf59d850171c1a4c7b7641a320f324",
+    "43c1845c85ba30f21fd918afe45649d30f9e70ec",
+    "ad80968558c9bb6679ab3b60e9c0c694abdd51dc",
+    "d9cd4a828b08d0da9e660261ed9c8ce484e5fdff",
+    "70a06f4a78c3c1da2c14e9bab9917e72f67b5a93",
+    "cb830b4d679e147d3c5bbb9b05e91b40ee1fab51",
+    "c03b4302e2373d4ba167115778380698b4144c84",
+    "6e1a7c51a7eccd2f330527e99684220e09e45d58",
+    "4e02f92b1dad27da77821d1902657d3d31afe6ae",
+    "7c3b65c2ade399c5b03e43e28c19ad24c3b5d9f9",
+    "ba85c7ef8ffbea3cc681ad40082635495ed2ce72",
+    "aee81343e343a4a5021ed67adc03dcbf03bf9b09",
+    "02732baa0def15f457724f9e17aa645a7ec1e88b",
+    "ba66662fb9a8263d908c62daf4ee2e2f72bafb8b",
+    "fd5533de01ea2ecf91d526c7950d000b1f1dcab5",
+    "106e57534798f291ea943845234a6c568d03ea7b",
+    "19fed851d9dc14bbdc77338730ed493d8f53e203",
+    "eb324dec65b1e79ffc2883177d7f5e7d26904c55",
+    "981a269267ffed399fd5559779a9682739faba02",
+    "28267824bfd270ed9b3ae600229d08e657409cfa",
+    "53a10a08f812bed2c479414c80c70eac6a552b10",
+    "8764692429a3783196565ae723705636c0eb7d04",
+    "4ccf2227f673079db6957f65722490ebe8b8f78c",
+    "7017890b4de0f9240eb269b303a34090055e763f",
+    "e3865e9b95daaa380a8f5cb6e2b8da9c3e623cf4",
+    "3f79b0e2769783029fe8483e2add43aa50a1bddc"
    ]
   }
  }
