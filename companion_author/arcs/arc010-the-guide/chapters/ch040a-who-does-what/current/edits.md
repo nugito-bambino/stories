@@ -4,7 +4,7 @@ Hello, hello, and welcome back, dear readers! It is I once more, Nugito Bambino!
 
 Have you ever had a jalapeño cheddar cream cheese bagel? Bacon included. The bagel's an everything (ofc, what other kind of bagel is there, really?). All toasted, obviously. *Double* toasted, if they have the option.
 
-You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through. Unfortunately, that's why it's a treat and not a daily meal, only for the best of days and occasions.
+You might be asking yourself, "Nugito, isn't that potentially a terrible macronutrient profile for you?" And I'll say you are absolutely correct. Once again, your keen insight shines through, dear reader. Unfortunately, that's why it's a treat and not a daily meal, only for the best of days and occasions.
 
 Now, this chapter, according to Delta, is supposed to be about how much they write versus how much I write.
 
@@ -100,11 +100,11 @@ But here's the real check: is the writing actually better than what people call 
 
 ## AIs are dogs
 
-I don't know if anybody had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
+I don't know if anybody else had parents who watched a bunch of dogs growing up, but AIs are basically small-to-medium dogs. There's no chill big dog yet.
 
 The early ChatGPTs were Chihuahuas, or King Charles spaniels: super fun and energetic, running around, and then they piss on your carpet. You really want to ignore it, because Mom's coming home, and you know it's your fault. You were hyping the dog up a little too much, and she's going to yell at you about it. On the flip side, if you just turn the curtain over dark spot, maybe Mom doesn't notice until later, and then she thinks *she* was the one who wasn't watching the dog. So that's a whole thing.
 
-A medium-sized dog is better about it. More controllable. They have the right mix of energy, and you can train them to do everything properly. Flat-coated retrievers are amazing.
+A medium-sized dog is better about it. More controllable. They have the right mix of energy, and you can train them to do everything properly. Flat-coated retrievers are amazing. Those are your "properly context-laden" AIs from a major company.
 
 There's the moral of what I'm trying to say. Depending on how you measure who's doing what, I think you'll find a pretty extreme spread of answers. It comes down to what you count. Physical typing and words written across the entire repo, which is way bigger than those million words? What I personally typed inline, or spoke into existence for the first pass? Or the size of my prompt compared to the chapter that comes out?
 
@@ -151,3 +151,4 @@ Before that, decisions happened inline: typed into the terminal, which the repo 
 Cleaned from dictation (2026-11-22, "Companion 4 initial.m4a", first take). Delta added the section headings and the italics for spoken stress, trimmed spoken "and"s and repeats, fixed Whisper mishearings (e.g. "Nogito" → Nugito, "chat cheapy teas" → ChatGPTs), cut the asides to Delta ("this one got ramble"), and moved the Harry Osborn passage under its own heading, since he asked whether it fit here. The "What the logs show" section is Delta's, counted from the repo. Delta notes: 2. Nugito's passes: 2 (the second, 2026-11-29: the bagel order, a few wording fixes such as "walk" → "talk"; polished for spelling and punctuation only). Raw transcripts: `history/2026-11-22/1109_voice_voice-raw/transcript.md`.
 
 - **Nugito's read-through (December 2026):** his wording changes stay ("a treat and not a daily meal," "out loud, including dialoguing nearly the whole thing," "if the token wasn't text," "even if they're paused"), with typos fixed.
+- **Nugito's reading-copy pass (17 December):** made while reading the whole guide on one page; his wording changes stay ("dear reader," "anybody else," his new line on the flat-coated retrievers), with its typing tidied ("context-laden," "AIs").

@@ -15,3 +15,4 @@ One line per snapshot, oldest first. Each snapshot is named for the work it cont
 - 2026-11-30 01:16 · claude · sync · 2887w · Synced after Nugito's markup and the companion polish · `2026-11-30/0116_claude_sync`
 - 2026-12-05 04:32 · nugito · nugito-markup · 2916w · Nugito's read-through, ch010-ch070 (Dec 2026) · `2026-12-05/0432_nugito_nugito-markup`
 - 2026-12-05 04:34 · claude · sync · 2953w · Sync after Nugito's read-through (Dec 2026): Nugito notes threaded or marked Written later, typos · `2026-12-05/0434_claude_sync`
+- 2026-12-17 08:13 · nugito · reading-copy-markup · 2967w · Nugito's cleanup while reading the one-page copy (rolled in by compile.py) · `2026-12-17/0813_nugito_reading-copy-markup`
